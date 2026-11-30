@@ -7,8 +7,6 @@ A curated collection of datasets for organic polymer materials and PolymerAI, co
 
 **Contribute by editing only the Markdown files in `data/categories/`.** After a PR is merged, GitHub Actions regenerates the README and website, verifies that their content matches, and deploys the site to GitHub Pages. Entries within each category are sorted by `YYYY.MM`, newest first. See [contribution.md](contribution.md) for contribution formats and examples.
 
-The collection follows the organization of [Awesome-SpectraAI-Resources](https://github.com/AIMS-Lab-HKUSTGZ/Awesome-SpectraAI-Resources). Dates, venues, links, and scientific descriptions are translated from the existing curation; external links and scientific claims have not been independently reverified. Resource counts may include overlapping sources or different versions.
-
 - [Contribution guide](contribution.md)
 - [Offline website](polymer-atlas.html) · [Deployment entry point](dist/index.html)
 - [Maintenance and GitHub Pages setup](.github/README.md)
