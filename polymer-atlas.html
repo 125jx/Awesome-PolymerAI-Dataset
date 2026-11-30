@@ -1,0 +1,4004 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f5f0">
+  <meta name="description" content="Polymer science and AI data resources: 78 entries across 9 research categories.">
+  <title data-i18n="Polymer Atlas · 聚合物数据集导航">Polymer Atlas · Polymer Dataset Directory</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTIiIGZpbGw9IiMyODU5NDMiLz48cGF0aCBkPSJtMTMgMTMgMjAgMTF2MTJMMTMgMjVWMTNabTAgMTIgMTAtNm0wIDB2MTIiIHN0cm9rZT0iI2Y0ZjVmMCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIi8+PC9zdmc+Cg==">
+  <style>
+@charset "UTF-8";
+:root{--bg:#f4f5f0;--paper:#fafbf7;--ink:#26352f;--muted:#68746e;--green:#285c47;--green-dark:#194632;--green-soft:#e6ece3;--line:#dce1d8;--serif:Georgia,'Times New Roman','Songti SC',SimSun,serif;--sans:Inter,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:105px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}button,input,select{font:inherit}button,a,input,select{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:inherit;text-decoration:none}button{color:inherit}svg{display:block}button{border:0;background:none}button:disabled{cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}::selection{background:#d1dfca}h1,h2,h3,p{margin:0}button,input,select{border-radius:0}[hidden]{display:none!important}.page-width{width:min(1336px,calc(100% - 112px));margin-inline:auto}.mono{font-family:'Consolas','SFMono-Regular',monospace}.eyebrow{font-size:12px;font-weight:600;letter-spacing:.15em;color:var(--muted);line-height:1.5}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.skip-link{position:fixed;top:-70px;left:20px;padding:10px 20px;background:var(--ink);color:var(--paper);z-index:100}.skip-link:focus{top:10px}
+.site-header{height:85px;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;background:rgba(244,245,240,.96);backdrop-filter:blur(16px)}.header-inner{width:min(1336px,calc(100% - 112px));margin:auto;display:flex;align-items:center;height:100%;gap:60px}.brand{display:flex;align-items:center;gap:11px;font-size:23px;font-weight:650;letter-spacing:-.9px;white-space:nowrap}.brand-mark{width:32px;height:32px;color:var(--green)}.brand-light{font-weight:400;margin-left:4px}.brand-period{color:var(--green)}.top-nav{display:flex;gap:32px;margin-left:auto;align-items:center;font-size:14px}.top-nav a{color:var(--green);position:relative}.top-nav a:after{content:'';height:2px;width:100%;background:var(--green);position:absolute;bottom:-31px;left:0}.top-nav button{padding:6px 0;color:var(--muted);font-size:14px}.top-nav button:hover{color:var(--green)}.header-search{display:flex;align-items:center;gap:9px;border-left:1px solid var(--line);padding:0 0 0 28px;font-size:14px;color:var(--muted)}.header-search svg,.search-field svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.5;flex-shrink:0}.header-search kbd{font-family:var(--sans);font-size:12px;border:1px solid var(--line);border-radius:4px;width:21px;text-align:center;margin-left:13px;line-height:23px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:60px;padding-top:58px;padding-bottom:48px}.hero-copy .eyebrow{display:flex;align-items:center;gap:10px}.tiny-line{width:23px;height:2px;background:#6f9274}.hero h1{font-size:clamp(36px,3.6vw,54px);letter-spacing:-1.7px;font-weight:560;line-height:1.4;margin:20px 0 19px}.serif-accent{color:var(--green);font-weight:500}.hero-description{font-size:15px;line-height:1.95;color:var(--muted)}.hero-link{display:inline-flex;align-items:center;gap:18px;color:var(--green);font-size:14px;font-weight:600;border-bottom:1px solid #9caf9c;padding-bottom:6px;margin-top:23px}.key-label{font-size:12px;letter-spacing:.04em;font-weight:400;color:var(--muted)}.hero-visual{border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:470px;width:100%;justify-self:end;transform:translateY(7px)}.visual-top,.visual-bottom{display:flex;justify-content:space-between;align-items:center;color:#7a897d;font-size:10px;letter-spacing:.09em;padding:12px 3px}.visual-cross{font-size:17px;line-height:1}.molecule-art{width:100%;max-height:225px;margin:6px 0}.visual-bottom .mono{font-size:10px;letter-spacing:.07em}.collection-strip{display:flex;border-top:1px solid var(--line);border-bottom:1px solid var(--line);align-items:center;padding:23px 0;gap:40px}.collection-strip>div{display:flex;align-items:baseline;gap:12px;padding-right:40px;border-right:1px solid var(--line)}.collection-strip strong{font-family:var(--serif);font-size:32px;line-height:1;font-weight:400;font-variant-numeric:lining-nums}.collection-strip span{font-size:13px;color:var(--muted)}.collection-strip .year-stat{font-size:24px}.collection-strip>div:nth-child(3){border:0;padding-right:0}.collection-strip>p{margin-left:auto;color:var(--muted);font-size:13px}
+.catalog{display:grid;grid-template-columns:244px minmax(0,1fr);gap:48px;padding-top:49px;padding-bottom:70px;scroll-margin-top:10px}.sidebar-sticky{position:sticky;top:120px}.sidebar-label{font-size:10px;letter-spacing:.1em}.sidebar-title{font-size:18px;font-weight:550;margin:8px 0 23px}.category-sidebar nav{display:flex;flex-direction:column;gap:5px}.category-button{display:flex;align-items:center;width:100%;text-align:left;gap:10px;border-radius:6px;line-height:1.5;padding:12px 12px;color:var(--muted);font-size:13px;transition:background .2s,color .2s}.category-button:hover{background:#eaece5;color:var(--ink)}.category-button .category-icon{width:17px;height:17px;stroke:currentColor;stroke-width:1.35;fill:none;flex-shrink:0}.category-button .category-name{flex:1;min-width:0}.category-button .category-count{font-size:12px;font-variant-numeric:tabular-nums;color:#849080}.category-button.active{background:var(--green-soft);color:var(--green);font-weight:600}.category-button.active .category-count{color:var(--green)}.sidebar-note{display:flex;gap:13px;align-items:center;margin:25px 12px 0;padding-top:23px;border-top:1px solid var(--line)}.note-symbol{font-size:28px;font-weight:400;color:#839478}.sidebar-note p{font-size:12px;color:#7b867c;line-height:1.9}.catalog-title-row{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}.catalog-title-row .eyebrow{font-size:10px;letter-spacing:.14em}.catalog-title-row h2{font-size:26px;line-height:1.5;letter-spacing:-.6px;margin-top:6px;font-weight:550;display:flex;align-items:center;gap:13px}.catalog-title-row h2>span{font-size:13px;line-height:1.5;letter-spacing:0;padding:2px 8px;border:1px solid var(--line);border-radius:5px;color:var(--muted);font-weight:400}.collection-label{font-size:12px;color:var(--muted);padding-bottom:5px;white-space:nowrap}.category-question{font-size:14px;line-height:1.9;color:var(--muted);margin-top:9px;min-height:27px}.catalog-controls{display:flex;gap:12px;margin-top:25px;margin-bottom:15px}.search-field{display:flex;align-items:center;gap:11px;background:var(--paper);border:1px solid #d9dfd4;border-radius:6px;padding:0 15px;height:47px;flex:1;min-width:0;color:#7d897e;transition:border-color .2s,box-shadow .2s}.search-field:focus-within{border-color:#83a18a;box-shadow:0 0 0 3px #285c4709}.search-field input{width:100%;min-width:0;border:0;background:transparent;outline:none!important;color:var(--ink);font-size:14px;height:100%}.search-field input::placeholder{color:#8a9389}.search-field input::-webkit-search-cancel-button{display:none}.search-field button{font-size:23px;color:var(--muted);line-height:1;padding:4px}.sort-field{position:relative;min-width:171px}.sort-field select{appearance:none;width:100%;height:47px;padding:0 37px 0 15px;border:1px solid #d9dfd4;background:var(--paper);border-radius:6px;color:#59675c;font-size:13px;cursor:pointer}.sort-field>svg{position:absolute;pointer-events:none;right:13px;top:18px;width:14px;height:14px;fill:none;stroke:var(--muted);stroke-width:1.3}.results-line{display:flex;justify-content:space-between;align-items:center;padding:1px 0 12px;border-bottom:1px solid var(--line)}.results-line p{font-size:12px;color:var(--muted)}.results-line>span{font-size:9px;color:#899285;letter-spacing:.1em}
+.dataset-row{position:relative;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) 158px 38px;column-gap:26px;align-items:center;padding:25px 3px;transition:transform .22s ease,box-shadow .22s ease,background .22s ease;border-radius:0;isolation:isolate}.dataset-row:before{content:'';position:absolute;inset:0 -15px;z-index:-1;border:1px solid transparent;border-radius:8px;transition:background .22s,border-color .22s,box-shadow .22s}.dataset-row:hover,.dataset-row:focus-within{transform:translateY(-3px)}.dataset-row:hover:before,.dataset-row:focus-within:before{background:var(--paper);border-color:#d9e0d4;box-shadow:0 7px 20px #3247340b}.row-heading{font-size:18px;font-weight:580;line-height:1.45;letter-spacing:-.3px;overflow-wrap:anywhere}.row-heading a:after{content:'';position:absolute;inset:0;z-index:1}.row-heading a:hover{color:var(--green)}.row-summary{font-size:13px;line-height:1.85;color:var(--muted);margin-top:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.row-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}.tag{display:inline-flex;border-radius:3px;align-items:center;padding:2px 7px;background:#e9ede4;color:#66745f;font-size:11px;line-height:1.6;white-space:nowrap;font-weight:400}.tag:first-child{background:#e4ece1;color:#47664c}.row-meta{display:flex;flex-direction:column;align-self:start;padding-top:3px;gap:6px;min-width:0}.row-meta time{font-family:'Consolas',monospace;font-size:13px;letter-spacing:.02em;color:#4d5e50}.row-meta .journal{font-size:12px;line-height:1.6;color:#7c877c;overflow-wrap:anywhere}.detail-indicator{height:29px;width:34px;color:#7d8e7d;display:flex;align-items:center;justify-content:center;position:relative}.detail-indicator svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.4;fill:none;transition:transform .2s}.dataset-row:hover .detail-indicator svg{transform:translateX(2px);color:var(--green)}.row-source{font-size:11px;position:relative;z-index:2;display:inline-flex;align-items:center;gap:4px;color:var(--green);margin-top:7px;align-self:flex-start;border-bottom:1px solid #c9d5c4}.row-source svg{height:11px;width:11px;stroke:currentColor;fill:none;stroke-width:1.4}.list-end{display:flex;align-items:center;gap:14px;margin:35px 0 0;color:#90988c}.list-end span{height:1px;background:var(--line);flex:1}.list-end p{font-size:11px;white-space:nowrap}.empty-state{text-align:center;padding:65px 20px;border-bottom:1px solid var(--line)}.empty-symbol{font-size:38px;color:#729077}.empty-state h3{font-size:20px;font-weight:500;margin-top:8px}.empty-state p{font-size:14px;color:var(--muted);margin:8px 0 20px}.solid-button{display:inline-flex;justify-content:center;align-items:center;border-radius:5px;padding:10px 18px;background:var(--green);color:var(--paper);font-size:14px}.solid-button:hover{background:var(--green-dark)}
+.site-footer{padding:26px 0 32px;border-top:1px solid var(--line);display:flex;align-items:center;gap:20px}.footer-brand{font-family:var(--serif);font-size:20px;letter-spacing:-.7px}.footer-brand span{color:var(--green)}.site-footer p{font-size:11px;color:var(--muted);margin-left:auto}.site-footer button{font-size:12px;color:var(--muted);border-left:1px solid var(--line);padding-left:20px}.site-footer button:hover{color:var(--green)}
+.detail-page{padding-top:30px;padding-bottom:80px}.breadcrumb{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);margin-bottom:36px;flex-wrap:wrap}.breadcrumb a:hover{color:var(--green)}.breadcrumb>span.separator{color:#b1baab}.detail-top{border-bottom:1px solid var(--line);padding-bottom:32px}.detail-eyebrow{display:flex;align-items:center;gap:12px;color:var(--green);font-size:12px;letter-spacing:.1em}.detail-top h1{font-size:clamp(28px,3.4vw,43px);font-weight:570;letter-spacing:-1.1px;line-height:1.35;max-width:1000px;overflow-wrap:anywhere;margin-top:15px}.detail-subtitle{display:flex;flex-wrap:wrap;gap:10px 20px;color:var(--muted);font-size:14px;margin-top:18px;align-items:center}.detail-subtitle time{font-family:'Consolas',monospace}.detail-top .row-tags{margin-top:20px}.detail-layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:75px;padding-top:36px}.detail-article{max-width:800px;min-width:0}.detail-section{margin-bottom:35px;scroll-margin-top:110px}.section-kicker{font-size:10px;letter-spacing:.12em;color:#86917f;margin-bottom:7px}.detail-section h2{font-size:20px;font-weight:550;margin-bottom:13px;letter-spacing:-.3px}.detail-section p{font-size:16px;line-height:2.05;color:#536158;overflow-wrap:anywhere;white-space:pre-line}.detail-section .unprovided{font-size:14px;color:#899182}.detail-section.caution{border-left:3px solid #9aaa7d;padding:18px 22px;background:#ecefe4;border-radius:0 5px 5px 0}.detail-section.caution h2{font-size:17px}.detail-section.caution p{font-size:14px}.detail-aside{min-width:0}.detail-aside-inner{position:sticky;top:116px}.resource-box{border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:23px}.resource-box .eyebrow{font-size:10px}.resource-box h2{font-size:18px;font-weight:550;margin:6px 0 20px}.resource-link{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:14px;color:var(--green)}.resource-link:hover{color:var(--green-dark);text-decoration:underline;text-underline-offset:4px}.resource-link svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.4;flex-shrink:0}.resource-link span{min-width:0}.resource-link small{font-size:11px;color:var(--muted);display:block;margin-top:1px;overflow-wrap:anywhere}.resource-footnote{font-size:11px;line-height:1.8;color:#82907d;margin-top:14px}.detail-meta{margin-top:24px;padding:0 4px}.detail-meta dt{font-size:12px;color:#85907f;margin-bottom:4px}.detail-meta dd{font-size:14px;margin:0 0 18px;line-height:1.8;overflow-wrap:anywhere}.contents-nav{border-top:1px solid var(--line);padding-top:17px;margin-top:23px}.contents-nav p{font-size:12px;color:var(--muted);margin-bottom:10px}.contents-nav a{display:block;font-size:13px;line-height:1.8;padding:5px 0;color:#6e7d6b}.contents-nav a:hover{color:var(--green)}.original-notes{border-top:1px solid var(--line);padding-top:20px;margin-top:30px}.original-notes summary{font-size:14px;color:var(--green);cursor:pointer}.original-notes p{font-size:14px;line-height:2;color:var(--muted);margin-top:15px;white-space:pre-line;overflow-wrap:anywhere}.detail-bottom{border-top:1px solid var(--line);padding-top:25px;margin-top:33px;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:13px;color:var(--muted)}.detail-back{color:var(--green);border-bottom:1px solid #b1c1a9}.detail-not-found{padding:100px 0;text-align:center}.detail-not-found h1{font-size:30px;margin-bottom:10px}.detail-not-found p{color:var(--muted);margin-bottom:25px}
+dialog{border:1px solid var(--line);border-radius:12px;padding:30px;width:min(600px,calc(100% - 32px));background:var(--paper);color:var(--ink);max-height:85vh;overflow:auto;box-shadow:0 20px 80px #18352322}dialog::backdrop{background:#23352c55;backdrop-filter:blur(3px)}.dialog-top{display:flex;justify-content:space-between;align-items:center}.dialog-top button{font-size:27px;line-height:1;padding:2px 7px;color:var(--muted)}dialog h2{font-size:29px;line-height:1.5;letter-spacing:-.6px;font-weight:500;margin:14px 0 20px}dialog p{font-size:14px;line-height:1.95;color:var(--muted);margin-bottom:17px}.dialog-resources{display:flex;gap:15px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:20px;font-size:13px}.dialog-resources a{color:var(--green);border-bottom:1px solid #a9bca1}.dialog-resources button{padding:7px 12px;background:var(--green-soft);border-radius:5px;color:var(--green)}.noscript{padding:20px;text-align:center}
+.contents-nav button{display:block;font-size:13px;line-height:1.8;padding:5px 0;color:#6e7d6b;text-align:left}.contents-nav button:hover{color:var(--green)}
+.category-button{font-size:14px}.row-summary{font-size:14px}.row-meta time{font-size:14px}.hero-description{font-size:16px}.search-field input,.sort-field select{font-size:14px}
+.hero{padding-top:38px;padding-bottom:32px}.hero h1{margin-top:15px;margin-bottom:15px;line-height:1.32}.hero-visual{max-width:430px}.molecule-art{max-height:190px}.collection-strip{padding-top:20px;padding-bottom:20px}.catalog{padding-top:36px}
+@media(min-width:1550px){.hero h1{font-size:54px}.hero{padding-top:66px;padding-bottom:56px}}
+@media(max-width:1180px){.page-width,.header-inner{width:calc(100% - 64px)}.header-inner{gap:30px}.hero{gap:30px}.catalog{grid-template-columns:225px minmax(0,1fr);gap:30px}.dataset-row{grid-template-columns:minmax(0,1fr) 128px 20px;column-gap:18px}.collection-strip{gap:25px}.collection-strip>div{padding-right:25px}.collection-strip>p{display:none}.detail-layout{gap:40px;grid-template-columns:minmax(0,1fr) 265px}.category-button{font-size:12px}.collection-label{display:none}}
+@media(max-width:850px){.page-width,.header-inner{width:calc(100% - 40px)}.site-header{height:72px}.header-inner{gap:20px}.brand{font-size:21px}.brand-mark{width:28px;height:28px}.top-nav{gap:20px}.top-nav a:after{bottom:-25px}.header-search{padding-left:18px}.header-search span,.header-search kbd{display:none}.hero{grid-template-columns:1.3fr .8fr;gap:15px;padding-top:38px;padding-bottom:35px}.hero h1{font-size:37px}.hero-copy .eyebrow{font-size:9px}.hero-description{font-size:13px}.visual-top{font-size:8px;letter-spacing:.02em}.visual-bottom .mono{display:none}.visual-bottom{font-size:10px}.molecule-art{min-height:160px;object-fit:cover}.hero-link{font-size:13px}.key-label{font-size:11px}.collection-strip{padding:20px 0;justify-content:space-between;gap:12px}.collection-strip strong{font-size:28px}.collection-strip>div{gap:10px;padding-right:20px}.collection-strip span{font-size:12px}.collection-strip .year-stat{font-size:22px}.catalog{display:block;padding-top:30px}.category-sidebar{margin-bottom:26px}.sidebar-sticky{position:static}.sidebar-label,.sidebar-title,.sidebar-note{display:none}.category-sidebar nav{display:flex;flex-direction:row;flex-wrap:nowrap;overflow-x:auto;padding-bottom:9px;gap:7px;scrollbar-width:thin;scrollbar-color:#b7c4ac transparent}.category-button{width:auto;white-space:nowrap;flex-shrink:0;border:1px solid var(--line);padding:9px 12px;font-size:12px}.category-button .category-icon{display:none}.category-button.active{border-color:#b3c3a9}.catalog-title-row h2{font-size:25px}.category-question{font-size:13px}.dataset-row{grid-template-columns:minmax(0,1fr) 130px 22px;padding-top:24px;padding-bottom:24px}.detail-layout{grid-template-columns:minmax(0,1fr) 230px;gap:25px}.resource-box{padding:18px}.detail-top h1{font-size:33px}.detail-article .detail-section p{font-size:15px}.detail-section.caution{padding:16px}.site-footer{flex-wrap:wrap;gap:12px}.site-footer p{margin-left:auto}.site-footer button{padding-left:0;border:0;font-size:11px}.breadcrumb{margin-bottom:25px}}
+@media(max-width:600px){html{scroll-padding-top:90px}.page-width,.header-inner{width:calc(100% - 36px)}.header-inner{gap:16px}.brand{font-size:20px;gap:7px}.brand-mark{width:25px;height:27px}.top-nav{margin-left:auto;gap:16px}.top-nav a{font-size:12px}.top-nav button{font-size:12px}.header-search{border:0;padding-left:0}.header-search svg{width:18px}.hero{display:block;padding-top:33px;padding-bottom:30px}.hero h1{font-size:36px;line-height:1.45;letter-spacing:-1.3px;margin:17px 0 15px}.hero-description{font-size:13px}.hero-visual{display:none}.hero-link{margin-top:19px}.hero-copy .eyebrow{font-size:9px;letter-spacing:.1em}.collection-strip{gap:10px;padding:18px 0}.collection-strip>div{gap:6px;flex-direction:column;padding-right:15px}.collection-strip strong{font-size:27px}.collection-strip .year-stat{font-size:22px;line-height:27px}.collection-strip span{font-size:10px}.catalog{padding-top:23px;padding-bottom:40px}.category-sidebar{margin-bottom:21px;margin-right:-18px}.category-sidebar nav{padding-right:18px}.catalog-title-row h2{font-size:24px;gap:10px}.catalog-title-row .eyebrow{font-size:9px}.category-question{font-size:12px;margin-top:8px}.catalog-controls{gap:8px;margin-top:18px}.search-field{padding:0 10px;gap:8px;height:44px}.search-field input{font-size:12px}.search-field svg{width:16px;height:16px}.sort-field{min-width:123px;max-width:133px}.sort-field select{height:44px;font-size:11px;padding:0 26px 0 9px}.sort-field>svg{right:9px;top:16px}.results-line>span{font-size:8px}.results-line p{font-size:11px}.dataset-row{grid-template-columns:minmax(0,1fr) 20px;gap:0 12px;padding:21px 0}.dataset-row:before{inset:0 -9px}.row-main{grid-column:1;grid-row:1}.row-heading{font-size:17px;letter-spacing:-.25px}.row-summary{font-size:12px;margin-top:7px;line-height:1.9}.row-tags{gap:5px;margin-top:10px}.tag{font-size:10px;padding:2px 6px}.row-meta{grid-column:1;grid-row:2;flex-direction:row;align-items:center;flex-wrap:wrap;gap:6px 10px;padding-top:12px}.row-meta time{font-size:11px}.row-meta .journal{font-size:10px;max-width:180px}.row-source{margin-top:0;font-size:10px}.detail-indicator{grid-column:2;grid-row:1 / 3;width:20px}.list-end{gap:8px}.list-end p{font-size:10px}.site-footer{display:flex;align-items:baseline;padding-top:22px;gap:10px 20px}.site-footer p{order:3;flex-basis:100%;font-size:10px}.site-footer button{margin-left:auto}.footer-brand{font-size:19px}.detail-page{padding-top:22px;padding-bottom:45px}.breadcrumb{font-size:11px;gap:7px;margin-bottom:24px}.detail-top{padding-bottom:25px}.detail-top h1{font-size:29px;letter-spacing:-.7px}.detail-eyebrow{font-size:10px;letter-spacing:.06em}.detail-subtitle{font-size:12px;gap:7px 13px}.detail-layout{display:flex;flex-direction:column;gap:28px;padding-top:25px}.detail-aside{order:-1}.detail-aside-inner{position:static}.resource-box{padding:18px}.resource-box h2{margin-bottom:13px;font-size:17px}.resource-link{padding:10px 0;font-size:13px}.resource-link small{display:inline;margin-left:8px;font-size:10px;overflow-wrap:anywhere}.resource-footnote{font-size:10px}.detail-meta,.contents-nav{display:none}.detail-section{margin-bottom:29px}.detail-section h2{font-size:19px}.detail-section p{font-size:15px;line-height:2}.detail-section .unprovided{font-size:13px}.detail-section.caution p{font-size:13px}.detail-bottom{align-items:flex-start;font-size:11px}.original-notes p{font-size:13px}dialog{padding:22px}dialog h2{font-size:25px}dialog p{font-size:13px}.dialog-resources{font-size:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.dataset-row:hover,.dataset-row:focus-within{transform:none}}
+@media print{.site-header,.category-sidebar,.hero-visual,.catalog-controls,.site-footer,.row-source,.detail-bottom,.contents-nav{display:none}.page-width{width:100%}.hero,.catalog,.detail-layout{display:block}.dataset-row{break-inside:avoid}.detail-aside-inner{position:static}body{background:#fff}.detail-section p{color:#222}}
+
+/* Language controls remain available on narrow screens. */
+.language-toggle{border:1px solid var(--line);border-radius:5px;padding:6px 10px!important;min-width:62px;white-space:nowrap;color:var(--green)!important}
+.translation-pending{font-size:13px;color:var(--muted);margin-top:8px}
+html[lang="en"] .hero h1{line-height:1.18;letter-spacing:-1.5px}
+html[lang="en"] .hero-description{line-height:1.7}
+@media(max-width:600px){.header-inner{gap:12px}.top-nav{gap:12px}.top-nav>a{display:none}.language-toggle{min-width:58px}.hero-link{flex-wrap:wrap}.sort-field{max-width:156px}html[lang="en"] .collection-strip span{font-size:11px}}
+
+@media(max-width:600px){.header-search{display:none}}
+
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main"><span data-i18n="跳至正文">Skip to content</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/" aria-label="Polymer Atlas home" data-i18n-aria-label="Polymer Atlas 首页">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="m10 8 16 9v10l-16-9V8Zm0 0L2 13v10l16 10 8-6M10 18l8-5 16 9v10l-8 5" transform="translate(0 -3)" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        <span>Polymer<span class="brand-light">Atlas</span><span class="brand-period">.</span></span>
+      </a>
+      <nav class="top-nav" aria-label="Main navigation" data-i18n-aria-label="主导航">
+        <a href="#/" id="directory-link"><span data-i18n="数据集目录">Dataset directory</span></a>
+        <button id="about-button" type="button"><span data-i18n="关于图谱">About</span></button>
+      <button id="language-toggle" class="language-toggle" type="button" aria-label="Switch to Chinese">中文</button>
+      </nav>
+      <button class="header-search" id="search-shortcut" type="button" aria-label="Search datasets" data-i18n-aria-label="搜索数据集">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.7"/><path d="m16 16 4.5 4.5"/></svg><span><span data-i18n="搜索资源">Search resources</span></span><kbd>/</kbd>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div id="home-view">
+      <section class="hero page-width" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="tiny-line"></span> A FIELD GUIDE TO POLYMER DATA</p>
+          <h1 id="hero-title"><span data-i18n="从数据出发，">Start with data.</span><br><span data-i18n="发现聚合物的">Discover polymer </span><span class="serif-accent"><span data-i18n="可能。">possibilities.</span></span></h1>
+          <p class="hero-description"><span data-i18n="连接聚合物科学与 AI 的数据资源图谱。">Connecting polymer science and AI through data.</span><br><span data-i18n="从结构与性质，到合成与应用，为下一个研究问题找到起点。">From structure and properties to synthesis and applications, find a starting point for your next research question.</span></p>
+          <a class="hero-link" href="#catalog"><span data-i18n="探索数据集">Explore datasets</span><span class="key-label" id="entry-count">78 research resources</span></a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-top"><span>STRUCTURE · PROPERTY · DISCOVERY</span><span class="visual-cross">＋</span></div>
+          <svg viewBox="0 0 440 235" class="molecule-art" fill="none">
+            <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#b3beb4"/></pattern></defs>
+            <rect x="0" y="0" width="440" height="235" fill="url(#grid)"/>
+            <path d="M18 127 82 90 146 127 210 90 274 127 338 90 402 127" stroke="#8aab9c" stroke-width="2"/>
+            <path d="M82 90V43l40-23m24 107v49l42 24m22-110V43l40-23m24 107v49l42 24m22-110V43l40-23" stroke="#bdcfc0" stroke-width="1.5"/>
+            <path d="M45 62H31v103h14m329-103h14v103h-14" stroke="#406957" stroke-width="1.5"/>
+            <circle cx="82" cy="90" r="11" fill="#27604c" stroke="#f4f5f0" stroke-width="4"/><circle cx="146" cy="127" r="9" fill="#739280" stroke="#f4f5f0" stroke-width="4"/>
+            <circle cx="210" cy="90" r="13" fill="#27604c" stroke="#f4f5f0" stroke-width="4"/><circle cx="274" cy="127" r="9" fill="#739280" stroke="#f4f5f0" stroke-width="4"/><circle cx="338" cy="90" r="11" fill="#27604c" stroke="#f4f5f0" stroke-width="4"/>
+            <circle cx="82" cy="43" r="4" fill="#a9bb8f"/><circle cx="146" cy="176" r="4" fill="#a9bb8f"/><circle cx="210" cy="43" r="4" fill="#a9bb8f"/><circle cx="274" cy="176" r="4" fill="#a9bb8f"/><circle cx="338" cy="43" r="4" fill="#a9bb8f"/>
+            <text x="399" y="170" fill="#406957" font-size="17" font-family="Georgia" font-style="italic">n</text>
+          </svg>
+          <div class="visual-bottom"><span><span data-i18n="示意 / 聚合物链">POLYMER CHAIN / SCHEMATIC</span></span><span class="mono">[— REPEAT. DISCOVER. —]ₙ</span></div>
+        </div>
+      </section>
+
+      <div class="collection-strip page-width">
+        <div><strong id="total-stat">78</strong><span><span data-i18n="数据资源">Data resources</span></span></div>
+        <div><strong id="category-stat">9</strong><span><span data-i18n="研究方向">Research areas</span></span></div>
+        <div><strong class="year-stat" id="year-stat">2011–2026</strong><span><span data-i18n="文献年份跨度">Publication years</span></span></div>
+        <p><span data-i18n="好的研究，从找到合适的数据开始。">Good research begins with the right data.</span></p>
+      </div>
+
+      <section class="catalog page-width" id="catalog" aria-label="Dataset directory" data-i18n-aria-label="数据集目录">
+        <aside class="category-sidebar">
+          <div class="sidebar-sticky">
+            <p class="eyebrow sidebar-label">BROWSE BY RESEARCH AREA</p>
+            <h2 class="sidebar-title"><span data-i18n="研究分类">Research categories</span></h2>
+            <nav id="category-nav" aria-label="Dataset categories" data-i18n-aria-label="数据集分类"></nav>
+            <div class="sidebar-note"><span class="note-symbol">✳</span><p><span data-i18n="以科研问题为线索，">Start with your research question.</span><br><span data-i18n="寻找适合你的数据资源。">Find the data you need.</span></p></div>
+          </div>
+        </aside>
+        <div class="catalog-main">
+          <div class="catalog-title-row"><div><p class="eyebrow" id="catalog-kicker">THE COLLECTION</p><h2 id="catalog-title"><span data-i18n="全部数据集">All datasets</span><span id="title-count">78</span></h2></div><span class="collection-label"><span data-i18n="聚合物科学 / AI4Chem">POLYMER SCIENCE / AI4Chem</span></span></div>
+          <p class="category-question" id="category-question"><span data-i18n="从基础性质到科研智能，探索聚合物研究的数据基础。">Explore the data behind polymer properties and AI-assisted research.</span></p>
+          <div class="catalog-controls">
+            <div class="search-field">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.7"/><path d="m16 16 4.5 4.5"/></svg>
+              <label class="sr-only" for="dataset-search"><span data-i18n="搜索数据集名称、简介或标签">Search dataset names, descriptions, or tags</span></label>
+              <input type="search" id="dataset-search" placeholder="Search names, properties, or keywords…" data-i18n-placeholder="搜索名称、性质或关键词…" autocomplete="off">
+              <button id="clear-search" type="button" aria-label="Clear search" data-i18n-aria-label="清空搜索" hidden>×</button>
+            </div>
+            <div class="sort-field"><label class="sr-only" for="sort-order"><span data-i18n="排序方式">Sort order</span></label><select id="sort-order"><option value="source" data-i18n="分类内时间：由新到旧">Newest within category</option><option value="newest" data-i18n="时间：由新到旧">Newest first</option><option value="oldest" data-i18n="时间：由旧到新">Oldest first</option></select><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></div>
+          </div>
+          <div class="results-line"><p id="results-count" role="status" aria-live="polite">Showing all 78 entries</p><span>DATASET DIRECTORY</span></div>
+          <div id="dataset-list"></div>
+          <div id="empty-state" class="empty-state" hidden><span class="empty-symbol">⌕</span><h3><span data-i18n="暂时没有匹配的数据集">No matching datasets</span></h3><p><span data-i18n="试试其他关键词，或查看全部研究分类。">Try other keywords or browse all categories.</span></p><button type="button" id="reset-filters" class="solid-button"><span data-i18n="重置搜索与分类">Reset search and categories</span></button></div>
+          <div class="list-end" id="list-end"><span></span><p><span data-i18n="每一份数据，都是一次探索的起点">Every dataset is a starting point for discovery</span></p><span></span></div>
+        </div>
+      </section>
+    </div>
+    <div id="detail-view" hidden></div>
+  </main>
+
+  <footer class="site-footer page-width"><a class="footer-brand" href="#/">Polymer Atlas<span>.</span></a><p><span data-i18n="聚合物数据资源图谱 · 基于《数据集收集与分类》整理">Polymer data resources · Curated from the repository catalog</span></p><button type="button" id="footer-about"><span data-i18n="内容与来源说明">Content and sources</span></button></footer>
+
+  <dialog id="about-dialog" aria-labelledby="about-title"><div class="dialog-top"><span class="eyebrow">ABOUT THE ATLAS</span><button type="button" id="close-about" aria-label="Close about dialog" data-i18n-aria-label="关闭说明">×</button></div><h2 id="about-title"><span data-i18n="为研究寻找数据，">Find data for research.</span><br><span data-i18n="让发现有迹可循。">Keep discovery traceable.</span></h2><p><span data-i18n="Polymer Atlas 将仓库维护的聚合物数据集资源整理为可浏览、可检索的聚合物科学数据资源目录，共收录">Polymer Atlas is a searchable directory of polymer data resources curated in this repository. It contains </span><span id="about-entry-count">78</span><span data-i18n="个条目、"> entries across </span><span id="about-category-count">9</span><span data-i18n="个研究分类。"> research categories.</span></p><p><span data-i18n="条目中的日期、期刊、规模和描述均来自仓库类别文件；分类标签由描述中的关键词整理。资源目录也包含数据库、模拟平台、模型配套数据与评估框架，条目数不等于独立数据集的去重数量。">Dates, venues, sizes, and descriptions come from the category files. The collection includes databases, simulation platforms, model-associated data, and evaluation frameworks; entry counts are not deduplicated dataset counts.</span></p><p><span data-i18n="同名资源、不同版本、实验与计算标签的区别保留在详情中。尚未提供的信息明确标记，外部资源以原资料中的地址为准。">Details retain distinctions between similarly named resources, versions, and experimental or computed labels. Missing information is marked explicitly, and external links follow the curated sources.</span></p><div class="dialog-resources"><a id="download-data" href="datasets.json" download="polymer-atlas-datasets.json"><span data-i18n="下载目录数据 JSON">Download catalog JSON</span></a><button type="button" id="close-about-bottom"><span data-i18n="继续浏览">Continue browsing</span></button></div></dialog>
+  <noscript><p class="noscript"><span data-i18n="请启用 JavaScript 以浏览数据集目录。也可以直接查看">Enable JavaScript to browse the directory, or view the </span><a href="datasets.json"><span data-i18n="完整数据 JSON">complete JSON catalog</span></a>。</p></noscript>
+<script>
+window.POLYMER_DATA = {
+  "categories": [
+    {
+      "id": 1,
+      "slug": "01-properties",
+      "name": "General Polymer Property Databases",
+      "question": "What physical, chemical, and functional properties does a given polymer have?",
+      "english": "properties",
+      "i18n": {
+        "zh-CN": {
+          "name": "综合性聚合物性质数据库",
+          "question": "已知一种聚合物，它具有哪些物理、化学及功能性质？"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "slug": "02-virtual-structures",
+      "name": "Virtual Polymer Structure Libraries",
+      "question": "Which new polymer structures can be constructed in principle?",
+      "english": "virtual structures",
+      "i18n": {
+        "zh-CN": {
+          "name": "虚拟聚合物结构库",
+          "question": "理论上能够构建哪些新的聚合物？"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "slug": "03-simulation-3d",
+      "name": "Computational Simulation and 3D Structure Databases",
+      "question": "How do polymers arrange, move, and interact at atomic and molecular scales to produce macroscopic properties?",
+      "english": "simulation 3d",
+      "i18n": {
+        "zh-CN": {
+          "name": "计算模拟与三维结构数据库",
+          "question": "聚合物在原子及分子尺度下如何排列、运动、相互作用并产生宏观性质？"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "slug": "04-solubility-phases",
+      "name": "Solubility and Phase Behavior Databases",
+      "question": "Are polymers compatible with solvents or other polymers, and which phase structures do they form?",
+      "english": "solubility phases",
+      "i18n": {
+        "zh-CN": {
+          "name": "溶解性与相行为数据库",
+          "question": "聚合物与溶剂或其他聚合物能否相容，以及会形成什么相结构？"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "slug": "05-functional-materials",
+      "name": "Functional Polymer Property Databases",
+      "question": "Can polymers meet the performance requirements of batteries, photovoltaics, membrane separation, and other applications?",
+      "english": "functional materials",
+      "i18n": {
+        "zh-CN": {
+          "name": "功能聚合物性质数据库",
+          "question": "聚合物能否满足电池、光伏、膜分离等特定应用的性能要求？"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "slug": "06-synthesis-processing",
+      "name": "Synthesis and Processing Databases",
+      "question": "Which feedstocks, reaction conditions, and processing parameters produce the desired materials and microstructures?",
+      "english": "synthesis processing",
+      "i18n": {
+        "zh-CN": {
+          "name": "合成与加工工艺数据库",
+          "question": "使用哪些原料、反应条件和加工参数，能够得到所需材料及微观结构？"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "slug": "07-sustainability",
+      "name": "Sustainable and Biodegradable Polymer Databases",
+      "question": "Are the materials biodegradable, recyclable, or associated with lower environmental risks?",
+      "english": "sustainability",
+      "i18n": {
+        "zh-CN": {
+          "name": "可持续与可降解聚合物数据库",
+          "question": "材料是否具有可降解、可回收、低环境风险等特征？"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "slug": "08-characterization",
+      "name": "Experimental Characterization Databases",
+      "question": "Can spectra, images, and other experimental signals identify polymer types or microstructures?",
+      "english": "characterization",
+      "i18n": {
+        "zh-CN": {
+          "name": "实验表征数据库",
+          "question": "能否通过光谱、图像及实验信号识别聚合物种类或微观结构？"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "slug": "09-ai-benchmarks",
+      "name": "AI Evaluation Benchmarks",
+      "question": "How accurately can AI models perform polymer research tasks?",
+      "english": "ai benchmarks",
+      "i18n": {
+        "zh-CN": {
+          "name": "AI 评估基准",
+          "question": "人工智能模型能否准确完成聚合物科研相关任务？"
+        }
+      }
+    }
+  ],
+  "datasets": [
+    {
+      "id": "ds-05a8db51ed9c",
+      "category": 1,
+      "date": "2026.06",
+      "journal": "Digital Discovery",
+      "name": "ADEPT-PolyGraphMT",
+      "notes": "Approximately 61,730 records across 28 properties; multi-fidelity polymer property prediction.",
+      "tags": [
+        "General Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/sobinalosious/PolyGraphMT",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1039/d6dd00206d",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 0,
+      "record": [
+        "2026.06",
+        "Digital Discovery",
+        "[ADEPT\\-PolyGraphMT](https://doi.org/10.1039/d6dd00206d)",
+        "https://github.com/sobinalosious/PolyGraphMT",
+        "Approximately 61,730 records across 28 properties; multi-fidelity polymer property prediction."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "ADEPT-PolyGraphMT",
+          "notes": "约61,730条记录、28项性质；多保真度聚合物性质预测。",
+          "resourceNote": "",
+          "tags": [
+            "综合性聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-d8ba5825fbda",
+      "category": 1,
+      "date": "2025.11",
+      "journal": "arXiv",
+      "name": "PolyOmics",
+      "notes": "100,000+ polymers, 20 system classes, and 62 computed properties; MD-based polymer property data.",
+      "tags": [
+        "General Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://huggingface.co/datasets/yhayashi1986/PolyOmics",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://arxiv.org/abs/2511.11626",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 1,
+      "record": [
+        "2025.11",
+        "arXiv",
+        "[PolyOmics](https://arxiv.org/abs/2511.11626)",
+        "https://huggingface.co/datasets/yhayashi1986/PolyOmics",
+        "100,000+ polymers, 20 system classes, and 62 computed properties; MD-based polymer property data."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PolyOmics",
+          "notes": "10万余种聚合物、20类体系、62项计算性质；分子动力学聚合物性质数据。",
+          "resourceNote": "",
+          "tags": [
+            "综合性聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-3060d306cdb3",
+      "category": 1,
+      "date": "2025.10",
+      "journal": "Computational Materials",
+      "name": "PolyMetriX",
+      "notes": "8,992 source records, yielding 7,367 unique PSMILES–Tg pairs; polymer glass transition temperatures.",
+      "tags": [
+        "General Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://lamalab-org.github.io/PolyMetriX/datasets/",
+          "label": "数据集 / 仓库"
+        },
+        {
+          "url": "https://zenodo.org/records/14980914",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.nature.com/articles/s41524-025-01823-y",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 2,
+      "record": [
+        "2025.10",
+        "Computational Materials",
+        "[PolyMetriX](https://www.nature.com/articles/s41524-025-01823-y)",
+        "https://lamalab-org.github.io/PolyMetriX/datasets/ / https://zenodo.org/records/14980914",
+        "8,992 source records, yielding 7,367 unique PSMILES–Tg pairs; polymer glass transition temperatures."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PolyMetriX",
+          "notes": "8,992条来源记录、清洗后7,367组唯一PSMILES–Tg配对；聚合物玻璃化转变温度。",
+          "resourceNote": "",
+          "tags": [
+            "综合性聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-c78df715d4a0",
+      "category": 1,
+      "date": "2025.02",
+      "journal": "Chemical Science",
+      "name": "OMG_PhysicalProperties",
+      "notes": "Approximately 12 million repeating units and 25 computed properties; monomer-level polymer chemical and physical properties.",
+      "tags": [
+        "General Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://zenodo.org/records/13863778",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1039/d4sc08617a",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 3,
+      "record": [
+        "2025.02",
+        "Chemical Science",
+        "[OMG\\_PhysicalProperties](https://doi.org/10.1039/d4sc08617a)",
+        "https://zenodo.org/records/13863778",
+        "Approximately 12 million repeating units and 25 computed properties; monomer-level polymer chemical and physical properties."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "OMG_PhysicalProperties",
+          "notes": "约1,200万种重复单元、25项计算性质；聚合物单体级化学与物理性质。",
+          "resourceNote": "",
+          "tags": [
+            "综合性聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-cee7d7abb703",
+      "category": 1,
+      "date": "2024.12",
+      "journal": "Computations Materials",
+      "name": "MaterialsBERT",
+      "notes": "Over one million records for 106,000+ polymers and 24 properties; literature-derived polymer property data.",
+      "tags": [
+        "General Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://huggingface.co/pranav-s/MaterialsBERT",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.nature.com/articles/s43246-024-00708-9",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 4,
+      "record": [
+        "2024.12",
+        "Computations Materials",
+        "[MaterialsBERT](https://www.nature.com/articles/s43246-024-00708-9)",
+        "https://huggingface.co/pranav-s/MaterialsBERT",
+        "Over one million records for 106,000+ polymers and 24 properties; literature-derived polymer property data."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "MaterialsBERT",
+          "notes": "超过100万条记录、10.6万种聚合物、24项性质；文献挖掘的聚合物性质数据。",
+          "resourceNote": "",
+          "tags": [
+            "综合性聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-ebbe17e29325",
+      "category": 1,
+      "date": "2024.11",
+      "journal": "Angew. Chem. Int. Ed.",
+      "name": "PolyAGM",
+      "notes": "91 bio-based ABA triblock copolymers; thermal and mechanical properties of thermoplastic elastomers.",
+      "tags": [
+        "General Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/davidkmarzagao/polyAGM",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1002/anie.202411097",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 5,
+      "record": [
+        "2024.11",
+        "Angew\\. Chem\\. Int\\. Ed\\.",
+        "[PolyAGM](https://doi.org/10.1002/anie.202411097)",
+        "https://github.com/davidkmarzagao/polyAGM",
+        "91 bio-based ABA triblock copolymers; thermal and mechanical properties of thermoplastic elastomers."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PolyAGM",
+          "notes": "91种生物基ABA三嵌段共聚物；热塑性弹性体的热学与力学性质。",
+          "resourceNote": "",
+          "tags": [
+            "综合性聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-63a489832ee0",
+      "category": 1,
+      "date": "2024.08",
+      "journal": "-",
+      "name": "polyVERSE",
+      "notes": "Size varies by subdataset; virtual structures and experimental, simulated, and predicted polymer properties.",
+      "tags": [
+        "General Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://zenodo.org/records/13352644",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://zenodo.org/records/13352644",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 6,
+      "record": [
+        "2024.08",
+        "\\-",
+        "[polyVERSE](https://zenodo.org/records/13352644)",
+        "https://zenodo.org/records/13352644",
+        "Size varies by subdataset; virtual structures and experimental, simulated, and predicted polymer properties."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "polyVERSE",
+          "notes": "规模因子数据集而异；虚拟聚合物结构及实验、模拟与预测性质。",
+          "resourceNote": "",
+          "tags": [
+            "综合性聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-374844ba99db",
+      "category": 1,
+      "date": "2024.07",
+      "journal": "Sci. technol. adv. material, Meth.",
+      "name": "PoLyInfo",
+      "notes": "Over 500,000 records; polymer structures, processing, and physical properties.",
+      "tags": [
+        "General Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://polymer.nims.go.jp/en/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1080/27660400.2024.2354649",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 7,
+      "record": [
+        "2024.07",
+        "Sci\\. technol\\. adv\\. material, Meth\\.",
+        "[PoLyInfo](https://doi.org/10.1080/27660400.2024.2354649)",
+        "https://polymer.nims.go.jp/en/",
+        "Over 500,000 records; polymer structures, processing, and physical properties."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PoLyInfo",
+          "notes": "超过50万条记录；聚合物结构、加工与物理性质。",
+          "resourceNote": "",
+          "tags": [
+            "综合性聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-87624dedf446",
+      "category": 1,
+      "date": "2023.10",
+      "journal": "Macromolecules",
+      "name": "PolyID",
+      "notes": "1,791 experimental polymers and approximately 1.4 million candidates; eight polymer properties and sustainable materials design.",
+      "tags": [
+        "General Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/NatLabRockies/polyID",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acs.macromol.3c00994",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 8,
+      "record": [
+        "2023.10",
+        "Macromolecules",
+        "[PolyID](https://doi.org/10.1021/acs.macromol.3c00994)",
+        "https://github.com/NatLabRockies/polyID<br>",
+        "1,791 experimental polymers and approximately 1.4 million candidates; eight polymer properties and sustainable materials design."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PolyID",
+          "notes": "1,791种实验聚合物及约140万种候选结构；8项性质与可持续材料设计。",
+          "resourceNote": "",
+          "tags": [
+            "综合性聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-1e937e05d305",
+      "category": 1,
+      "date": "2018.11",
+      "journal": "APL Materials",
+      "name": "NanoMine schema",
+      "notes": "Size not specified; standardized composition, processing, microstructure, and property data for polymer nanocomposites.",
+      "tags": [
+        "General Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://figshare.com/authors/Material_Characterization/16866117",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1063/1.5046839",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 9,
+      "record": [
+        "2018.11",
+        "APL Materials",
+        "[NanoMine schema](https://doi.org/10.1063/1.5046839)",
+        "https://figshare.com/authors/Material_Characterization/16866117",
+        "Size not specified; standardized composition, processing, microstructure, and property data for polymer nanocomposites."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "NanoMine schema",
+          "notes": "规模未注明；聚合物纳米复合材料的组成、加工、微观结构与性质数据标准。",
+          "resourceNote": "",
+          "tags": [
+            "综合性聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-3ff50ea0f6be",
+      "category": 1,
+      "date": "2018.07",
+      "journal": "J. Phys. Chem. C",
+      "name": "Polymer Genome",
+      "notes": "Size not specified; polymer property prediction and materials screening.",
+      "tags": [
+        "General Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://www.polymergenome.org/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acs.jpcc.8b02913",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 10,
+      "record": [
+        "2018.07",
+        "J\\. Phys\\. Chem\\. C",
+        "[Polymer Genome](https://doi.org/10.1021/acs.jpcc.8b02913)",
+        "https://www.polymergenome.org/",
+        "Size not specified; polymer property prediction and materials screening."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Polymer Genome",
+          "notes": "规模未注明；聚合物性质预测与材料筛选。",
+          "resourceNote": "",
+          "tags": [
+            "综合性聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-079e44cb6a68",
+      "category": 1,
+      "date": "2011.09",
+      "journal": "IEEE EIDWT",
+      "name": "PolyInfo",
+      "notes": "Approximately 100 property types; experimental thermal, electrical, mechanical, and optical polymer data.",
+      "tags": [
+        "General Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://polymer.nims.go.jp/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://ieeexplore.ieee.org/document/6076416",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 11,
+      "record": [
+        "2011.09",
+        "IEEE EIDWT",
+        "[PolyInfo](https://ieeexplore.ieee.org/document/6076416)",
+        "https://polymer.nims.go.jp/",
+        "Approximately 100 property types; experimental thermal, electrical, mechanical, and optical polymer data."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PolyInfo",
+          "notes": "约100种性质；聚合物热学、电学、力学与光学实验数据。",
+          "resourceNote": "",
+          "tags": [
+            "综合性聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-d8394bd1fde2",
+      "category": 2,
+      "date": "2026.05",
+      "journal": "preprints",
+      "name": "Exploring the Reaction-Guided",
+      "notes": "Over 289 million generated repeating units, with an approximately 10-million-structure public subset; reaction-guided polymer generation.",
+      "tags": [
+        "Virtual Polymer Structure Libraries"
+      ],
+      "resources": [
+        {
+          "url": "https://zenodo.org/records/21878520",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.preprints.org/manuscript/202605.0977",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 12,
+      "record": [
+        "2026.05",
+        "preprints",
+        "[Exploring the Reaction\\-Guided](https://www.preprints.org/manuscript/202605.0977)",
+        "https://zenodo.org/records/21878520",
+        "Over 289 million generated repeating units, with an approximately 10-million-structure public subset; reaction-guided polymer generation."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Exploring the Reaction-Guided",
+          "notes": "生成超过2.89亿种重复单元，公开子集约1,000万种；反应引导的聚合物生成。",
+          "resourceNote": "",
+          "tags": [
+            "虚拟聚合物结构库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-7751420cda6f",
+      "category": 2,
+      "date": "2025.06",
+      "journal": "npj computational materials",
+      "name": "An informatics framework for the design",
+      "notes": "Over seven million hypothetical polymers across nine classes; synthesizable and recyclable polymer design.",
+      "tags": [
+        "Virtual Polymer Structure Libraries"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/Ramprasad-Group/polyVERSE",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.nature.com/articles/s41524-025-01683-6",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 13,
+      "record": [
+        "2025.06",
+        "npj computational materials",
+        "[An informatics framework for the design](https://www.nature.com/articles/s41524-025-01683-6)",
+        "https://github.com/Ramprasad-Group/polyVERSE<br>",
+        "Over seven million hypothetical polymers across nine classes; synthesizable and recyclable polymer design."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "An informatics framework for the design",
+          "notes": "超过700万种假想聚合物、9类结构；可合成与可回收聚合物设计。",
+          "resourceNote": "",
+          "tags": [
+            "虚拟聚合物结构库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-96f59388567c",
+      "category": 2,
+      "date": "2024.10",
+      "journal": "Digital Discovery",
+      "name": "PolyUniverse",
+      "notes": "Nine polymer classes: eight with over one million structures each and 10,000 PBI structures; virtual polymer design.",
+      "tags": [
+        "Virtual Polymer Structure Libraries"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/ytl0410/PolyUniverse",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1039/d4dd00196f",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 14,
+      "record": [
+        "2024.10",
+        "Digital Discovery",
+        "[PolyUniverse](https://doi.org/10.1039/d4dd00196f)",
+        "https://github.com/ytl0410/PolyUniverse",
+        "Nine polymer classes: eight with over one million structures each and 10,000 PBI structures; virtual polymer design."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PolyUniverse",
+          "notes": "9类聚合物：8类各超过100万种，PBI为1万种；虚拟聚合物设计。",
+          "resourceNote": "",
+          "tags": [
+            "虚拟聚合物结构库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-3b47ce38248c",
+      "category": 2,
+      "date": "2023.09",
+      "journal": "JCIM",
+      "name": "SMiPoly",
+      "notes": "169,347 virtual structures across seven polymer classes; rule-based polymer structure generation.",
+      "tags": [
+        "Virtual Polymer Structure Libraries"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/PEJpOhno/SMiPoly",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acs.jcim.3c00329",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 15,
+      "record": [
+        "2023.09",
+        "JCIM",
+        "[SMiPoly](https://doi.org/10.1021/acs.jcim.3c00329)",
+        "https://github.com/PEJpOhno/SMiPoly",
+        "169,347 virtual structures across seven polymer classes; rule-based polymer structure generation."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "SMiPoly",
+          "notes": "169,347种虚拟结构、7类聚合物；基于规则的聚合物结构生成。",
+          "resourceNote": "",
+          "tags": [
+            "虚拟聚合物结构库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-8c1659057791",
+      "category": 2,
+      "date": "2023.08",
+      "journal": "ACS Polymers Au",
+      "name": "Open Macromolecular Genome (OMG)",
+      "notes": "Nearly 12 million repeating units from 77,281 monomers; synthetically accessible polymer structures and reaction pathways.",
+      "tags": [
+        "Virtual Polymer Structure Libraries"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/TheJacksonLab/OpenMacromolecularGenome",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acspolymersau.3c00003",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 16,
+      "record": [
+        "2023.08",
+        "ACS Polymers Au",
+        "[Open Macromolecular Genome \\(OMG\\)](https://doi.org/10.1021/acspolymersau.3c00003)",
+        "https://github.com/TheJacksonLab/OpenMacromolecularGenome",
+        "Nearly 12 million repeating units from 77,281 monomers; synthetically accessible polymer structures and reaction pathways."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Open Macromolecular Genome (OMG)",
+          "notes": "由77,281种单体生成近1,200万种重复单元；可合成聚合物结构与反应路径。",
+          "resourceNote": "",
+          "tags": [
+            "虚拟聚合物结构库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-826305c0b78f",
+      "category": 2,
+      "date": "2023.07",
+      "journal": "Nature Communication",
+      "name": "polyBert / PolyOne Data",
+      "notes": "100 million hypothetical polymer structures with 29 predicted properties; polymer representations and structure–property modeling.",
+      "tags": [
+        "Virtual Polymer Structure Libraries"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/menghaoyoung/polyBERT",
+          "label": "数据集 / 仓库"
+        },
+        {
+          "url": "https://zenodo.org/records/7766806",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.nature.com/articles/s41467-023-39868-6",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 17,
+      "record": [
+        "2023.07",
+        "Nature Communication",
+        "[polyBert](https://www.nature.com/articles/s41467-023-39868-6) / PolyOne Data",
+        "https://github.com/menghaoyoung/polyBERT / https://zenodo.org/records/7766806",
+        "100 million hypothetical polymer structures with 29 predicted properties; polymer representations and structure–property modeling."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "polyBert / PolyOne Data",
+          "notes": "1亿种假想聚合物结构、29项预测性质；聚合物表征与结构–性质建模。",
+          "resourceNote": "",
+          "tags": [
+            "虚拟聚合物结构库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-a3c0cc092d3d",
+      "category": 2,
+      "date": "2020.10",
+      "journal": "JCIM",
+      "name": "PI1M v1/v2",
+      "notes": "Over one million virtual polymer structures; p-SMILES-based polymer chemical space.",
+      "tags": [
+        "Virtual Polymer Structure Libraries"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/RUIMINMA1996/PI1M",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://acs.figshare.com/articles/journal_contribution/PI1M_A_Benchmark_Database_for_Polymer_Informatics/13067572?file=25002061",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 18,
+      "record": [
+        "2020.10",
+        "JCIM",
+        "[PI1M v1/v2](https://acs.figshare.com/articles/journal_contribution/PI1M_A_Benchmark_Database_for_Polymer_Informatics/13067572?file=25002061)",
+        "https://github.com/RUIMINMA1996/PI1M",
+        "Over one million virtual polymer structures; p-SMILES-based polymer chemical space."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PI1M v1/v2",
+          "notes": "超过100万种虚拟聚合物结构；基于p-SMILES的聚合物化学空间。",
+          "resourceNote": "",
+          "tags": [
+            "虚拟聚合物结构库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-c420eb1243ce",
+      "category": 3,
+      "date": "2026.11",
+      "journal": "NC",
+      "name": "SimPoly",
+      "notes": "130-polymer experimental benchmark with associated quantum calculations; polymer interatomic potentials and physical properties.",
+      "tags": [
+        "Computational Simulation and 3D Structure Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/microsoft/simpoly",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1038/s41467-026-78736-x",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 19,
+      "record": [
+        "2026.11",
+        "NC",
+        "[SimPoly](https://doi.org/10.1038/s41467-026-78736-x)",
+        "https://github.com/microsoft/simpoly",
+        "130-polymer experimental benchmark with associated quantum calculations; polymer interatomic potentials and physical properties."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "SimPoly",
+          "notes": "130种聚合物实验基准及配套量子计算；聚合物原子间势与物理性质。",
+          "resourceNote": "",
+          "tags": [
+            "计算模拟与三维结构数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-46f849e9d3de",
+      "category": 3,
+      "date": "2026.08",
+      "journal": "Scientific Data",
+      "name": "Polymer MD",
+      "notes": "1,095 records from 198 papers across six properties; literature-derived polymer MD property data.",
+      "tags": [
+        "Computational Simulation and 3D Structure Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://polydatabase.com/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.nature.com/articles/s41597-026-08045-x",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 20,
+      "record": [
+        "2026.08",
+        "Scientific Data",
+        "[Polymer MD](https://www.nature.com/articles/s41597-026-08045-x)",
+        "https://polydatabase.com/",
+        "1,095 records from 198 papers across six properties; literature-derived polymer MD property data."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Polymer MD",
+          "notes": "来自198篇论文的1,095条记录、6项性质；文献整理的聚合物分子动力学性质。",
+          "resourceNote": "",
+          "tags": [
+            "计算模拟与三维结构数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-3efea218cb5b",
+      "category": 3,
+      "date": "2026.04",
+      "journal": "arXiv",
+      "name": "OPoly26",
+      "notes": "Over 6.57 million structures and 1.2 billion atoms; DFT energies and forces for polymer interatomic potentials.",
+      "tags": [
+        "Computational Simulation and 3D Structure Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://huggingface.co/facebook/OMol25",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://arxiv.org/abs/2512.23117",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 21,
+      "record": [
+        "2026.04",
+        "arXiv",
+        "[OPoly26](https://arxiv.org/abs/2512.23117)",
+        "https://huggingface.co/facebook/OMol25",
+        "Over 6.57 million structures and 1.2 billion atoms; DFT energies and forces for polymer interatomic potentials."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "OPoly26",
+          "notes": "超过657万种结构、12亿个原子；聚合物原子间势的DFT能量与原子力数据。",
+          "resourceNote": "",
+          "tags": [
+            "计算模拟与三维结构数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-880f0c92f2a2",
+      "category": 3,
+      "date": "2025.10",
+      "journal": "Soft Matter",
+      "name": "Effect of shear flow and precursor",
+      "notes": "10,800 MD simulations and 216,000 snapshots; shear-dependent single-chain nanoparticle morphology.",
+      "tags": [
+        "Computational Simulation and 3D Structure Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://zenodo.org/records/17203738",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1039/d5sm00729a",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 22,
+      "record": [
+        "2025.10",
+        "Soft Matter",
+        "[Effect of shear flow and precursor](https://doi.org/10.1039/d5sm00729a)",
+        "https://zenodo.org/records/17203738",
+        "10,800 MD simulations and 216,000 snapshots; shear-dependent single-chain nanoparticle morphology."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Effect of shear flow and precursor",
+          "notes": "10,800次分子动力学模拟、216,000个快照；剪切条件下的单链纳米粒子形貌。",
+          "resourceNote": "",
+          "tags": [
+            "计算模拟与三维结构数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-e67244e1ab90",
+      "category": 3,
+      "date": "2025.09",
+      "journal": "Chemistry of Materials",
+      "name": "polyChainStructures",
+      "notes": "3,855 DFT-optimized periodic polymer chains, up to 208 atoms each; atomic structures and band gaps.",
+      "tags": [
+        "Computational Simulation and 3D Structure Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://khazana.gatech.edu/dataset/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acs.chemmater.5c01644",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 23,
+      "record": [
+        "2025.09",
+        "Chemistry of Materials",
+        "[polyChainStructures](https://doi.org/10.1021/acs.chemmater.5c01644)",
+        "https://khazana.gatech.edu/dataset/",
+        "3,855 DFT-optimized periodic polymer chains, up to 208 atoms each; atomic structures and band gaps."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "polyChainStructures",
+          "notes": "3,855种DFT优化的周期聚合物链，每种最多208个原子；原子结构与带隙。",
+          "resourceNote": "",
+          "tags": [
+            "计算模拟与三维结构数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-646f0521b828",
+      "category": 3,
+      "date": "2025.05",
+      "journal": "Macromolecules",
+      "name": "ToPoRg-18k",
+      "notes": "18,450 polymer structures; topology-dependent conformations and radius-of-gyration distributions.",
+      "tags": [
+        "Computational Simulation and 3D Structure Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://zenodo.org/records/13619701",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://pubs.acs.org/mamobx/article-abstract/58/10/4971/3748053/Physics-Guided-Neural-Networks-for-Transferable?redirectedFrom=fulltext",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 24,
+      "record": [
+        "2025.05",
+        "Macromolecules",
+        "[ToPoRg\\-18k](https://pubs.acs.org/mamobx/article-abstract/58/10/4971/3748053/Physics-Guided-Neural-Networks-for-Transferable?redirectedFrom=fulltext)",
+        "https://zenodo.org/records/13619701",
+        "18,450 polymer structures; topology-dependent conformations and radius-of-gyration distributions."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "ToPoRg-18k",
+          "notes": "18,450种聚合物结构；拓扑相关构象与回转半径分布。",
+          "resourceNote": "",
+          "tags": [
+            "计算模拟与三维结构数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-540fc5bf34a3",
+      "category": 3,
+      "date": "2025.04",
+      "journal": "ICML2025",
+      "name": "PolyConf",
+      "notes": "Over 50,000 conformations, averaging approximately 2,000 atoms each; 3D polymer structure generation.",
+      "tags": [
+        "Computational Simulation and 3D Structure Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/FanmengWang/PolyConf",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://arxiv.org/abs/2504.08859",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 25,
+      "record": [
+        "2025.04",
+        "ICML2025",
+        "[PolyConf](https://arxiv.org/abs/2504.08859)",
+        "https://github.com/FanmengWang/PolyConf",
+        "Over 50,000 conformations, averaging approximately 2,000 atoms each; 3D polymer structure generation."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PolyConf",
+          "notes": "超过5万种构象，平均每种约2,000个原子；聚合物三维结构生成。",
+          "resourceNote": "",
+          "tags": [
+            "计算模拟与三维结构数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-a3a36572668a",
+      "category": 3,
+      "date": "2024.06",
+      "journal": "computational materials",
+      "name": "ToPoRg-1342",
+      "notes": "1,342 polymer chains across six topologies; coarse-grained conformations and radii of gyration.",
+      "tags": [
+        "Computational Simulation and 3D Structure Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://zenodo.org/records/10672434",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.nature.com/articles/s41524-024-01328-0",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 26,
+      "record": [
+        "2024.06",
+        "computational materials",
+        "[ToPoRg\\-1342](https://www.nature.com/articles/s41524-024-01328-0)",
+        "https://zenodo.org/records/10672434",
+        "1,342 polymer chains across six topologies; coarse-grained conformations and radii of gyration."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "ToPoRg-1342",
+          "notes": "1,342条聚合物链、6类拓扑；粗粒化构象与回转半径。",
+          "resourceNote": "",
+          "tags": [
+            "计算模拟与三维结构数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-d51a24bb06db",
+      "category": 3,
+      "date": "2023.11",
+      "journal": "APL Machine Learning",
+      "name": "A cloud platform for sharing ",
+      "notes": "5,962 polymer–lithium salt systems; MD trajectories and ion transport properties of polymer electrolytes.",
+      "tags": [
+        "Computational Simulation and 3D Structure Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://data.matr.io/htp/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1063/5.0160937",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 27,
+      "record": [
+        "2023.11",
+        "APL Machine Learning",
+        "[A cloud platform for sharing ](https://doi.org/10.1063/5.0160937)",
+        "https://data.matr.io/htp/<br>",
+        "5,962 polymer–lithium salt systems; MD trajectories and ion transport properties of polymer electrolytes."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "A cloud platform for sharing ",
+          "notes": "5,962种聚合物–锂盐体系；聚合物电解质的分子动力学轨迹与离子传输性质。",
+          "resourceNote": "",
+          "tags": [
+            "计算模拟与三维结构数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-c2606cdde1ca",
+      "category": 3,
+      "date": "2023.06",
+      "journal": "ACS Polymers Au",
+      "name": "Sequence Patterning, Morphology",
+      "notes": "7,680 single-chain nanoparticles; polymer sequence, topology, and morphology from coarse-grained simulations.",
+      "tags": [
+        "Computational Simulation and 3D Structure Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/webbtheosim/scnp_public",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acspolymersau.3c00007",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 28,
+      "record": [
+        "2023.06",
+        "ACS Polymers Au",
+        "[Sequence Patterning, Morphology](https://doi.org/10.1021/acspolymersau.3c00007)",
+        "https://github.com/webbtheosim/scnp_public",
+        "7,680 single-chain nanoparticles; polymer sequence, topology, and morphology from coarse-grained simulations."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Sequence Patterning, Morphology",
+          "notes": "7,680个单链纳米粒子；粗粒化模拟的聚合物序列、拓扑与形貌。",
+          "resourceNote": "",
+          "tags": [
+            "计算模拟与三维结构数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-deb1a05ec9d4",
+      "category": 3,
+      "date": "2022.11",
+      "journal": "computational materials",
+      "name": "RadonPy",
+      "notes": "1,138 homopolymers and 15 computed properties in the 2022 study; automated polymer molecular dynamics.",
+      "tags": [
+        "Computational Simulation and 3D Structure Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/RadonPy/RadonPy",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.nature.com/articles/s41524-022-00906-4",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 29,
+      "record": [
+        "2022.11",
+        "computational materials",
+        "[RadonPy](https://www.nature.com/articles/s41524-022-00906-4)",
+        "https://github.com/RadonPy/RadonPy",
+        "1,138 homopolymers and 15 computed properties in the 2022 study; automated polymer molecular dynamics."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "RadonPy",
+          "notes": "2022年研究包含1,138种均聚物、15项计算性质；自动化聚合物分子动力学。",
+          "resourceNote": "",
+          "tags": [
+            "计算模拟与三维结构数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-44604e4eb66b",
+      "category": 3,
+      "date": "2016.04",
+      "journal": "Scientific Data",
+      "name": "A polymer dataset for accelerated",
+      "notes": "1,073 polymers and related materials, with 4,292 DFT calculations; crystal structures, dielectric properties, and band gaps.",
+      "tags": [
+        "Computational Simulation and 3D Structure Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://khazana.gatech.edu/dataset/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.nature.com/articles/sdata201612",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 30,
+      "record": [
+        "2016.04",
+        "Scientific Data",
+        "[A polymer dataset for accelerated](https://www.nature.com/articles/sdata201612)",
+        "https://khazana.gatech.edu/dataset/<br>",
+        "1,073 polymers and related materials, with 4,292 DFT calculations; crystal structures, dielectric properties, and band gaps."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "A polymer dataset for accelerated",
+          "notes": "1,073种聚合物及相关材料、4,292项DFT计算；晶体结构、介电性质与带隙。",
+          "resourceNote": "",
+          "tags": [
+            "计算模拟与三维结构数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-657b97aef852",
+      "category": 4,
+      "date": "2025.01",
+      "journal": "Digital Discovery",
+      "name": "PolySol",
+      "notes": "1,818 homopolymer–solvent and 270 copolymer–solvent combinations; polymer solubility classification.",
+      "tags": [
+        "Solubility and Phase Behavior Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://zenodo.org/records/14376749",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1039/d4dd00290c",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 31,
+      "record": [
+        "2025.01",
+        "Digital Discovery",
+        "[PolySol](https://doi.org/10.1039/d4dd00290c)",
+        "https://zenodo.org/records/14376749",
+        "1,818 homopolymer–solvent and 270 copolymer–solvent combinations; polymer solubility classification."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PolySol",
+          "notes": "1,818组均聚物–溶剂组合、270组共聚物–溶剂组合；聚合物溶解性分类。",
+          "resourceNote": "",
+          "tags": [
+            "溶解性与相行为数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-64542c33dd00",
+      "category": 4,
+      "date": "2025.01",
+      "journal": "Polymer Science",
+      "name": "Diblock SAXS phase-identification data",
+      "notes": "364 SAXS curves across four polymer classes and six nanophases; diblock copolymer phase identification.",
+      "tags": [
+        "Solubility and Phase Behavior Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/UncertaintyQuantification/automated_polymer_phase_identification",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/pol.20241063",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 32,
+      "record": [
+        "2025.01",
+        "Polymer Science",
+        "[Diblock SAXS phase\\-identification data](https://onlinelibrary.wiley.com/doi/full/10.1002/pol.20241063)",
+        "https://github.com/UncertaintyQuantification/automated_polymer_phase_identification",
+        "364 SAXS curves across four polymer classes and six nanophases; diblock copolymer phase identification."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Diblock SAXS phase-identification data",
+          "notes": "364条SAXS曲线、4类聚合物、6种纳米相；二嵌段共聚物相结构识别。",
+          "resourceNote": "",
+          "tags": [
+            "溶解性与相行为数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-405ff21664b9",
+      "category": 4,
+      "date": "2024.12",
+      "journal": "The Journal of Physical Chemistry B",
+      "name": "Polymer-Solubility-Data_Crystal",
+      "notes": "30 polymers and 45 solvents; experimental solubility, turbidity, and solution-processing data.",
+      "tags": [
+        "Solubility and Phase Behavior Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/mona2442/Polymer-Solubility-Data_Crystal16",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acs.jpcb.4c06500",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 33,
+      "record": [
+        "2024.12",
+        "The Journal of Physical Chemistry B",
+        "[Polymer\\-Solubility\\-Data\\_Crystal](https://doi.org/10.1021/acs.jpcb.4c06500)",
+        "https://github.com/mona2442/Polymer-Solubility-Data_Crystal16<br>",
+        "30 polymers and 45 solvents; experimental solubility, turbidity, and solution-processing data."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Polymer-Solubility-Data_Crystal",
+          "notes": "30种聚合物、45种溶剂；实验溶解性、浊度与溶液加工数据。",
+          "resourceNote": "",
+          "tags": [
+            "溶解性与相行为数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-6e21ed1374b5",
+      "category": 4,
+      "date": "2024.08",
+      "journal": "JCIM",
+      "name": "BCDB",
+      "notes": "Over 5,400 experimental records, plus SCFT phase diagrams; block copolymer self-assembly and phase behavior.",
+      "tags": [
+        "Solubility and Phase Behavior Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://acdc.alcf.anl.gov/mdf/detail/bcdb_v1.3/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acs.jcim.4c00242",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 34,
+      "record": [
+        "2024.08",
+        "JCIM",
+        "[BCDB](https://doi.org/10.1021/acs.jcim.4c00242)",
+        "https://acdc.alcf.anl.gov/mdf/detail/bcdb_v1.3/",
+        "Over 5,400 experimental records, plus SCFT phase diagrams; block copolymer self-assembly and phase behavior."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "BCDB",
+          "notes": "超过5,400条实验记录及SCFT相图；嵌段共聚物自组装与相行为。",
+          "resourceNote": "",
+          "tags": [
+            "溶解性与相行为数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-022e1c84e51b",
+      "category": 4,
+      "date": "2023.07",
+      "journal": "Macromolecules / Figshare",
+      "name": "MTL_ChiParameter",
+      "notes": "9,575 computed polymer–solvent pairs, plus experimental data; Flory–Huggins interaction parameters and solubility.",
+      "tags": [
+        "Solubility and Phase Behavior Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/yoshida-lab/MTL_ChiParameter",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acs.macromol.2c02600",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 35,
+      "record": [
+        "2023.07",
+        "Macromolecules / Figshare",
+        "[MTL\\_ChiParameter](https://doi.org/10.1021/acs.macromol.2c02600)",
+        "https://github.com/yoshida-lab/MTL_ChiParameter",
+        "9,575 computed polymer–solvent pairs, plus experimental data; Flory–Huggins interaction parameters and solubility."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "MTL_ChiParameter",
+          "notes": "9,575组计算聚合物–溶剂配对及实验数据；Flory–Huggins相互作用参数与溶解性。",
+          "resourceNote": "",
+          "tags": [
+            "溶解性与相行为数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-123147bf075b",
+      "category": 4,
+      "date": "2022.03",
+      "journal": "Macromolecules",
+      "name": "Predicting Phase Behavior of Linear",
+      "notes": "6,524 cloud-point observations for 97 polymer–solvent pairs; binary polymer solution phase behavior.",
+      "tags": [
+        "Solubility and Phase Behavior Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://doi.org/10.1021/acs.macromol.2c00245",
+          "label": "数据集 / 仓库"
+        },
+        {
+          "url": "https://pppdb.uchicago.edu/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acs.macromol.2c00245",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 36,
+      "record": [
+        "2022.03",
+        "Macromolecules",
+        "[Predicting Phase Behavior of Linear](https://doi.org/10.1021/acs.macromol.2c00245)",
+        "https://doi.org/10.1021/acs.macromol.2c00245 / https://pppdb.uchicago.edu/ (related cloud-point subdatabase)",
+        "6,524 cloud-point observations for 97 polymer–solvent pairs; binary polymer solution phase behavior."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Predicting Phase Behavior of Linear",
+          "notes": "97组聚合物–溶剂配对、6,524个浊点观测值；二元聚合物溶液相行为。",
+          "resourceNote": "",
+          "tags": [
+            "溶解性与相行为数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-d943877738a2",
+      "category": 4,
+      "date": "2016.05",
+      "journal": "Procedia Computer Science",
+      "name": "PPPDB",
+      "notes": "Early χDB: 388 interaction parameters for 120 polymers and 30 solvents; polymer solution thermodynamics. Other subdatabases differ in size.",
+      "tags": [
+        "Solubility and Phase Behavior Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://pppdb.uchicago.edu/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1016/j.procs.2016.05.338",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 37,
+      "record": [
+        "2016.05",
+        "Procedia Computer Science",
+        "[PPPDB](https://doi.org/10.1016/j.procs.2016.05.338)",
+        "https://pppdb.uchicago.edu/",
+        "Early χDB: 388 interaction parameters for 120 polymers and 30 solvents; polymer solution thermodynamics. Other subdatabases differ in size."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PPPDB",
+          "notes": "早期χDB含388个相互作用参数、120种聚合物、30种溶剂；聚合物溶液热力学，其他子库规模另计。",
+          "resourceNote": "",
+          "tags": [
+            "溶解性与相行为数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-b0e683a11fa3",
+      "category": 5,
+      "date": "2026.09",
+      "journal": "Membrane Science",
+      "name": "polymer membrane",
+      "notes": "Repository version: 860 spectra from 204 membranes; ATR-FTIR characterization and gas permeability of polymer membranes.",
+      "tags": [
+        "Functional Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://researchportal.bath.ac.uk/en/datasets/dataset-for-from-ftir-spectra-to-gas-permeability-machine-learnin/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0376738826010653",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 38,
+      "record": [
+        "2026.09",
+        "Membrane Science",
+        "[polymer membrane](https://www.sciencedirect.com/science/article/pii/S0376738826010653)",
+        "https://researchportal.bath.ac.uk/en/datasets/dataset-for-from-ftir-spectra-to-gas-permeability-machine-learnin/",
+        "Repository version: 860 spectra from 204 membranes; ATR-FTIR characterization and gas permeability of polymer membranes."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "polymer membrane",
+          "notes": "仓库版本含204种膜、860条光谱；聚合物膜的ATR-FTIR表征与气体渗透率。",
+          "resourceNote": "",
+          "tags": [
+            "功能聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-27dd4b97d0fb",
+      "category": 5,
+      "date": "2024.08",
+      "journal": "Computational materials",
+      "name": "Gas permeability",
+      "notes": "820 polymers and 5,007 experimental records for six gases; polymer gas permeability, diffusivity, and solubility.",
+      "tags": [
+        "Functional Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/Ramprasad-Group/polyVERSE/tree/main/Other/Gas_permeability_solubility_diffusivity",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.nature.com/articles/s41524-024-01373-9",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 39,
+      "record": [
+        "2024.08",
+        "Computational materials",
+        "[Gas permeability](https://www.nature.com/articles/s41524-024-01373-9)",
+        "https://github.com/Ramprasad-Group/polyVERSE/tree/main/Other/Gas_permeability_solubility_diffusivity",
+        "820 polymers and 5,007 experimental records for six gases; polymer gas permeability, diffusivity, and solubility."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Gas permeability",
+          "notes": "820种聚合物、5,007条实验记录、6种气体；气体渗透率、扩散系数与溶解度。",
+          "resourceNote": "",
+          "tags": [
+            "功能聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-0a848be12df0",
+      "category": 5,
+      "date": "2022.08",
+      "journal": "Chemical Science",
+      "name": "VIPEA",
+      "notes": "42,966 hypothetical copolymers; computed electron affinities and ionization potentials across chain architectures.",
+      "tags": [
+        "Functional Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/coleygroup/polymer-chemprop-data",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1039/d2sc02839e",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 40,
+      "record": [
+        "2022.08",
+        "Chemical Science",
+        "[VIPEA](https://doi.org/10.1039/d2sc02839e)",
+        "https://github.com/coleygroup/polymer-chemprop-data",
+        "42,966 hypothetical copolymers; computed electron affinities and ionization potentials across chain architectures."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "VIPEA",
+          "notes": "42,966种假想共聚物；不同链架构的计算电子亲和能与电离能。",
+          "resourceNote": "",
+          "tags": [
+            "功能聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-0baa143eef3b",
+      "category": 5,
+      "date": "2022.07",
+      "journal": "Science Advancs",
+      "name": "PolymerGasMembraneML",
+      "notes": "778 experimental records for 353 polymers and nearly 10 million screening candidates; gas-separation membrane permeability.",
+      "tags": [
+        "Functional Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/jsunn-y/PolymerGasMembraneML",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.science.org/doi/10.1126/sciadv.abn9545?referrer=https%3A%2F%2Fwww.google.com.hk%2F",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 41,
+      "record": [
+        "2022.07",
+        "Science Advancs",
+        "[PolymerGasMembraneML](https://www.science.org/doi/10.1126/sciadv.abn9545?referrer=https%3A%2F%2Fwww.google.com.hk%2F)",
+        "https://github.com/jsunn-y/PolymerGasMembraneML",
+        "778 experimental records for 353 polymers and nearly 10 million screening candidates; gas-separation membrane permeability."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PolymerGasMembraneML",
+          "notes": "353种聚合物、778条实验记录及近千万种筛选候选结构；气体分离膜渗透率。",
+          "resourceNote": "",
+          "tags": [
+            "功能聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-b3c506749123",
+      "category": 5,
+      "date": "2022.01",
+      "journal": "Journal of Membrane Science",
+      "name": "Open Membrane Database",
+      "notes": "Size varies by subdatabase; reverse-osmosis and solvent-resistant nanofiltration membrane properties.",
+      "tags": [
+        "Functional Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://www.openmembranedatabase.org/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1016/j.memsci.2021.119927",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 42,
+      "record": [
+        "2022.01",
+        "Journal of Membrane Science",
+        "[Open Membrane Database](https://doi.org/10.1016/j.memsci.2021.119927)",
+        "https://www.openmembranedatabase.org/",
+        "Size varies by subdatabase; reverse-osmosis and solvent-resistant nanofiltration membrane properties."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Open Membrane Database",
+          "notes": "规模因子库而异；反渗透与耐溶剂纳滤膜性质。",
+          "resourceNote": "",
+          "tags": [
+            "功能聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-1f676f6c37f5",
+      "category": 5,
+      "date": "2021.06",
+      "journal": "Chemistry of Materials",
+      "name": "PolymerElectrolyte",
+      "notes": "5,225 conductivity measurements for 78 polymers and 655 compositions; dry solid polymer electrolytes.",
+      "tags": [
+        "Functional Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/nschauser/PolymerElectrolyte",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acs.chemmater.0c04767",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 43,
+      "record": [
+        "2021.06",
+        "Chemistry of Materials",
+        "[PolymerElectrolyte](https://doi.org/10.1021/acs.chemmater.0c04767)",
+        "https://github.com/nschauser/PolymerElectrolyte",
+        "5,225 conductivity measurements for 78 polymers and 655 compositions; dry solid polymer electrolytes."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PolymerElectrolyte",
+          "notes": "78种聚合物、655种组成、5,225个电导率测量值；干态固体聚合物电解质。",
+          "resourceNote": "",
+          "tags": [
+            "功能聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-31120d5bf780",
+      "category": 5,
+      "date": "2020.01",
+      "journal": "JACS",
+      "name": "PE-I conductivity data",
+      "notes": "Approximately 10,000 records covering 2,000+ polymer and composite systems; lithium-ion conductivity in solid polymer electrolytes.",
+      "tags": [
+        "Functional Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://www.appchem.waseda.ac.jp/~polymer/PolymerDatabase/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/jacs.9b11442",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 44,
+      "record": [
+        "2020.01",
+        "JACS",
+        "[PE\\-I conductivity data](https://doi.org/10.1021/jacs.9b11442)",
+        "https://www.appchem.waseda.ac.jp/~polymer/PolymerDatabase/",
+        "Approximately 10,000 records covering 2,000+ polymer and composite systems; lithium-ion conductivity in solid polymer electrolytes."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PE-I conductivity data",
+          "notes": "约1万条记录、2,000余种聚合物及复合体系；固态聚合物电解质的锂离子电导率。",
+          "resourceNote": "",
+          "tags": [
+            "功能聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-d7b6c89eeb7c",
+      "category": 5,
+      "date": "2019.04",
+      "journal": "Chemical Science",
+      "name": "Mapping binary copolymer property",
+      "notes": "Approximately 350,000 copolymer candidates from 586 monomers; electronic properties and optical band gaps.",
+      "tags": [
+        "Functional Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/ZwijnenburgGroup/2019-polymer-neural-network",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1039/C8SC05710A",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 45,
+      "record": [
+        "2019.04",
+        "Chemical Science",
+        "[Mapping binary copolymer property](https://doi.org/10.1039/C8SC05710A)",
+        "https://github.com/ZwijnenburgGroup/2019-polymer-neural-network",
+        "Approximately 350,000 copolymer candidates from 586 monomers; electronic properties and optical band gaps."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Mapping binary copolymer property",
+          "notes": "由586种单体构建约35万种共聚物候选结构；电子性质与光学带隙。",
+          "resourceNote": "",
+          "tags": [
+            "功能聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-05abe00352d3",
+      "category": 5,
+      "date": "2018.05",
+      "journal": "JPCL",
+      "name": "Conjugated-polymer OPV data",
+      "notes": "Approximately 1,000 experimental records; conjugated-polymer structures and organic photovoltaic performance.",
+      "tags": [
+        "Functional Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://pubs.acs.org/jpclcd/article-supplement/1471206/txt/jz8b00635_si_002/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acs.jpclett.8b00635",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 46,
+      "record": [
+        "2018.05",
+        "JPCL",
+        "[Conjugated\\-polymer OPV data](https://doi.org/10.1021/acs.jpclett.8b00635)",
+        "https://pubs.acs.org/jpclcd/article-supplement/1471206/txt/jz8b00635_si_002/",
+        "Approximately 1,000 experimental records; conjugated-polymer structures and organic photovoltaic performance."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Conjugated-polymer OPV data",
+          "notes": "约1,000条实验记录；共轭聚合物结构与有机光伏性能。",
+          "resourceNote": "",
+          "tags": [
+            "功能聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-ecc72b88cff5",
+      "category": 5,
+      "date": "2016.09",
+      "journal": "Scientific Data",
+      "name": "The Harvard organic photovoltaic dataset",
+      "notes": "350 donor materials, including small molecules and a polymer subset; organic photovoltaic performance and electronic properties.",
+      "tags": [
+        "Functional Polymer Property Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://figshare.com/articles/HOPV15_Dataset/1610063/4",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1038/sdata.2016.86",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 47,
+      "record": [
+        "2016.09",
+        "Scientific Data",
+        "[The Harvard organic photovoltaic dataset](https://doi.org/10.1038/sdata.2016.86)",
+        "https://figshare.com/articles/HOPV15_Dataset/1610063/4",
+        "350 donor materials, including small molecules and a polymer subset; organic photovoltaic performance and electronic properties."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "The Harvard organic photovoltaic dataset",
+          "notes": "350种给体材料，包含小分子与聚合物子集；有机光伏性能与电子性质。",
+          "resourceNote": "",
+          "tags": [
+            "功能聚合物性质数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-eb78677ba8dd",
+      "category": 6,
+      "date": "2026.01",
+      "journal": "Scientifc Data",
+      "name": "Cogni-e-SpinDB 1.0",
+      "notes": "809 experiments covering 12 materials and 57 sources; electrospinning parameters and fiber morphology.",
+      "tags": [
+        "Synthesis and Processing Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/taltechloc/Cogni-e-SpinDB",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.nature.com/articles/s41597-025-06520-5",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 48,
+      "record": [
+        "2026.01",
+        "Scientifc Data",
+        "[Cogni\\-e\\-SpinDB 1\\.0](https://www.nature.com/articles/s41597-025-06520-5)",
+        "https://github.com/taltechloc/Cogni-e-SpinDB<br>",
+        "809 experiments covering 12 materials and 57 sources; electrospinning parameters and fiber morphology."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Cogni-e-SpinDB 1.0",
+          "notes": "809条实验记录、12种材料、57个来源；静电纺丝参数与纤维形貌。",
+          "resourceNote": "",
+          "tags": [
+            "合成与加工工艺数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-5b8da3064a0e",
+      "category": 6,
+      "date": "2026.01",
+      "journal": "Faraday Discussions",
+      "name": "TROPIC",
+      "notes": "Size not specified; ring-opening polymerization thermodynamics of polar cyclic monomers.",
+      "tags": [
+        "Synthesis and Processing Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://polytropic.org/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1039/d5fd00098j",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 49,
+      "record": [
+        "2026.01",
+        "Faraday Discussions",
+        "[TROPIC](https://doi.org/10.1039/d5fd00098j)",
+        "https://polytropic.org/",
+        "Size not specified; ring-opening polymerization thermodynamics of polar cyclic monomers."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "TROPIC",
+          "notes": "规模未注明；极性环状单体开环聚合热力学。",
+          "resourceNote": "",
+          "tags": [
+            "合成与加工工艺数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-78d2dd078e0d",
+      "category": 6,
+      "date": "2025.08",
+      "journal": "Applied Engineering Materials",
+      "name": "Multi-objective Bayesian Optimization",
+      "notes": "Size not specified; styrene–MMA copolymerization experiments for multi-objective Bayesian optimization.",
+      "tags": [
+        "Synthesis and Processing Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/MI-Lab-NAIST/Multi-objective_Bayesian_optimization_for_experimental_design_in_copolymerization",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acsaenm.5c00309",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 50,
+      "record": [
+        "2025.08",
+        "Applied Engineering Materials",
+        "[Multi\\-objective Bayesian Optimization](https://doi.org/10.1021/acsaenm.5c00309)",
+        "https://github.com/MI-Lab-NAIST/Multi-objective_Bayesian_optimization_for_experimental_design_in_copolymerization",
+        "Size not specified; styrene–MMA copolymerization experiments for multi-objective Bayesian optimization."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Multi-objective Bayesian Optimization",
+          "notes": "规模未注明；苯乙烯–MMA共聚实验与多目标贝叶斯优化。",
+          "resourceNote": "",
+          "tags": [
+            "合成与加工工艺数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-3661374b9a9a",
+      "category": 6,
+      "date": "2025.01",
+      "journal": "Digital Discovery",
+      "name": "CopDDB",
+      "notes": "2,500 radical–monomer combinations from 50 monomers, with 24 descriptors; free-radical copolymerization.",
+      "tags": [
+        "Synthesis and Processing Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/hatanaka-lab/CopDDB",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1039/d4dd00266k",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 51,
+      "record": [
+        "2025.01",
+        "Digital Discovery",
+        "[CopDDB](https://doi.org/10.1039/d4dd00266k)",
+        "https://github.com/hatanaka-lab/CopDDB",
+        "2,500 radical–monomer combinations from 50 monomers, with 24 descriptors; free-radical copolymerization."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "CopDDB",
+          "notes": "50种单体构成2,500组自由基–单体组合、24项描述符；自由基共聚反应。",
+          "resourceNote": "",
+          "tags": [
+            "合成与加工工艺数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-0241f4ba3844",
+      "category": 6,
+      "date": "2024.06",
+      "journal": "Computational Materials",
+      "name": "Predicting polymerization reactions",
+      "notes": "795 curated cases, expanded to 3,932 HTA and 2,965 M2P records; polymerization and retrosynthesis prediction.",
+      "tags": [
+        "Synthesis and Processing Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://archive.materialscloud.org/record/2024.40",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.nature.com/articles/s41524-024-01304-8",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 52,
+      "record": [
+        "2024.06",
+        "Computational Materials",
+        "[Predicting polymerization reactions](https://www.nature.com/articles/s41524-024-01304-8)",
+        "https://archive.materialscloud.org/record/2024.40",
+        "795 curated cases, expanded to 3,932 HTA and 2,965 M2P records; polymerization and retrosynthesis prediction."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Predicting polymerization reactions",
+          "notes": "795个整理案例，扩展为3,932条HTA与2,965条M2P记录；聚合反应与逆合成预测。",
+          "resourceNote": "",
+          "tags": [
+            "合成与加工工艺数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-c31cdb2bbe87",
+      "category": 6,
+      "date": "2024.03",
+      "journal": "Polymer Chemistry",
+      "name": "CoPolDB",
+      "notes": "864 monomers, 1,954 copolymer pairs, and 2,991 records; copolymerization reactivity ratios.",
+      "tags": [
+        "Synthesis and Processing Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://copoldb.jp/help/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1039/d3py01372c",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 53,
+      "record": [
+        "2024.03",
+        "Polymer Chemistry",
+        "[CoPolDB](https://doi.org/10.1039/d3py01372c)",
+        "https://copoldb.jp/help/",
+        "864 monomers, 1,954 copolymer pairs, and 2,991 records; copolymerization reactivity ratios."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "CoPolDB",
+          "notes": "864种单体、1,954种共聚物组合、2,991条记录；共聚反应活性比。",
+          "resourceNote": "",
+          "tags": [
+            "合成与加工工艺数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-da97e94689c8",
+      "category": 6,
+      "date": "2023.12",
+      "journal": "-",
+      "name": "FEAD",
+      "notes": "745 records; PVDF electrospinning conditions and fiber properties.",
+      "tags": [
+        "Synthesis and Processing Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://zenodo.org/records/13938532",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://zenodo.org/records/13938532",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 54,
+      "record": [
+        "2023.12",
+        "\\-",
+        "[FEAD](https://zenodo.org/records/13938532)",
+        "https://zenodo.org/records/13938532",
+        "745 records; PVDF electrospinning conditions and fiber properties."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "FEAD",
+          "notes": "745条记录；PVDF静电纺丝工艺与纤维性质。",
+          "resourceNote": "",
+          "tags": [
+            "合成与加工工艺数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-8284a4d86066",
+      "category": 6,
+      "date": "2023.05",
+      "journal": "JCIM",
+      "name": "PISA_ML",
+      "notes": "592 experiments from 52 papers; RAFT polymerization-induced self-assembly and morphology.",
+      "tags": [
+        "Synthesis and Processing Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/marioboley/PISA_ML",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acs.jcim.3c00460",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 55,
+      "record": [
+        "2023.05",
+        "JCIM",
+        "[PISA\\_ML](https://doi.org/10.1021/acs.jcim.3c00460)",
+        "https://github.com/marioboley/PISA_ML",
+        "592 experiments from 52 papers; RAFT polymerization-induced self-assembly and morphology."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PISA_ML",
+          "notes": "来自52篇论文的592组实验；RAFT聚合诱导自组装与形貌。",
+          "resourceNote": "",
+          "tags": [
+            "合成与加工工艺数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-c2ffa07a598b",
+      "category": 6,
+      "date": "2021.07",
+      "journal": "Polymer Chemistry\n",
+      "name": "A machine-readable online database",
+      "notes": "Size not specified; IUPAC-curated free-radical polymerization rate coefficients and kinetic parameters.",
+      "tags": [
+        "Synthesis and Processing Databases"
+      ],
+      "resources": [
+        {
+          "url": "http://sql.polymatter.net/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1039/D1PY00544H",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 56,
+      "record": [
+        "2021.07",
+        "Polymer Chemistry<br>",
+        "[A machine\\-readable online database](https://doi.org/10.1039/D1PY00544H)",
+        "http://sql.polymatter.net/",
+        "Size not specified; IUPAC-curated free-radical polymerization rate coefficients and kinetic parameters."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "A machine-readable online database",
+          "notes": "规模未注明；IUPAC整理的自由基聚合速率系数与动力学参数。",
+          "resourceNote": "",
+          "tags": [
+            "合成与加工工艺数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-345fb727333b",
+      "category": 7,
+      "date": "2025.11",
+      "journal": "Chemical Science",
+      "name": "Explainable random forest predictions",
+      "notes": "48 polyesters; experimental enzymatic biodegradation and biodegradability prediction.",
+      "tags": [
+        "Sustainable and Biodegradable Polymer Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/maddyparker01/MLPolyesterBiodegradability",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1039/d5sc05380c",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 57,
+      "record": [
+        "2025.11",
+        "Chemical Science",
+        "[Explainable random forest predictions](https://doi.org/10.1039/d5sc05380c)",
+        "https://github.com/maddyparker01/MLPolyesterBiodegradability",
+        "48 polyesters; experimental enzymatic biodegradation and biodegradability prediction."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Explainable random forest predictions",
+          "notes": "48种聚酯；实验酶促生物降解与生物降解性预测。",
+          "resourceNote": "",
+          "tags": [
+            "可持续与可降解聚合物数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-51c56cca355d",
+      "category": 7,
+      "date": "2024.12",
+      "journal": "Advanced Science",
+      "name": "VitrimerVAE",
+      "notes": "One million candidate vitrimer structures, with Tg data for 8,424 materials; recyclable crosslinked polymers.",
+      "tags": [
+        "Sustainable and Biodegradable Polymer Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/vashisth-lab/VitrimerVAE",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1002/advs.202411385",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 58,
+      "record": [
+        "2024.12",
+        "Advanced Science",
+        "[VitrimerVAE](https://doi.org/10.1002/advs.202411385)",
+        "https://github.com/vashisth-lab/VitrimerVAE<br>",
+        "One million candidate vitrimer structures, with Tg data for 8,424 materials; recyclable crosslinked polymers."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "VitrimerVAE",
+          "notes": "100万种候选Vitrimer结构，其中8,424种有Tg数据；可回收交联聚合物。",
+          "resourceNote": "",
+          "tags": [
+            "可持续与可降解聚合物数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-a79bd110adf9",
+      "category": 7,
+      "date": "2024.10",
+      "journal": "Environmental Science & Technology Letters",
+      "name": "LitChemPlast",
+      "notes": "65,000+ records, 47,000+ plastic samples, and 3,600+ substances; chemical composition and environmental risks of plastics.",
+      "tags": [
+        "Sustainable and Biodegradable Polymer Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://zenodo.org/records/13271346",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acs.estlett.4c00355",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 59,
+      "record": [
+        "2024.10",
+        "Environmental Science \\& Technology Letters",
+        "[LitChemPlast](https://doi.org/10.1021/acs.estlett.4c00355)",
+        "https://zenodo.org/records/13271346",
+        "65,000+ records, 47,000+ plastic samples, and 3,600+ substances; chemical composition and environmental risks of plastics."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "LitChemPlast",
+          "notes": "6.5万余条记录、4.7万余个塑料样品、3,600余种物质；塑料化学组成与环境风险。",
+          "resourceNote": "",
+          "tags": [
+            "可持续与可降解聚合物数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-064cc6fea8c5",
+      "category": 7,
+      "date": "2023.03",
+      "journal": "PNAS",
+      "name": "High-throughput experimentati",
+      "notes": "94 monomers and 642 polyesters and polycarbonates; experimental polymer biodegradability and degradation rates.",
+      "tags": [
+        "Sustainable and Biodegradable Polymer Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://www.pnas.org/doi/10.1073/pnas.2220021120#data-availability",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1073/pnas.2220021120",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 60,
+      "record": [
+        "2023.03",
+        "PNAS",
+        "[High\\-throughput experimentati](https://doi.org/10.1073/pnas.2220021120)",
+        "https://www.pnas.org/doi/10.1073/pnas.2220021120#data-availability",
+        "94 monomers and 642 polyesters and polycarbonates; experimental polymer biodegradability and degradation rates."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "High-throughput experimentati",
+          "notes": "94种单体、642种聚酯与聚碳酸酯；实验生物降解性与降解速率。",
+          "resourceNote": "",
+          "tags": [
+            "可持续与可降解聚合物数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-a59bfb0bec66",
+      "category": 8,
+      "date": "2026.03",
+      "journal": "Scientific Data",
+      "name": "RaSPI / RaMPI",
+      "notes": "RaSPI: 402 Raman spectra/275 samples/14 plastic classes; RaMPI: 34 maps/33,119 spectra. Plastic and microplastic identification.",
+      "tags": [
+        "Experimental Characterization Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/8UQQQN",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.nature.com/articles/s41597-026-07103-8",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 61,
+      "record": [
+        "2026.03",
+        "Scientific Data",
+        "[RaSPI / RaMPI](https://www.nature.com/articles/s41597-026-07103-8)",
+        "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/8UQQQN",
+        "RaSPI: 402 Raman spectra/275 samples/14 plastic classes; RaMPI: 34 maps/33,119 spectra. Plastic and microplastic identification."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "RaSPI / RaMPI",
+          "notes": "RaSPI含402条光谱、275个样品、14类塑料；RaMPI含34张光谱图、33,119条光谱；塑料与微塑料识别。",
+          "resourceNote": "",
+          "tags": [
+            "实验表征数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-0cb1021d35d2",
+      "category": 8,
+      "date": "2025.06",
+      "journal": "Scientific Data",
+      "name": "Enabling data-driven design of",
+      "notes": "1,747 SEM images across three polymer systems and 180 preparation conditions; block copolymer self-assembly.",
+      "tags": [
+        "Experimental Characterization Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://zenodo.org/records/13927939",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.nature.com/articles/s41597-025-05379-w",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 62,
+      "record": [
+        "2025.06",
+        "Scientific Data",
+        "[Enabling data\\-driven design of](https://www.nature.com/articles/s41597-025-05379-w)",
+        "https://zenodo.org/records/13927939",
+        "1,747 SEM images across three polymer systems and 180 preparation conditions; block copolymer self-assembly."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Enabling data-driven design of",
+          "notes": "1,747张SEM图像、3类聚合物体系、180种制备条件；嵌段共聚物自组装。",
+          "resourceNote": "",
+          "tags": [
+            "实验表征数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-78d4bb3791e3",
+      "category": 8,
+      "date": "2024.12",
+      "journal": "Digital Discovery",
+      "name": "Polymer-blend AFM images",
+      "notes": "144 AFM images across 16 molecular-weight combinations; block copolymer thin-film morphology and phase separation.",
+      "tags": [
+        "Experimental Characterization Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/arthijayaraman-lab/Automated-Atomic-Force-Microscopy-Image-Analysis",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1039/d4dd00215f",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 63,
+      "record": [
+        "2024.12",
+        "Digital Discovery",
+        "[Polymer\\-blend AFM images](https://doi.org/10.1039/d4dd00215f)",
+        "https://github.com/arthijayaraman-lab/Automated-Atomic-Force-Microscopy-Image-Analysis",
+        "144 AFM images across 16 molecular-weight combinations; block copolymer thin-film morphology and phase separation."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Polymer-blend AFM images",
+          "notes": "144张AFM图像、16种分子量组合；嵌段共聚物薄膜形貌与相分离。",
+          "resourceNote": "",
+          "tags": [
+            "实验表征数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-63bcbc11d148",
+      "category": 8,
+      "date": "2024.08",
+      "journal": "Data in Brief",
+      "name": "FTIR-Plastics",
+      "notes": "6,000 FTIR spectra across six plastic types and two resolutions; plastic and microplastic classification.",
+      "tags": [
+        "Experimental Characterization Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://zenodo.org/records/10736650",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1016/j.dib.2024.110612",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 64,
+      "record": [
+        "2024.08",
+        "Data in Brief",
+        "[FTIR\\-Plastics](https://doi.org/10.1016/j.dib.2024.110612)",
+        "https://zenodo.org/records/10736650",
+        "6,000 FTIR spectra across six plastic types and two resolutions; plastic and microplastic classification."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "FTIR-Plastics",
+          "notes": "6,000条FTIR光谱、6类塑料、2种分辨率；塑料与微塑料分类。",
+          "resourceNote": "",
+          "tags": [
+            "实验表征数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-95bc6e68ea41",
+      "category": 8,
+      "date": "2024.04",
+      "journal": "Polymer Chemistry",
+      "name": "HDPE / MAS-NMR",
+      "notes": "HDPE under three sample-preparation conditions; solid-state MAS-NMR spectra, relaxation, and crystalline microstructure.",
+      "tags": [
+        "Experimental Characterization Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://datacat.liverpool.ac.uk/2623/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "http://dx.doi.org/10.1039/d4py00010b",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 65,
+      "record": [
+        "2024.04",
+        "Polymer Chemistry",
+        "[HDPE / MAS\\-NMR](http://dx.doi.org/10.1039/d4py00010b)",
+        "[Dataset for \"Characterisation of Formulated High-Density Poly\\(ethylene\\) by Magic Angle Spinning Nucl](https://datacat.liverpool.ac.uk/2623/)",
+        "HDPE under three sample-preparation conditions; solid-state MAS-NMR spectra, relaxation, and crystalline microstructure."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "HDPE / MAS-NMR",
+          "notes": "HDPE的3种制样条件；固态MAS-NMR光谱、弛豫与晶体微观结构。",
+          "resourceNote": "",
+          "tags": [
+            "实验表征数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-5ebd24497554",
+      "category": 8,
+      "date": "2021.11",
+      "journal": "Analytical Chemistry",
+      "name": "μATR-FTIR",
+      "notes": "FLOPP: 186 spectra/14 polymer classes; FLOPP-e: 195 spectra/15 classes. μATR-FTIR plastic identification.",
+      "tags": [
+        "Experimental Characterization Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://doi.org/10.1021/acs.analchem.1c02549",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acs.analchem.1c02549",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 66,
+      "record": [
+        "2021.11",
+        "Analytical Chemistry",
+        "[μATR\\-FTIR](https://doi.org/10.1021/acs.analchem.1c02549)",
+        "https://doi.org/10.1021/acs.analchem.1c02549",
+        "FLOPP: 186 spectra/14 polymer classes; FLOPP-e: 195 spectra/15 classes. μATR-FTIR plastic identification."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "μATR-FTIR",
+          "notes": "FLOPP含186条光谱、14类聚合物；FLOPP-e含195条光谱、15类聚合物；μATR-FTIR塑料识别。",
+          "resourceNote": "",
+          "tags": [
+            "实验表征数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-9f72f4e0430c",
+      "category": 8,
+      "date": "2020.02",
+      "journal": "Analytical Chemistry",
+      "name": "SLoPP",
+      "notes": "148 SLoPP and 113 SLoPP-E Raman spectra; plastic and environmentally aged microplastic identification.",
+      "tags": [
+        "Experimental Characterization Databases"
+      ],
+      "resources": [
+        {
+          "url": "https://www.plastiverse.org/tools/slopp-and-slopp-e-raman-library",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/acs.analchem.9b03626",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 67,
+      "record": [
+        "2020.02",
+        "Analytical Chemistry",
+        "[SLoPP](https://doi.org/10.1021/acs.analchem.9b03626)",
+        "https://www.plastiverse.org/tools/slopp-and-slopp-e-raman-library",
+        "148 SLoPP and 113 SLoPP-E Raman spectra; plastic and environmentally aged microplastic identification."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "SLoPP",
+          "notes": "SLoPP含148条、SLoPP-E含113条拉曼光谱；塑料与环境老化微塑料识别。",
+          "resourceNote": "",
+          "tags": [
+            "实验表征数据库"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-817b4b05b1fc",
+      "category": 9,
+      "date": "2026.11",
+      "journal": "Science and Technology of Advanced Materials: Methods",
+      "name": "polybd-ee-caef",
+      "notes": "15 documents, 2,784 sentences, and 304 atomic events; document-level polymer biodegradation event extraction.",
+      "tags": [
+        "AI Evaluation Benchmarks"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/sl-633/polybd-ee-caef",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1080/27660400.2026.2745582",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 68,
+      "record": [
+        "2026.11",
+        "Science and Technology of Advanced Materials: Methods",
+        "[polybd\\-ee\\-caef](https://doi.org/10.1080/27660400.2026.2745582)",
+        "https://github.com/sl-633/polybd-ee-caef",
+        "15 documents, 2,784 sentences, and 304 atomic events; document-level polymer biodegradation event extraction."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "polybd-ee-caef",
+          "notes": "15篇文档、2,784个句子、304个原子事件；文档级聚合物生物降解事件抽取。",
+          "resourceNote": "",
+          "tags": [
+            "AI 评估基准"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-5fbe3de87816",
+      "category": 9,
+      "date": "2026.11",
+      "journal": "Digital Discovery",
+      "name": "POINT²",
+      "notes": "10 property prediction tasks and computational screening of 199,160 polymers; standardized polymer informatics benchmarks.",
+      "tags": [
+        "AI Evaluation Benchmarks"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/tengfeiluo/POINT2",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1039/D5DD00447K",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 69,
+      "record": [
+        "2026.11",
+        "Digital Discovery",
+        "[POINT²](https://doi.org/10.1039/D5DD00447K)",
+        "https://github.com/tengfeiluo/POINT2",
+        "10 property prediction tasks and computational screening of 199,160 polymers; standardized polymer informatics benchmarks."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "POINT²",
+          "notes": "10项性质预测任务、199,160种聚合物计算筛选；标准化聚合物信息学基准。",
+          "resourceNote": "",
+          "tags": [
+            "AI 评估基准"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-b7bd72729ff0",
+      "category": 9,
+      "date": "2026.09",
+      "journal": "arXiv",
+      "name": "PolyBench26",
+      "notes": "Approximately 250,000 records across eight properties and four polymer architectures; polymer property prediction benchmarks.",
+      "tags": [
+        "AI Evaluation Benchmarks"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/rlearsch/PolymerBenchmark2026",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://arxiv.org/abs/2609.27036",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 70,
+      "record": [
+        "2026.09",
+        "arXiv",
+        "[PolyBench26](https://arxiv.org/abs/2609.27036)",
+        "https://github.com/rlearsch/PolymerBenchmark2026",
+        "Approximately 250,000 records across eight properties and four polymer architectures; polymer property prediction benchmarks."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PolyBench26",
+          "notes": "约25万条记录、8项性质、4类聚合物架构；聚合物性质预测基准。",
+          "resourceNote": "",
+          "tags": [
+            "AI 评估基准"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-3434239a7c1b",
+      "category": 9,
+      "date": "2026.08",
+      "journal": "Polymer Science & Technology",
+      "name": "PolyBench",
+      "notes": "42,169 property records, 14,717 repeating units, and 39 tasks; polymer property prediction benchmarks.",
+      "tags": [
+        "AI Evaluation Benchmarks"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/wzfeng768/PolyBench",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1021/polymscitech.6c00094",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 71,
+      "record": [
+        "2026.08",
+        "Polymer Science \\& Technology",
+        "[PolyBench](https://doi.org/10.1021/polymscitech.6c00094)",
+        "https://github.com/wzfeng768/PolyBench",
+        "42,169 property records, 14,717 repeating units, and 39 tasks; polymer property prediction benchmarks."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PolyBench",
+          "notes": "42,169条性质记录、14,717种重复单元、39项任务；聚合物性质预测基准。",
+          "resourceNote": "",
+          "tags": [
+            "AI 评估基准"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-3da189613e39",
+      "category": 9,
+      "date": "2026.04",
+      "journal": "CVPR2026",
+      "name": "PolyReal",
+      "notes": "545 multimodal question–answer pairs across eight subfields; AI evaluation for polymer research workflows.",
+      "tags": [
+        "AI Evaluation Benchmarks"
+      ],
+      "resources": [
+        {
+          "url": "https://polyreal-benchmark.github.io/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://arxiv.org/abs/2604.02934",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 72,
+      "record": [
+        "2026.04",
+        "CVPR2026",
+        "[PolyReal](https://arxiv.org/abs/2604.02934)",
+        "https://polyreal-benchmark.github.io/",
+        "545 multimodal question–answer pairs across eight subfields; AI evaluation for polymer research workflows."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PolyReal",
+          "notes": "545组多模态问答、8个子领域；聚合物科研工作流程的AI评估。",
+          "resourceNote": "",
+          "tags": [
+            "AI 评估基准"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-f14d654dd4b6",
+      "category": 9,
+      "date": "2025.09",
+      "journal": "NeurIPS 2025 AI4Mat Workshop",
+      "name": "PolUQBench",
+      "notes": "Size not specified; uncertainty quantification and reliability in polymer property prediction.",
+      "tags": [
+        "AI Evaluation Benchmarks"
+      ],
+      "resources": [],
+      "publications": [
+        {
+          "url": "https://openreview.net/forum?id=IwK92SHcvQ",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "Not available",
+      "sourceOrder": 73,
+      "record": [
+        "2025.09",
+        "NeurIPS 2025 AI4Mat Workshop",
+        "[PolUQBench](https://openreview.net/forum?id=IwK92SHcvQ)",
+        "Not available",
+        "Size not specified; uncertainty quantification and reliability in polymer property prediction."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "PolUQBench",
+          "notes": "规模未注明；聚合物性质预测的不确定性量化与可靠性评估。",
+          "resourceNote": "暂无",
+          "tags": [
+            "AI 评估基准"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-d39a99dc0c84",
+      "category": 9,
+      "date": "2025.06",
+      "journal": "Chinese Journal of Polymer Science",
+      "name": "OpenPoly",
+      "notes": "3,985 curated polymer–property records across 26 experimental properties; polymer property prediction benchmarks.",
+      "tags": [
+        "AI Evaluation Benchmarks"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/WangGroupFDU/Openpoly_benchmark",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://doi.org/10.1007/s10118-025-3402-y",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 74,
+      "record": [
+        "2025.06",
+        "Chinese Journal of Polymer Science",
+        "[OpenPoly](https://doi.org/10.1007/s10118-025-3402-y)",
+        "https://github.com/WangGroupFDU/Openpoly_benchmark",
+        "3,985 curated polymer–property records across 26 experimental properties; polymer property prediction benchmarks."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "OpenPoly",
+          "notes": "3,985条整理后的聚合物–性质记录、26项实验性质；聚合物性质预测基准。",
+          "resourceNote": "",
+          "tags": [
+            "AI 评估基准"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-d4a39537fe42",
+      "category": 9,
+      "date": "2025.06",
+      "journal": "NeurIPS 2025 Competition",
+      "name": "Open Polymer Challenge",
+      "notes": "Approximately 10,000 polymers and five MD-derived properties; polymer property prediction competition.",
+      "tags": [
+        "AI Evaluation Benchmarks"
+      ],
+      "resources": [
+        {
+          "url": "https://open-polymer-challenge.github.io/",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://arxiv.org/abs/2512.08896",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 75,
+      "record": [
+        "2025.06",
+        "NeurIPS 2025 Competition",
+        "[Open Polymer Challenge](https://arxiv.org/abs/2512.08896)",
+        "https://open-polymer-challenge.github.io/",
+        "Approximately 10,000 polymers and five MD-derived properties; polymer property prediction competition."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "Open Polymer Challenge",
+          "notes": "约1万种聚合物、5项MD计算性质；聚合物性质预测竞赛。",
+          "resourceNote": "",
+          "tags": [
+            "AI 评估基准"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-8a832b285e42",
+      "category": 9,
+      "date": "2024.06",
+      "journal": "NAACL-HLT",
+      "name": "POLYIE",
+      "notes": "146 annotated full-text papers with four entity types; polymer literature information extraction.",
+      "tags": [
+        "AI Evaluation Benchmarks"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/jerry3027/PolyIE",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://aclanthology.org/2024.naacl-long.131/",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 76,
+      "record": [
+        "2024.06",
+        "NAACL\\-HLT",
+        "[POLYIE](https://aclanthology.org/2024.naacl-long.131/)",
+        "https://github.com/jerry3027/PolyIE",
+        "146 annotated full-text papers with four entity types; polymer literature information extraction."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "POLYIE",
+          "notes": "146篇标注全文文献、4类实体；聚合物文献信息抽取。",
+          "resourceNote": "",
+          "tags": [
+            "AI 评估基准"
+          ],
+          "translationPending": false
+        }
+      }
+    },
+    {
+      "id": "ds-07b0c0c1da66",
+      "category": 9,
+      "date": "2023.04",
+      "journal": "Computational Materials",
+      "name": "TransPolymer",
+      "notes": "Approximately one million polymers, five million augmented sequences, and 10 downstream properties; polymer language modeling and property prediction.",
+      "tags": [
+        "AI Evaluation Benchmarks"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/ChangwenXu98/TransPolymer",
+          "label": "数据集 / 仓库"
+        }
+      ],
+      "publications": [
+        {
+          "url": "https://www.nature.com/articles/s41524-023-01016-5",
+          "label": "论文 / 资源说明"
+        }
+      ],
+      "resourceNote": "",
+      "sourceOrder": 77,
+      "record": [
+        "2023.04",
+        "Computational Materials",
+        "[TransPolymer](https://www.nature.com/articles/s41524-023-01016-5)",
+        "https://github.com/ChangwenXu98/TransPolymer",
+        "Approximately one million polymers, five million augmented sequences, and 10 downstream properties; polymer language modeling and property prediction."
+      ],
+      "i18n": {
+        "zh-CN": {
+          "name": "TransPolymer",
+          "notes": "约100万种聚合物、500万条增强序列、10项下游性质；聚合物语言模型与性质预测。",
+          "resourceNote": "",
+          "tags": [
+            "AI 评估基准"
+          ],
+          "translationPending": false
+        }
+      }
+    }
+  ]
+};
+
+</script>
+<script>
+'use strict';
+(() => {
+  const { categories, datasets } = window.POLYMER_DATA;
+  const $ = (selector) => document.querySelector(selector);
+  const messages = {
+  "Polymer Atlas · 聚合物数据集导航": "Polymer Atlas · Polymer Dataset Directory",
+  "跳至正文": "Skip to content",
+  "数据集目录": "Dataset directory",
+  "关于图谱": "About",
+  "搜索资源": "Search resources",
+  "从数据出发，": "Start with data.",
+  "发现聚合物的": "Discover polymer ",
+  "可能。": "possibilities.",
+  "连接聚合物科学与 AI 的数据资源图谱。": "Connecting polymer science and AI through data.",
+  "从结构与性质，到合成与应用，为下一个研究问题找到起点。": "From structure and properties to synthesis and applications, find a starting point for your next research question.",
+  "探索数据集": "Explore datasets",
+  "示意 / 聚合物链": "POLYMER CHAIN / SCHEMATIC",
+  "数据资源": "Data resources",
+  "研究方向": "Research areas",
+  "文献年份跨度": "Publication years",
+  "好的研究，从找到合适的数据开始。": "Good research begins with the right data.",
+  "研究分类": "Research categories",
+  "以科研问题为线索，": "Start with your research question.",
+  "寻找适合你的数据资源。": "Find the data you need.",
+  "全部数据集": "All datasets",
+  "聚合物科学 / AI4Chem": "POLYMER SCIENCE / AI4Chem",
+  "从基础性质到科研智能，探索聚合物研究的数据基础。": "Explore the data behind polymer properties and AI-assisted research.",
+  "搜索数据集名称、简介或标签": "Search dataset names, descriptions, or tags",
+  "排序方式": "Sort order",
+  "分类内时间：由新到旧": "Newest within category",
+  "时间：由新到旧": "Newest first",
+  "时间：由旧到新": "Oldest first",
+  "暂时没有匹配的数据集": "No matching datasets",
+  "试试其他关键词，或查看全部研究分类。": "Try other keywords or browse all categories.",
+  "重置搜索与分类": "Reset search and categories",
+  "每一份数据，都是一次探索的起点": "Every dataset is a starting point for discovery",
+  "聚合物数据资源图谱 · 基于《数据集收集与分类》整理": "Polymer data resources · Curated from the repository catalog",
+  "内容与来源说明": "Content and sources",
+  "为研究寻找数据，": "Find data for research.",
+  "让发现有迹可循。": "Keep discovery traceable.",
+  "Polymer Atlas 将仓库维护的聚合物数据集资源整理为可浏览、可检索的聚合物科学数据资源目录，共收录": "Polymer Atlas is a searchable directory of polymer data resources curated in this repository. It contains ",
+  "个条目、": " entries across ",
+  "个研究分类。": " research categories.",
+  "条目中的日期、期刊、规模和描述均来自仓库类别文件；分类标签由描述中的关键词整理。资源目录也包含数据库、模拟平台、模型配套数据与评估框架，条目数不等于独立数据集的去重数量。": "Dates, venues, sizes, and descriptions come from the category files. The collection includes databases, simulation platforms, model-associated data, and evaluation frameworks; entry counts are not deduplicated dataset counts.",
+  "同名资源、不同版本、实验与计算标签的区别保留在详情中。尚未提供的信息明确标记，外部资源以原资料中的地址为准。": "Details retain distinctions between similarly named resources, versions, and experimental or computed labels. Missing information is marked explicitly, and external links follow the curated sources.",
+  "下载目录数据 JSON": "Download catalog JSON",
+  "继续浏览": "Continue browsing",
+  "请启用 JavaScript 以浏览数据集目录。也可以直接查看": "Enable JavaScript to browse the directory, or view the ",
+  "完整数据 JSON": "complete JSON catalog",
+  "Polymer Atlas 首页": "Polymer Atlas home",
+  "主导航": "Main navigation",
+  "搜索数据集": "Search datasets",
+  "数据集分类": "Dataset categories",
+  "数据集导航": "Dataset navigation",
+  "搜索名称、性质或关键词…": "Search names, properties, or keywords…",
+  "清空搜索": "Clear search",
+  "关闭说明": "Close about dialog",
+  "资源地址": "Dataset link",
+  "数据集概述": "Dataset overview",
+  "数据内容与规模": "Data and scope",
+  "主要性质与研究任务": "Properties and tasks",
+  "数据来源与构建方式": "Provenance and methods",
+  "适用研究场景": "Research applications",
+  "使用注意与版本说明": "Notes and versions",
+  "暂未提供": "Not provided",
+  "未找到数据集 · Polymer Atlas": "Dataset not found · Polymer Atlas",
+  "未找到这个数据集": "Dataset not found",
+  "链接可能不完整，请返回目录继续浏览。": "The link may be incomplete. Return to the directory to continue browsing.",
+  "返回数据集目录": "Back to dataset directory",
+  "当前位置": "Current location",
+  "数据集详情": "Dataset details",
+  "数据集介绍": "Dataset description",
+  "查看资料原文": "View complete description",
+  "内容依据所提供资料整理": "Content follows the curated sources",
+  "获取数据与资料": "Access data and publications",
+  "数据集地址暂未提供": "Dataset URL not available",
+  "原始资料中的地址字段：": "Source address field: ",
+  "外部链接来自原始资料，将在新窗口打开。": "External source links open in a new tab.",
+  "这一分类回答的问题": "Research question",
+  "许可证": "License",
+  "本页目录": "On this page",
+  "本页内容": "On this page",
+  "数据集 / 仓库": "Dataset / repository",
+  "论文 / 资源说明": "Paper / resource description",
+  "显示全部 {count} 个数据集": "Showing all {count} entries",
+  "显示该分类 {count} 个数据集": "Showing {count} entries in this category",
+  "找到 {count} 个匹配结果 · 当前分类共 {scope} 个": "{count} matches · {scope} entries in this category",
+  "{count} 个研究入口": "{count} research resources",
+  "在新窗口打开 {name} 的资源地址": "Open the dataset link for {name} in a new tab",
+  "中文翻译待补充，当前显示英文原文。": "Chinese translation pending; displaying the English source."
+};
+  let language = 'en';
+  try { if (window.localStorage?.getItem('polymer-language') === 'zh-CN') language = 'zh-CN'; } catch {}
+  function t(key, values = {}) {
+    let value = language === 'zh-CN' ? key : (messages[key] || key);
+    for (const [name, replacement] of Object.entries(values)) value = value.replaceAll('{' + name + '}', replacement);
+    return value;
+  }
+  function localCategory(value) { return value ? { ...value, ...(language === 'zh-CN' ? value.i18n?.['zh-CN'] : {}) } : value; }
+  function localDataset(value) { return value ? { ...value, ...(language === 'zh-CN' ? value.i18n?.['zh-CN'] : {}) } : value; }
+  function applyLanguage() {
+    document.documentElement?.setAttribute('lang', language);
+    document.querySelectorAll('[data-i18n]').forEach(element => { element.textContent = t(element.dataset.i18n); });
+    for (const attribute of ['placeholder', 'aria-label']) {
+      document.querySelectorAll('[data-i18n-' + attribute + ']').forEach(element => {
+        element.setAttribute(attribute, t(element.getAttribute('data-i18n-' + attribute)));
+      });
+    }
+    $('#entry-count').textContent = t('{count} 个研究入口', { count: datasets.length });
+    const button = $('#language-toggle');
+    button.textContent = language === 'en' ? '中文' : 'English';
+    button.setAttribute('aria-label', language === 'en' ? 'Switch to Chinese' : '切换为英文');
+    button.setAttribute('aria-pressed', String(language === 'zh-CN'));
+  }
+  const esc = (value) => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+  const normalize = value => String(value).normalize('NFKC').toLocaleLowerCase().trim();
+  const icons = [
+    '<rect x="3" y="3" width="6" height="6" rx="1"/><rect x="13" y="3" width="6" height="6" rx="1"/><rect x="3" y="13" width="6" height="6" rx="1"/><rect x="13" y="13" width="6" height="6" rx="1"/>',
+    '<path d="M3 17V5h14v12H3Zm4-8h6m-6 4h6M7 1v4m6-4v4m8 4h-4m4 6h-4"/>',
+    '<path d="m11 2 8 5v9l-8 5-8-5V7l8-5Zm0 9 8-4m-8 4L3 7m8 4v10"/>',
+    '<circle cx="11" cy="11" r="8"/><path d="m4 8 7-4 7 4v7l-7 4-7-4V8Z"/>',
+    '<path d="M4 13c3-10 11-10 14 0M4 9c3 10 11 10 14 0M11 2v18"/><circle cx="11" cy="11" r="2"/>',
+    '<path d="m11 2 2.5 6.5L20 11l-6.5 2.5L11 20l-2.5-6.5L2 11l6.5-2.5L11 2Z"/>',
+    '<path d="M8 2v6L3 17c-.8 2 0 3 2 3h12c2 0 2.8-1 2-3l-5-9V2M6 2h10M6 14h10"/>',
+    '<path d="M18 3C7 2 1 9 6 15c5 6 13 0 12-12ZM5 20 16 6"/>',
+    '<path d="M3 17V6m5 11V3m5 14V9m5 8V5M2 20h18"/>',
+    '<rect x="3" y="4" width="16" height="15" rx="2"/><path d="m7 11 3 3 5-6"/>',
+  ];
+  const icon = n => `<svg class="category-icon" viewBox="0 0 22 22" aria-hidden="true">${icons[n] || icons[0]}</svg>`;
+  const externalIcon = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5M17 3l-8 8M9 4H4v12h12v-5"/></svg>';
+  const chevron = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 6 6-6 6"/></svg>';
+  const searchIndex = new Map(datasets.map(d => [d.id, normalize([d.name, d.notes, d.journal, d.date, ...d.tags, categories.find(c => c.id === d.category).name, d.i18n?.['zh-CN']?.notes, categories.find(c => c.id === d.category).i18n?.['zh-CN']?.name].join(' '))]));
+  let state = { category: 0, query: '', sort: 'source' };
+  let homeScroll = 0;
+  let cameFromHome = false;
+  let currentDetail = null;
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+
+  function homeHash() {
+    const params = new URLSearchParams();
+    if (state.category) params.set('category', state.category);
+    if (state.query) params.set('q', state.query);
+    if (state.sort !== 'source') params.set('sort', state.sort);
+    const query = params.toString();
+    return '#/' + (query ? '?' + query : '');
+  }
+  function rememberHome() {
+    homeScroll = window.scrollY;
+    history.replaceState({ catalogScroll: homeScroll }, '', location.href);
+    cameFromHome = true;
+  }
+  function saveFilters() {
+    history.replaceState({ catalogScroll: window.scrollY }, '', homeHash());
+    $('#directory-link').href = homeHash();
+  }
+  function tagsHTML(tags) {
+    return tags.map(tag => `<span class="tag">${esc(tag)}</span>`).join('');
+  }
+  function renderCategories() {
+    const entries = [{ id: 0, name: t('全部数据集') }, ...categories.map(localCategory)];
+    $('#category-nav').innerHTML = entries.map((c, i) => {
+      const count = c.id ? datasets.filter(d => d.category === c.id).length : datasets.length;
+      return `<button class="category-button${state.category === c.id ? ' active' : ''}" type="button" data-category="${c.id}" aria-pressed="${state.category === c.id}">${icon(i)}<span class="category-name">${esc(c.name)}</span><span class="category-count">${count}</span></button>`;
+    }).join('');
+  }
+  function renderResults() {
+    const category = localCategory(categories.find(c => c.id === state.category));
+    const terms = normalize(state.query).split(/\s+/).filter(Boolean);
+    const result = datasets.map(localDataset).filter(d => (!state.category || d.category === state.category) && terms.every(term => searchIndex.get(d.id).includes(term)));
+    if (state.sort !== 'source') result.sort((a, b) => (state.sort === 'newest' ? b.date.localeCompare(a.date) : a.date.localeCompare(b.date)) || a.sourceOrder - b.sourceOrder);
+    $('#catalog-title').innerHTML = `${esc(category?.name || t('全部数据集'))}<span id="title-count">${result.length}</span>`;
+    $('#catalog-kicker').textContent = category?.english.toUpperCase() || 'THE COLLECTION';
+    $('#category-question').textContent = category?.question || t('从基础性质到科研智能，探索聚合物研究的数据基础。');
+    const scopeCount = state.category ? datasets.filter(d => d.category === state.category).length : datasets.length;
+    $('#results-count').textContent = terms.length ? t('找到 {count} 个匹配结果 · 当前分类共 {scope} 个', { count: result.length, scope: scopeCount }) : t(state.category ? '显示该分类 {count} 个数据集' : '显示全部 {count} 个数据集', { count: result.length });
+    $('#clear-search').hidden = !state.query;
+    $('#empty-state').hidden = result.length !== 0;
+    $('#list-end').hidden = result.length === 0;
+    $('#dataset-list').innerHTML = result.map(d => `<article class="dataset-row">
+      <div class="row-main"><h3 class="row-heading"><a href="#/dataset/${esc(d.id)}" data-detail="${esc(d.id)}">${esc(d.name)}</a></h3><p class="row-summary">${esc(d.notes)}</p>${d.translationPending ? `<p class="translation-pending">${esc(t('中文翻译待补充，当前显示英文原文。'))}</p>` : ''}<div class="row-tags">${tagsHTML(d.tags.slice(0, 3))}</div></div>
+      <div class="row-meta"><time datetime="${d.date.replace('.', '-')}">${esc(d.date)}</time><span class="journal">${esc(d.journal)}</span>${d.resources.length ? `<a class="row-source" href="${esc(d.resources[0].url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t('在新窗口打开 {name} 的资源地址', { name: d.name }))}">${esc(t('资源地址'))} ${externalIcon}</a>` : ''}</div>
+      <span class="detail-indicator" aria-hidden="true">${chevron}</span>
+    </article>`).join('');
+  }
+
+  function excerptSections(d) {
+    const sentences = d.notes.split(/(?<=[。；])|(?<=[.!?;])\s+(?=[A-Z])/).map(x => x.trim()).filter(Boolean);
+    const cautions = sentences.filter(s => /应区分|不能|不宜|不是|不将|应标|应核对|需核对|版本|重合|隐藏测试|不同资源|受.*影响|混合材料|标签来源|version|overlap|must not|should not|hidden test|mixed.material/i.test(s));
+    const regular = sentences.filter(s => !cautions.includes(s));
+    const opening = regular[0] || sentences[0] || t('暂未提供');
+    const intro = opening.split('，')[0];
+    const overview = intro.length >= 20 && /面向|是一个|数据库|数据集|平台|建立了/.test(intro) ? intro.replace(/[。；]$/, '') + '。' : opening;
+    const clauses = regular.flatMap(s => s.split(/(?<=[，])/)).map(s => s.trim()).filter(Boolean);
+    const tidy = s => s.replace(/[，；。]$/, '');
+    const uniqueLines = values => [...new Set(values.map(tidy))].join('\n');
+    const content = clauses.filter(s => /(?:\d|万|亿).*(?:种|条|组|项|张|篇|类|个|数据点|记录|结构|record|polymer|structure|spectr|material|image|propert)/i.test(s));
+    const methods = clauses.filter(s => /基于|通过|采用|整合|利用|从.*文献|人工整理|人工核验|筛选.*文献|以.*为基础|由.*整理|based on|generated|curated|collected|integrates|simulation|DFT/i.test(s));
+    const tasks = clauses.filter(s => /涵盖|包括|提供.*(?:性质|标签|结构|构象|光谱|信息)|额外记录|记录.*(?:结构|比例|条件)|优化目标|评估任务|下游任务|核心数据|计算\d*项性质|propert|prediction|task|label|spectr|benchmark/i.test(s));
+    const applications = [];
+    for (const s of regular) {
+      const found = s.match(/(?:可用于|可研究|用于|支持|supports|applications include|can be used)[^。；]+[。；]?/gi);
+      if (found) applications.push(...found);
+    }
+    // These are direct excerpts, not additional scientific claims.
+    return [
+      { id: 'overview', title: t('数据集概述'), kicker: 'OVERVIEW', content: overview },
+      { id: 'content', title: t('数据内容与规模'), kicker: 'DATA & SCOPE', content: uniqueLines(content) || t('暂未提供') },
+      { id: 'tasks', title: t('主要性质与研究任务'), kicker: 'PROPERTIES & TASKS', content: uniqueLines(tasks) || t('暂未提供') },
+      { id: 'methods', title: t('数据来源与构建方式'), kicker: 'PROVENANCE & METHODS', content: uniqueLines(methods) || t('暂未提供') },
+      { id: 'applications', title: t('适用研究场景'), kicker: 'RESEARCH APPLICATIONS', content: [...new Set(applications)].join('') || t('暂未提供') },
+      { id: 'cautions', title: t('使用注意与版本说明'), kicker: 'NOTES & VERSIONS', content: cautions.join('') || t('暂未提供'), caution: cautions.length > 0 },
+    ];
+  }
+  function resourceHTML(resource) {
+    const url = new URL(resource.url);
+    return `<a class="resource-link" href="${esc(resource.url)}" target="_blank" rel="noopener noreferrer">${externalIcon}<span>${esc(t(resource.label === 'Dataset / repository' ? '数据集 / 仓库' : resource.label === 'Paper / resource description' ? '论文 / 资源说明' : resource.label))}<small>${esc(url.hostname.replace(/^www\./, ''))}</small></span></a>`;
+  }
+  function renderDetail(id) {
+    const d = localDataset(datasets.find(x => x.id === id));
+    currentDetail = id;
+    $('#home-view').hidden = true;
+    $('#detail-view').hidden = false;
+    $('#directory-link').href = homeHash();
+    if (!d) {
+      document.title = t('未找到数据集 · Polymer Atlas');
+      $('#detail-view').innerHTML = `<div class="detail-not-found page-width"><h1>${esc(t("未找到这个数据集"))}</h1><p>${esc(t("链接可能不完整，请返回目录继续浏览。"))}</p><a class="solid-button" href="${homeHash()}">${esc(t("返回数据集目录"))}</a></div>`;
+      return;
+    }
+    const c = localCategory(categories.find(x => x.id === d.category));
+    const sections = excerptSections(d);
+    document.title = `${d.name} · Polymer Atlas`;
+    $('#detail-view').innerHTML = `<div class="detail-page page-width">
+      <nav class="breadcrumb" aria-label="${esc(t('当前位置'))}"><a href="${homeHash()}" data-back>${esc(t("数据集目录"))}</a><span class="separator">/</span><a href="#/?category=${c.id}">${esc(c.name)}</a><span class="separator">/</span><span>${esc(t("数据集详情"))}</span></nav>
+      <header class="detail-top"><p class="detail-eyebrow">${esc(c.english.toUpperCase())} <span>·</span> ${esc(c.name)}</p><h1 tabindex="-1" id="detail-heading">${esc(d.name)}</h1><div class="detail-subtitle"><time datetime="${d.date.replace('.', '-')}">${esc(d.date)}</time><span>${esc(d.journal)}</span></div><div class="row-tags">${tagsHTML(d.tags)}</div>${d.translationPending ? `<p class="translation-pending">${esc(t('中文翻译待补充，当前显示英文原文。'))}</p>` : ''}</header>
+      <div class="detail-layout"><article class="detail-article" aria-label="${esc(t('数据集介绍'))}">
+      ${sections.map(s => `<section class="detail-section${s.caution ? ' caution' : ''}" id="section-${s.id}"><p class="section-kicker">${s.kicker}</p><h2>${s.title}</h2><p${s.content === t('暂未提供') ? ' class="unprovided"' : ''}>${esc(s.content)}</p></section>`).join('')}
+      <details class="original-notes"><summary>${esc(t("查看资料原文"))}</summary><p>${esc(d.notes)}</p></details>
+      <div class="detail-bottom"><a class="detail-back" href="${homeHash()}" data-back>${esc(t("返回数据集目录"))}</a><span>${esc(t("内容依据所提供资料整理"))}</span></div>
+      </article><aside class="detail-aside"><div class="detail-aside-inner"><div class="resource-box"><p class="eyebrow">EXPLORE THE RESOURCE</p><h2>${esc(t("获取数据与资料"))}</h2>${[...d.resources, ...d.publications].map(resourceHTML).join('')}${d.resources.length ? '' : `<p class="unprovided">${esc(t("数据集地址暂未提供"))}</p>`}${d.resourceNote ? `<p class="resource-footnote">${esc(t('原始资料中的地址字段：'))}${esc(d.resourceNote)}</p>` : ''}<p class="resource-footnote">${esc(t("外部链接来自原始资料，将在新窗口打开。"))}</p></div>
+      <dl class="detail-meta"><dt>${esc(t("研究分类"))}</dt><dd>${esc(c.name)}</dd><dt>${esc(t("这一分类回答的问题"))}</dt><dd>${esc(c.question)}</dd><dt>${esc(t("许可证"))}</dt><dd>${esc(t("暂未提供"))}</dd></dl>
+      <nav class="contents-nav" aria-label="${esc(t('本页目录'))}"><p>${esc(t("本页内容"))}</p>${sections.map(s => `<button type="button" data-scroll="section-${s.id}">${s.title}</button>`).join('')}</nav>
+      </div></aside></div></div>`;
+    $('#detail-heading').focus({ preventScroll: true });
+  }
+  function route() {
+    const hash = location.hash.slice(1) || '/';
+    const [path, query = ''] = hash.split('?');
+    if (path.startsWith('/dataset/')) {
+      renderDetail(path.slice('/dataset/'.length));
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    } else {
+      const returning = Boolean(currentDetail);
+      currentDetail = null;
+      const params = new URLSearchParams(query);
+      const requestedCategory = Number(params.get('category') || 0);
+      state = {
+        category: categories.some(c => c.id === requestedCategory) ? requestedCategory : 0,
+        query: params.get('q') || '',
+        sort: ['newest', 'oldest'].includes(params.get('sort')) ? params.get('sort') : 'source',
+      };
+      $('#home-view').hidden = false;
+      $('#detail-view').hidden = true;
+      $('#detail-view').innerHTML = '';
+      $('#dataset-search').value = state.query;
+      $('#sort-order').value = state.sort;
+      $('#directory-link').href = homeHash();
+      document.title = t('Polymer Atlas · 聚合物数据集导航');
+      renderCategories();
+      renderResults();
+      requestAnimationFrame(() => window.scrollTo({ top: returning ? (history.state?.catalogScroll ?? homeScroll) : 0, behavior: 'instant' }));
+    }
+  }
+  $('#category-nav').addEventListener('click', event => {
+    const button = event.target.closest('[data-category]');
+    if (!button) return;
+    state.category = Number(button.dataset.category);
+    // Preserve the button node for keyboard users while changing its selected state.
+    document.querySelectorAll('[data-category]').forEach(b => {
+      const selected = Number(b.dataset.category) === state.category;
+      b.classList.toggle('active', selected);
+      b.setAttribute('aria-pressed', String(selected));
+    });
+    renderResults();
+    saveFilters();
+  });
+  $('#dataset-search').addEventListener('input', event => {
+    state.query = event.target.value;
+    renderResults();
+    saveFilters();
+  });
+  $('#sort-order').addEventListener('change', event => {
+    state.sort = event.target.value;
+    renderResults();
+    saveFilters();
+  });
+  $('#clear-search').addEventListener('click', () => {
+    state.query = '';
+    $('#dataset-search').value = '';
+    renderResults();
+    saveFilters();
+    $('#dataset-search').focus();
+  });
+  $('#reset-filters').addEventListener('click', () => {
+    state.category = 0;
+    state.query = '';
+    $('#dataset-search').value = '';
+    renderCategories();
+    renderResults();
+    saveFilters();
+    $('#dataset-search').focus();
+  });
+  document.addEventListener('click', event => {
+    if (event.target.closest('.skip-link')) {
+      event.preventDefault();
+      $('#main').setAttribute('tabindex', '-1');
+      $('#main').focus({ preventScroll: true });
+      $('#main').scrollIntoView();
+      return;
+    }
+    const target = event.target.closest('[data-detail], [data-back], [data-scroll], .hero-link');
+    if (!target) return;
+    if (target.matches('[data-detail]')) {
+      if (!event.ctrlKey && !event.metaKey && !event.shiftKey && event.button === 0) rememberHome();
+    } else if (target.matches('[data-back]')) {
+      if (!event.ctrlKey && !event.metaKey && !event.shiftKey && event.button === 0 && cameFromHome) {
+        event.preventDefault();
+        cameFromHome = false;
+        history.back();
+      }
+    } else if (target.matches('[data-scroll]')) {
+      document.getElementById(target.dataset.scroll)?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    } else {
+      event.preventDefault();
+      $('#catalog').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    }
+  });
+  const dialog = $('#about-dialog');
+  ['#about-button', '#footer-about'].forEach(id => $(id).addEventListener('click', () => dialog.showModal()));
+  ['#close-about', '#close-about-bottom'].forEach(id => $(id).addEventListener('click', () => dialog.close()));
+  $('#download-data').addEventListener('click', event => {
+    event.preventDefault();
+    const url = URL.createObjectURL(new Blob([JSON.stringify(window.POLYMER_DATA, null, 2)], { type: 'application/json;charset=utf-8' }));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'polymer-atlas-datasets.json';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+  dialog.addEventListener('click', event => {
+    const rect = dialog.getBoundingClientRect();
+    if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close();
+  });
+  function focusSearch() {
+    if (currentDetail) {
+      location.hash = homeHash();
+      setTimeout(() => { $('#dataset-search').focus(); $('#catalog').scrollIntoView(); }, 50);
+    } else {
+      $('#dataset-search').focus({ preventScroll: true });
+      $('#catalog').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    }
+  }
+  $('#search-shortcut').addEventListener('click', focusSearch);
+  document.addEventListener('keydown', event => {
+    if (event.key === '/' && !event.ctrlKey && !event.metaKey && !event.altKey && !dialog.open && !event.target.matches('input, textarea, select, [contenteditable]')) {
+      event.preventDefault();
+      focusSearch();
+    }
+  });
+  $('#language-toggle').addEventListener('click', () => {
+    const scroll = window.scrollY;
+    language = language === 'en' ? 'zh-CN' : 'en';
+    try { window.localStorage?.setItem('polymer-language', language); } catch {}
+    applyLanguage();
+    renderCategories();
+    renderResults();
+    if (currentDetail) renderDetail(currentDetail);
+    else document.title = t('Polymer Atlas · 聚合物数据集导航');
+    $('#language-toggle').focus({ preventScroll: true });
+    window.scrollTo({ top: scroll, behavior: 'instant' });
+  });
+  window.addEventListener('hashchange', route);
+  applyLanguage();
+  route();
+})();
+
+</script>
+</body>
+</html>

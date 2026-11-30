@@ -1,0 +1,606 @@
+{
+  "categories": {
+    "01-properties": {
+      "sourceName": "General Polymer Property Databases",
+      "sourceDescription": "What physical, chemical, and functional properties does a given polymer have?",
+      "name": "综合性聚合物性质数据库",
+      "description": "已知一种聚合物，它具有哪些物理、化学及功能性质？"
+    },
+    "02-virtual-structures": {
+      "sourceName": "Virtual Polymer Structure Libraries",
+      "sourceDescription": "Which new polymer structures can be constructed in principle?",
+      "name": "虚拟聚合物结构库",
+      "description": "理论上能够构建哪些新的聚合物？"
+    },
+    "03-simulation-3d": {
+      "sourceName": "Computational Simulation and 3D Structure Databases",
+      "sourceDescription": "How do polymers arrange, move, and interact at atomic and molecular scales to produce macroscopic properties?",
+      "name": "计算模拟与三维结构数据库",
+      "description": "聚合物在原子及分子尺度下如何排列、运动、相互作用并产生宏观性质？"
+    },
+    "04-solubility-phases": {
+      "sourceName": "Solubility and Phase Behavior Databases",
+      "sourceDescription": "Are polymers compatible with solvents or other polymers, and which phase structures do they form?",
+      "name": "溶解性与相行为数据库",
+      "description": "聚合物与溶剂或其他聚合物能否相容，以及会形成什么相结构？"
+    },
+    "05-functional-materials": {
+      "sourceName": "Functional Polymer Property Databases",
+      "sourceDescription": "Can polymers meet the performance requirements of batteries, photovoltaics, membrane separation, and other applications?",
+      "name": "功能聚合物性质数据库",
+      "description": "聚合物能否满足电池、光伏、膜分离等特定应用的性能要求？"
+    },
+    "06-synthesis-processing": {
+      "sourceName": "Synthesis and Processing Databases",
+      "sourceDescription": "Which feedstocks, reaction conditions, and processing parameters produce the desired materials and microstructures?",
+      "name": "合成与加工工艺数据库",
+      "description": "使用哪些原料、反应条件和加工参数，能够得到所需材料及微观结构？"
+    },
+    "07-sustainability": {
+      "sourceName": "Sustainable and Biodegradable Polymer Databases",
+      "sourceDescription": "Are the materials biodegradable, recyclable, or associated with lower environmental risks?",
+      "name": "可持续与可降解聚合物数据库",
+      "description": "材料是否具有可降解、可回收、低环境风险等特征？"
+    },
+    "08-characterization": {
+      "sourceName": "Experimental Characterization Databases",
+      "sourceDescription": "Can spectra, images, and other experimental signals identify polymer types or microstructures?",
+      "name": "实验表征数据库",
+      "description": "能否通过光谱、图像及实验信号识别聚合物种类或微观结构？"
+    },
+    "09-ai-benchmarks": {
+      "sourceName": "AI Evaluation Benchmarks",
+      "sourceDescription": "How accurately can AI models perform polymer research tasks?",
+      "name": "AI 评估基准",
+      "description": "人工智能模型能否准确完成聚合物科研相关任务？"
+    }
+  },
+  "records": {
+    "4d741b0697158f7d7020a572c4f8ddadeb780aea2e0428292219d5a7c9aa3386": [
+      "2011.09",
+      "IEEE EIDWT",
+      "[PolyInfo](https://ieeexplore.ieee.org/document/6076416)",
+      "https://polymer.nims.go.jp/",
+      "约100种性质；聚合物热学、电学、力学与光学实验数据。"
+    ],
+    "1e4689e643c38abcf5e42090195b9bd2badd700cb07339b32f975b3ee06697ca": [
+      "2018.07",
+      "J\\. Phys\\. Chem\\. C",
+      "[Polymer Genome](https://doi.org/10.1021/acs.jpcc.8b02913)",
+      "https://www.polymergenome.org/",
+      "规模未注明；聚合物性质预测与材料筛选。"
+    ],
+    "0398b5759515befb37e4c178fecef1f4b790831976428e08a9db5eb7b5cf1364": [
+      "2018.11",
+      "APL Materials",
+      "[NanoMine schema](https://doi.org/10.1063/1.5046839)",
+      "https://figshare.com/authors/Material_Characterization/16866117",
+      "规模未注明；聚合物纳米复合材料的组成、加工、微观结构与性质数据标准。"
+    ],
+    "26a71529c3a6750e49576fa67d1c5c97ea690d0f1b1729fa081af00395f41c37": [
+      "2023.10",
+      "Macromolecules",
+      "[PolyID](https://doi.org/10.1021/acs.macromol.3c00994)",
+      "https://github.com/NatLabRockies/polyID<br>",
+      "1,791种实验聚合物及约140万种候选结构；8项性质与可持续材料设计。"
+    ],
+    "1f103636d652b722951f95e6ace336fd8f2a0220f547bee329bb246bb4b9c9c1": [
+      "2024.07",
+      "Sci\\. technol\\. adv\\. material, Meth\\.",
+      "[PoLyInfo](https://doi.org/10.1080/27660400.2024.2354649)",
+      "https://polymer.nims.go.jp/en/",
+      "超过50万条记录；聚合物结构、加工与物理性质。"
+    ],
+    "612e087564b868c4d49c62dbc14e7518ba844d511c8e7478cd5d8b795a6e3417": [
+      "2024.08",
+      "\\-",
+      "[polyVERSE](https://zenodo.org/records/13352644)",
+      "https://zenodo.org/records/13352644",
+      "规模因子数据集而异；虚拟聚合物结构及实验、模拟与预测性质。"
+    ],
+    "e7c0f98c361f38b10b93c387a8ef03de37d3020ad654ffc16f78c59689203b44": [
+      "2024.11",
+      "Angew\\. Chem\\. Int\\. Ed\\.",
+      "[PolyAGM](https://doi.org/10.1002/anie.202411097)",
+      "https://github.com/davidkmarzagao/polyAGM",
+      "91种生物基ABA三嵌段共聚物；热塑性弹性体的热学与力学性质。"
+    ],
+    "a43052f4776e96a172776473ce03cfaccd8cf211c25134378e1f1ce4641e7a3d": [
+      "2024.12",
+      "Computations Materials",
+      "[MaterialsBERT](https://www.nature.com/articles/s43246-024-00708-9)",
+      "https://huggingface.co/pranav-s/MaterialsBERT",
+      "超过100万条记录、10.6万种聚合物、24项性质；文献挖掘的聚合物性质数据。"
+    ],
+    "d5309d77b6e463c381ad906c92d4930cbf427558712659e4f453ffeecf1ddc1d": [
+      "2025.02",
+      "Chemical Science",
+      "[OMG\\_PhysicalProperties](https://doi.org/10.1039/d4sc08617a)",
+      "https://zenodo.org/records/13863778",
+      "约1,200万种重复单元、25项计算性质；聚合物单体级化学与物理性质。"
+    ],
+    "1cbfc059f66bb017a9c11b96044f62c27ef08d7bf5dc453bf4089a1df249c743": [
+      "2025.10",
+      "Computational Materials",
+      "[PolyMetriX](https://www.nature.com/articles/s41524-025-01823-y)",
+      "https://lamalab-org.github.io/PolyMetriX/datasets/ / https://zenodo.org/records/14980914",
+      "8,992条来源记录、清洗后7,367组唯一PSMILES–Tg配对；聚合物玻璃化转变温度。"
+    ],
+    "0314a36c00b840400c6dd57bc8ce81770b58067be3d653b7d0ded3c46458b5b8": [
+      "2025.11",
+      "arXiv",
+      "[PolyOmics](https://arxiv.org/abs/2511.11626)",
+      "https://huggingface.co/datasets/yhayashi1986/PolyOmics",
+      "10万余种聚合物、20类体系、62项计算性质；分子动力学聚合物性质数据。"
+    ],
+    "03b4b613ab78fccf0ef9ef74a46d9c422656c3d122165339fa5580efde0811c0": [
+      "2026.06",
+      "Digital Discovery",
+      "[ADEPT\\-PolyGraphMT](https://doi.org/10.1039/d6dd00206d)",
+      "https://github.com/sobinalosious/PolyGraphMT",
+      "约61,730条记录、28项性质；多保真度聚合物性质预测。"
+    ],
+    "54803a7db1586c2e67d999a861b5c7146c8496c9740d2f70d2ca8bf4ab82545a": [
+      "2020.10",
+      "JCIM",
+      "[PI1M v1/v2](https://acs.figshare.com/articles/journal_contribution/PI1M_A_Benchmark_Database_for_Polymer_Informatics/13067572?file=25002061)",
+      "https://github.com/RUIMINMA1996/PI1M",
+      "超过100万种虚拟聚合物结构；基于p-SMILES的聚合物化学空间。"
+    ],
+    "6804931db48bc4803ad9970c6b55aaa74bf08772fe1ce4ce9fc403d5931a56ec": [
+      "2023.07",
+      "Nature Communication",
+      "[polyBert](https://www.nature.com/articles/s41467-023-39868-6) / PolyOne Data",
+      "https://github.com/menghaoyoung/polyBERT / https://zenodo.org/records/7766806",
+      "1亿种假想聚合物结构、29项预测性质；聚合物表征与结构–性质建模。"
+    ],
+    "0181fb34e07f16e10952e007e45ea3f43372fc7f2a01ad3fd0ecd9c6e28c9a7b": [
+      "2023.08",
+      "ACS Polymers Au",
+      "[Open Macromolecular Genome \\(OMG\\)](https://doi.org/10.1021/acspolymersau.3c00003)",
+      "https://github.com/TheJacksonLab/OpenMacromolecularGenome",
+      "由77,281种单体生成近1,200万种重复单元；可合成聚合物结构与反应路径。"
+    ],
+    "16a2731f6851ad31a2957b0c062c0f2a3dd5b997fce1378283efeb5ef19c4a1f": [
+      "2023.09",
+      "JCIM",
+      "[SMiPoly](https://doi.org/10.1021/acs.jcim.3c00329)",
+      "https://github.com/PEJpOhno/SMiPoly",
+      "169,347种虚拟结构、7类聚合物；基于规则的聚合物结构生成。"
+    ],
+    "17fdf53b4dce45121e70a6b629d2f9243fcb45bc9fd7e48bdb5043f80301b8ef": [
+      "2024.10",
+      "Digital Discovery",
+      "[PolyUniverse](https://doi.org/10.1039/d4dd00196f)",
+      "https://github.com/ytl0410/PolyUniverse",
+      "9类聚合物：8类各超过100万种，PBI为1万种；虚拟聚合物设计。"
+    ],
+    "086385714ce9419ec52b30afaa8dbaf8741dc996155fbf5a0b6c009eb4dd681e": [
+      "2025.06",
+      "npj computational materials",
+      "[An informatics framework for the design](https://www.nature.com/articles/s41524-025-01683-6)",
+      "https://github.com/Ramprasad-Group/polyVERSE<br>",
+      "超过700万种假想聚合物、9类结构；可合成与可回收聚合物设计。"
+    ],
+    "3844d72ffffb04f318e75a95188c6c1c09dd2719055228fed0418bd98e213fbb": [
+      "2026.05",
+      "preprints",
+      "[Exploring the Reaction\\-Guided](https://www.preprints.org/manuscript/202605.0977)",
+      "https://zenodo.org/records/21878520",
+      "生成超过2.89亿种重复单元，公开子集约1,000万种；反应引导的聚合物生成。"
+    ],
+    "fa40142db3971ffdf766f634f8ab04160d24e1a25d317a4c74cc6dd8e710e1c7": [
+      "2016.04",
+      "Scientific Data",
+      "[A polymer dataset for accelerated](https://www.nature.com/articles/sdata201612)",
+      "https://khazana.gatech.edu/dataset/<br>",
+      "1,073种聚合物及相关材料、4,292项DFT计算；晶体结构、介电性质与带隙。"
+    ],
+    "e4554fef802884475fcbc4742841e9b099484acd2d415963d48ffb15a7a63431": [
+      "2022.11",
+      "computational materials",
+      "[RadonPy](https://www.nature.com/articles/s41524-022-00906-4)",
+      "https://github.com/RadonPy/RadonPy",
+      "2022年研究包含1,138种均聚物、15项计算性质；自动化聚合物分子动力学。"
+    ],
+    "3e7f37f9faaf4e1dde34ea8a8ca1d599022809e9f078a358fedd67e143f2e5f1": [
+      "2023.06",
+      "ACS Polymers Au",
+      "[Sequence Patterning, Morphology](https://doi.org/10.1021/acspolymersau.3c00007)",
+      "https://github.com/webbtheosim/scnp_public",
+      "7,680个单链纳米粒子；粗粒化模拟的聚合物序列、拓扑与形貌。"
+    ],
+    "a070b4217f5744193baf9129851656cdcd6cf31175d3a7cddcafbf6217cecda1": [
+      "2023.11",
+      "APL Machine Learning",
+      "[A cloud platform for sharing ](https://doi.org/10.1063/5.0160937)",
+      "https://data.matr.io/htp/<br>",
+      "5,962种聚合物–锂盐体系；聚合物电解质的分子动力学轨迹与离子传输性质。"
+    ],
+    "45957462650d82cf7cc142554a4170dcb3a0c167be71891172496a789e1fd27d": [
+      "2024.06",
+      "computational materials",
+      "[ToPoRg\\-1342](https://www.nature.com/articles/s41524-024-01328-0)",
+      "https://zenodo.org/records/10672434",
+      "1,342条聚合物链、6类拓扑；粗粒化构象与回转半径。"
+    ],
+    "a1d0059d2e70a13f00e1f2eade8d7a4ee8552a20985b4d7a044883a24d60ef6c": [
+      "2025.04",
+      "ICML2025",
+      "[PolyConf](https://arxiv.org/abs/2504.08859)",
+      "https://github.com/FanmengWang/PolyConf",
+      "超过5万种构象，平均每种约2,000个原子；聚合物三维结构生成。"
+    ],
+    "e5472a59a5a26d008b1ce3089fd947dc2af03bee8f305f83e5340d89f023051e": [
+      "2025.05",
+      "Macromolecules",
+      "[ToPoRg\\-18k](https://pubs.acs.org/mamobx/article-abstract/58/10/4971/3748053/Physics-Guided-Neural-Networks-for-Transferable?redirectedFrom=fulltext)",
+      "https://zenodo.org/records/13619701",
+      "18,450种聚合物结构；拓扑相关构象与回转半径分布。"
+    ],
+    "e5779dfa2d887e416d3f4c73d5f1b9764554acf861286c1017c2fcfea49bacc0": [
+      "2025.09",
+      "Chemistry of Materials",
+      "[polyChainStructures](https://doi.org/10.1021/acs.chemmater.5c01644)",
+      "https://khazana.gatech.edu/dataset/",
+      "3,855种DFT优化的周期聚合物链，每种最多208个原子；原子结构与带隙。"
+    ],
+    "aedafc843cc328056d51663ffbc132a4c296d51db211d00dc20efd758c19eec7": [
+      "2025.10",
+      "Soft Matter",
+      "[Effect of shear flow and precursor](https://doi.org/10.1039/d5sm00729a)",
+      "https://zenodo.org/records/17203738",
+      "10,800次分子动力学模拟、216,000个快照；剪切条件下的单链纳米粒子形貌。"
+    ],
+    "23c38a050564a0ec30a8133784577af252045db3c1471b75eb5dc8484005560a": [
+      "2026.04",
+      "arXiv",
+      "[OPoly26](https://arxiv.org/abs/2512.23117)",
+      "https://huggingface.co/facebook/OMol25",
+      "超过657万种结构、12亿个原子；聚合物原子间势的DFT能量与原子力数据。"
+    ],
+    "01049467a9540bfd2e702d062b758333537d65e149d078716125895540387341": [
+      "2026.08",
+      "Scientific Data",
+      "[Polymer MD](https://www.nature.com/articles/s41597-026-08045-x)",
+      "https://polydatabase.com/",
+      "来自198篇论文的1,095条记录、6项性质；文献整理的聚合物分子动力学性质。"
+    ],
+    "571629bad364ec616bb4d5d3bac7bf5e837f158011c3b8c09d4ac19a26d5e43d": [
+      "2026.11",
+      "NC",
+      "[SimPoly](https://doi.org/10.1038/s41467-026-78736-x)",
+      "https://github.com/microsoft/simpoly",
+      "130种聚合物实验基准及配套量子计算；聚合物原子间势与物理性质。"
+    ],
+    "afb0668d1440ba244e6d3a3df024225cdac95c8c6f63a33d1070093be60937c0": [
+      "2016.05",
+      "Procedia Computer Science",
+      "[PPPDB](https://doi.org/10.1016/j.procs.2016.05.338)",
+      "https://pppdb.uchicago.edu/",
+      "早期χDB含388个相互作用参数、120种聚合物、30种溶剂；聚合物溶液热力学，其他子库规模另计。"
+    ],
+    "73380a5041f8cd23c3dbfa1803640a78c171a8544d1915e3d053263208858388": [
+      "2022.03",
+      "Macromolecules",
+      "[Predicting Phase Behavior of Linear](https://doi.org/10.1021/acs.macromol.2c00245)",
+      "https://doi.org/10.1021/acs.macromol.2c00245 / https://pppdb.uchicago.edu/（关联浊点子库）",
+      "97组聚合物–溶剂配对、6,524个浊点观测值；二元聚合物溶液相行为。"
+    ],
+    "ad0a8c227096beba99ec282124972db9408dc1b50536aa9f79d9a7b900099f62": [
+      "2023.07",
+      "Macromolecules / Figshare",
+      "[MTL\\_ChiParameter](https://doi.org/10.1021/acs.macromol.2c02600)",
+      "https://github.com/yoshida-lab/MTL_ChiParameter",
+      "9,575组计算聚合物–溶剂配对及实验数据；Flory–Huggins相互作用参数与溶解性。"
+    ],
+    "50f9e0f3ca6f8549680c0f2635956f24bbb082173dea5a6abe90bb09f5bb7052": [
+      "2024.08",
+      "JCIM",
+      "[BCDB](https://doi.org/10.1021/acs.jcim.4c00242)",
+      "https://acdc.alcf.anl.gov/mdf/detail/bcdb_v1.3/",
+      "超过5,400条实验记录及SCFT相图；嵌段共聚物自组装与相行为。"
+    ],
+    "b29b2fc0f4a56cd4f0690e9c3e9030e257b76d7be3065712819a4de99cb98f4e": [
+      "2024.12",
+      "The Journal of Physical Chemistry B",
+      "[Polymer\\-Solubility\\-Data\\_Crystal](https://doi.org/10.1021/acs.jpcb.4c06500)",
+      "https://github.com/mona2442/Polymer-Solubility-Data_Crystal16<br>",
+      "30种聚合物、45种溶剂；实验溶解性、浊度与溶液加工数据。"
+    ],
+    "5af03fe713ff45c92d81cfa235c067aec399846ea0d977414f24189c11339cc7": [
+      "2025.01",
+      "Digital Discovery",
+      "[PolySol](https://doi.org/10.1039/d4dd00290c)",
+      "https://zenodo.org/records/14376749",
+      "1,818组均聚物–溶剂组合、270组共聚物–溶剂组合；聚合物溶解性分类。"
+    ],
+    "81413de10fd958821cc41d1e4193c2c11f4056b6b6ff8a82cddfc67372e58ae8": [
+      "2025.01",
+      "Polymer Science",
+      "[Diblock SAXS phase\\-identification data](https://onlinelibrary.wiley.com/doi/full/10.1002/pol.20241063)",
+      "https://github.com/UncertaintyQuantification/automated_polymer_phase_identification",
+      "364条SAXS曲线、4类聚合物、6种纳米相；二嵌段共聚物相结构识别。"
+    ],
+    "82389c7566165b58daa1a006f42576d4bc1ec56a696414d65f544538b32332ca": [
+      "2016.09",
+      "Scientific Data",
+      "[The Harvard organic photovoltaic dataset](https://doi.org/10.1038/sdata.2016.86)",
+      "https://figshare.com/articles/HOPV15_Dataset/1610063/4",
+      "350种给体材料，包含小分子与聚合物子集；有机光伏性能与电子性质。"
+    ],
+    "7212d97769f0b4d1bfef4ccb8632f2f8873d3d337201a4326083fda164f844a8": [
+      "2018.05",
+      "JPCL",
+      "[Conjugated\\-polymer OPV data](https://doi.org/10.1021/acs.jpclett.8b00635)",
+      "https://pubs.acs.org/jpclcd/article-supplement/1471206/txt/jz8b00635_si_002/",
+      "约1,000条实验记录；共轭聚合物结构与有机光伏性能。"
+    ],
+    "43352ad699651b461ab76c4c60d7d34f8aee41b88567556e4d163b0591e0e197": [
+      "2019.04",
+      "Chemical Science",
+      "[Mapping binary copolymer property](https://doi.org/10.1039/C8SC05710A)",
+      "https://github.com/ZwijnenburgGroup/2019-polymer-neural-network",
+      "由586种单体构建约35万种共聚物候选结构；电子性质与光学带隙。"
+    ],
+    "e72987ea4cc80652a7fb2fc48d47ed69cc9715d09296a371e932a3602155c579": [
+      "2020.01",
+      "JACS",
+      "[PE\\-I conductivity data](https://doi.org/10.1021/jacs.9b11442)",
+      "https://www.appchem.waseda.ac.jp/~polymer/PolymerDatabase/",
+      "约1万条记录、2,000余种聚合物及复合体系；固态聚合物电解质的锂离子电导率。"
+    ],
+    "1f148c369c5c35c737a5ead5f1a0c778477f98439d5660972fe6e9dce8450430": [
+      "2021.06",
+      "Chemistry of Materials",
+      "[PolymerElectrolyte](https://doi.org/10.1021/acs.chemmater.0c04767)",
+      "https://github.com/nschauser/PolymerElectrolyte",
+      "78种聚合物、655种组成、5,225个电导率测量值；干态固体聚合物电解质。"
+    ],
+    "ccf63739e7131f0b3e0736afdfdb3399057476bede1a2085141473c96c6a7fe8": [
+      "2022.01",
+      "Journal of Membrane Science",
+      "[Open Membrane Database](https://doi.org/10.1016/j.memsci.2021.119927)",
+      "https://www.openmembranedatabase.org/",
+      "规模因子库而异；反渗透与耐溶剂纳滤膜性质。"
+    ],
+    "2bfc2abae1ba379ad91261d557aa8dc76225454874f3661504b7e52885f37a4c": [
+      "2022.07",
+      "Science Advancs",
+      "[PolymerGasMembraneML](https://www.science.org/doi/10.1126/sciadv.abn9545?referrer=https%3A%2F%2Fwww.google.com.hk%2F)",
+      "https://github.com/jsunn-y/PolymerGasMembraneML",
+      "353种聚合物、778条实验记录及近千万种筛选候选结构；气体分离膜渗透率。"
+    ],
+    "e2fc2e3c905caf0c7bc7e7bb1500084ccb891f49ed2ecb431f2428edd864d9d5": [
+      "2022.08",
+      "Chemical Science",
+      "[VIPEA](https://doi.org/10.1039/d2sc02839e)",
+      "https://github.com/coleygroup/polymer-chemprop-data",
+      "42,966种假想共聚物；不同链架构的计算电子亲和能与电离能。"
+    ],
+    "cd3e1a73d4f3340e581bfc0f9cc22f563544dd033e45effc1f8a79be94998452": [
+      "2024.08",
+      "Computational materials",
+      "[Gas permeability](https://www.nature.com/articles/s41524-024-01373-9)",
+      "https://github.com/Ramprasad-Group/polyVERSE/tree/main/Other/Gas_permeability_solubility_diffusivity",
+      "820种聚合物、5,007条实验记录、6种气体；气体渗透率、扩散系数与溶解度。"
+    ],
+    "2c0a7f86dfc837bde65bd29a4c9e3b210bffa3dc5fbad56d58a7e9485d338158": [
+      "2026.09",
+      "Membrane Science",
+      "[polymer membrane](https://www.sciencedirect.com/science/article/pii/S0376738826010653)",
+      "https://researchportal.bath.ac.uk/en/datasets/dataset-for-from-ftir-spectra-to-gas-permeability-machine-learnin/",
+      "仓库版本含204种膜、860条光谱；聚合物膜的ATR-FTIR表征与气体渗透率。"
+    ],
+    "7fe4f96a0e4c03a5e5b8c6fbd54e91f2bdb9174b2e22d094a6a23fe61f8771b2": [
+      "2021.07",
+      "Polymer Chemistry<br>",
+      "[A machine\\-readable online database](https://doi.org/10.1039/D1PY00544H)",
+      "http://sql.polymatter.net/",
+      "规模未注明；IUPAC整理的自由基聚合速率系数与动力学参数。"
+    ],
+    "9918fedf44846bf7f22510ebb1d0cb90d3ca9e5de316ed1bd983ac74f6cfc878": [
+      "2023.05",
+      "JCIM",
+      "[PISA\\_ML](https://doi.org/10.1021/acs.jcim.3c00460)",
+      "https://github.com/marioboley/PISA_ML",
+      "来自52篇论文的592组实验；RAFT聚合诱导自组装与形貌。"
+    ],
+    "1634a368ce454ba127b971572f84985a58c2f678d6890b671258a3507c42f608": [
+      "2023.12",
+      "\\-",
+      "[FEAD](https://zenodo.org/records/13938532)",
+      "https://zenodo.org/records/13938532",
+      "745条记录；PVDF静电纺丝工艺与纤维性质。"
+    ],
+    "b98d0cb0325eeb7634aae0222c4abdc4ce40e44446e724e582c31a19fbb55d58": [
+      "2024.03",
+      "Polymer Chemistry",
+      "[CoPolDB](https://doi.org/10.1039/d3py01372c)",
+      "https://copoldb.jp/help/",
+      "864种单体、1,954种共聚物组合、2,991条记录；共聚反应活性比。"
+    ],
+    "4d2abb864b92021299bf89a17ec5c5564b57e2e8c1e3bc4e2bfcd8728ff7f93b": [
+      "2024.06",
+      "Computational Materials",
+      "[Predicting polymerization reactions](https://www.nature.com/articles/s41524-024-01304-8)",
+      "https://archive.materialscloud.org/record/2024.40",
+      "795个整理案例，扩展为3,932条HTA与2,965条M2P记录；聚合反应与逆合成预测。"
+    ],
+    "0c875ec8fbe10d1669526e94b7874030fec0fbbb687e71d5bad7f713dbb43878": [
+      "2025.01",
+      "Digital Discovery",
+      "[CopDDB](https://doi.org/10.1039/d4dd00266k)",
+      "https://github.com/hatanaka-lab/CopDDB",
+      "50种单体构成2,500组自由基–单体组合、24项描述符；自由基共聚反应。"
+    ],
+    "57db8891de4f509168d0d9f232e9125579b0a19c5cb21c1edb1654a53a13e24a": [
+      "2025.08",
+      "Applied Engineering Materials",
+      "[Multi\\-objective Bayesian Optimization](https://doi.org/10.1021/acsaenm.5c00309)",
+      "https://github.com/MI-Lab-NAIST/Multi-objective_Bayesian_optimization_for_experimental_design_in_copolymerization",
+      "规模未注明；苯乙烯–MMA共聚实验与多目标贝叶斯优化。"
+    ],
+    "bbdea35ea7c709bc5afb9305fbc6507dd1aa167a350c03f838176ce7f26da5c2": [
+      "2026.01",
+      "Scientifc Data",
+      "[Cogni\\-e\\-SpinDB 1\\.0](https://www.nature.com/articles/s41597-025-06520-5)",
+      "https://github.com/taltechloc/Cogni-e-SpinDB<br>",
+      "809条实验记录、12种材料、57个来源；静电纺丝参数与纤维形貌。"
+    ],
+    "734501e34990de20994071abfff10fbedacc980e2e99aad2ab2d91ae668ebbbc": [
+      "2026.01",
+      "Faraday Discussions",
+      "[TROPIC](https://doi.org/10.1039/d5fd00098j)",
+      "https://polytropic.org/",
+      "规模未注明；极性环状单体开环聚合热力学。"
+    ],
+    "d40f5858e7671ebfdf9e27ce763b12217653e4f0a6624f89858ef1c278c0b650": [
+      "2023.03",
+      "PNAS",
+      "[High\\-throughput experimentati](https://doi.org/10.1073/pnas.2220021120)",
+      "https://www.pnas.org/doi/10.1073/pnas.2220021120#data-availability",
+      "94种单体、642种聚酯与聚碳酸酯；实验生物降解性与降解速率。"
+    ],
+    "004d3a4110b6cc013bc67d609a6d82fc92d49dc541c6d9b4e40897a7f04ea990": [
+      "2024.10",
+      "Environmental Science \\& Technology Letters",
+      "[LitChemPlast](https://doi.org/10.1021/acs.estlett.4c00355)",
+      "https://zenodo.org/records/13271346",
+      "6.5万余条记录、4.7万余个塑料样品、3,600余种物质；塑料化学组成与环境风险。"
+    ],
+    "504e2306e5675f0f9787fdfedc45c4b933749d6f322ec5205fdb25823b58c155": [
+      "2024.12",
+      "Advanced Science",
+      "[VitrimerVAE](https://doi.org/10.1002/advs.202411385)",
+      "https://github.com/vashisth-lab/VitrimerVAE<br>",
+      "100万种候选Vitrimer结构，其中8,424种有Tg数据；可回收交联聚合物。"
+    ],
+    "b4d8c221b577b3d93a9eb70f91f92548acaf032912cef000d8cc44cb2212522f": [
+      "2025.11",
+      "Chemical Science",
+      "[Explainable random forest predictions](https://doi.org/10.1039/d5sc05380c)",
+      "https://github.com/maddyparker01/MLPolyesterBiodegradability",
+      "48种聚酯；实验酶促生物降解与生物降解性预测。"
+    ],
+    "19ceeef38e4ef210b488988db61f84287977351f395a06abf6e96b2cfc6b8ffa": [
+      "2020.02",
+      "Analytical Chemistry",
+      "[SLoPP](https://doi.org/10.1021/acs.analchem.9b03626)",
+      "https://www.plastiverse.org/tools/slopp-and-slopp-e-raman-library",
+      "SLoPP含148条、SLoPP-E含113条拉曼光谱；塑料与环境老化微塑料识别。"
+    ],
+    "0ac55d038555fa016372715eac44def5b141d993c93c836ea70aab839631c1b4": [
+      "2021.11",
+      "Analytical Chemistry",
+      "[μATR\\-FTIR](https://doi.org/10.1021/acs.analchem.1c02549)",
+      "https://doi.org/10.1021/acs.analchem.1c02549",
+      "FLOPP含186条光谱、14类聚合物；FLOPP-e含195条光谱、15类聚合物；μATR-FTIR塑料识别。"
+    ],
+    "a63de42153ce9cc01fbef7a7bce42f858818b0fd1754f6a28400c7de30ee48ee": [
+      "2024.04",
+      "Polymer Chemistry",
+      "[HDPE / MAS\\-NMR](http://dx.doi.org/10.1039/d4py00010b)",
+      "[Dataset for \"Characterisation of Formulated High-Density Poly\\(ethylene\\) by Magic Angle Spinning Nucl](https://datacat.liverpool.ac.uk/2623/)",
+      "HDPE的3种制样条件；固态MAS-NMR光谱、弛豫与晶体微观结构。"
+    ],
+    "08b3bc8fee93debd0c4baa2fe8e664602d90ea92b3fd319ecc342e58dc68528e": [
+      "2024.08",
+      "Data in Brief",
+      "[FTIR\\-Plastics](https://doi.org/10.1016/j.dib.2024.110612)",
+      "https://zenodo.org/records/10736650",
+      "6,000条FTIR光谱、6类塑料、2种分辨率；塑料与微塑料分类。"
+    ],
+    "7f374e5037d2c38a8fce5dbe631241920a3622ea39f1d3662c910679fca38c46": [
+      "2024.12",
+      "Digital Discovery",
+      "[Polymer\\-blend AFM images](https://doi.org/10.1039/d4dd00215f)",
+      "https://github.com/arthijayaraman-lab/Automated-Atomic-Force-Microscopy-Image-Analysis",
+      "144张AFM图像、16种分子量组合；嵌段共聚物薄膜形貌与相分离。"
+    ],
+    "bb40fcb1778f156da732b8e8df9e895efe1b0a57792b6e6cfa92492b60808dd2": [
+      "2025.06",
+      "Scientific Data",
+      "[Enabling data\\-driven design of](https://www.nature.com/articles/s41597-025-05379-w)",
+      "https://zenodo.org/records/13927939",
+      "1,747张SEM图像、3类聚合物体系、180种制备条件；嵌段共聚物自组装。"
+    ],
+    "489b9673eed268ed2838dadcf8419805b79b4e21947af3fed9b61abf52529a9e": [
+      "2026.03",
+      "Scientific Data",
+      "[RaSPI / RaMPI](https://www.nature.com/articles/s41597-026-07103-8)",
+      "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/8UQQQN",
+      "RaSPI含402条光谱、275个样品、14类塑料；RaMPI含34张光谱图、33,119条光谱；塑料与微塑料识别。"
+    ],
+    "27f51d8e32c24956f5581150a571bfe8233bb58cbbdbfa1c3e6c607a10a219ae": [
+      "2023.04",
+      "Computational Materials",
+      "[TransPolymer](https://www.nature.com/articles/s41524-023-01016-5)",
+      "https://github.com/ChangwenXu98/TransPolymer",
+      "约100万种聚合物、500万条增强序列、10项下游性质；聚合物语言模型与性质预测。"
+    ],
+    "099f2bacf87c21a977a0191df242af606075a28bbadae0760df43252dad444ee": [
+      "2024.06",
+      "NAACL\\-HLT",
+      "[POLYIE](https://aclanthology.org/2024.naacl-long.131/)",
+      "https://github.com/jerry3027/PolyIE",
+      "146篇标注全文文献、4类实体；聚合物文献信息抽取。"
+    ],
+    "5cb07aca417c80e9bfb6aa4d6318acb637e30c253163124d775c08e8e7cb604e": [
+      "2025.06",
+      "Chinese Journal of Polymer Science",
+      "[OpenPoly](https://doi.org/10.1007/s10118-025-3402-y)",
+      "https://github.com/WangGroupFDU/Openpoly_benchmark",
+      "3,985条整理后的聚合物–性质记录、26项实验性质；聚合物性质预测基准。"
+    ],
+    "4618c29f569839ca7c62e6de8335ad090adde6236f6e4eb677c24fefb3a61192": [
+      "2025.06",
+      "NeurIPS 2025 Competition",
+      "[Open Polymer Challenge](https://arxiv.org/abs/2512.08896)",
+      "https://open-polymer-challenge.github.io/",
+      "约1万种聚合物、5项MD计算性质；聚合物性质预测竞赛。"
+    ],
+    "824f4053e8699e4a0dd1c85db19c21dc64f30a43d8b8c32d55a89f30bb867fcb": [
+      "2025.09",
+      "NeurIPS 2025 AI4Mat Workshop",
+      "[PolUQBench](https://openreview.net/forum?id=IwK92SHcvQ)",
+      "暂无",
+      "规模未注明；聚合物性质预测的不确定性量化与可靠性评估。"
+    ],
+    "4b94307eecda42d573199e6ad218d0041096fbe9ccb4dc1af7ff667820452476": [
+      "2026.04",
+      "CVPR2026",
+      "[PolyReal](https://arxiv.org/abs/2604.02934)",
+      "https://polyreal-benchmark.github.io/",
+      "545组多模态问答、8个子领域；聚合物科研工作流程的AI评估。"
+    ],
+    "3d158aca04d8e47769541b22527c3d9c61c3e71b4fd2298b179004b4eaf6b3ff": [
+      "2026.08",
+      "Polymer Science \\& Technology",
+      "[PolyBench](https://doi.org/10.1021/polymscitech.6c00094)",
+      "https://github.com/wzfeng768/PolyBench",
+      "42,169条性质记录、14,717种重复单元、39项任务；聚合物性质预测基准。"
+    ],
+    "6decef2afb71d1bcd59b511d12875acab792992e42bd208ba0ae17be3187b1a3": [
+      "2026.09",
+      "arXiv",
+      "[PolyBench26](https://arxiv.org/abs/2609.27036)",
+      "https://github.com/rlearsch/PolymerBenchmark2026",
+      "约25万条记录、8项性质、4类聚合物架构；聚合物性质预测基准。"
+    ],
+    "492f1976730c690e771846fdf953d631e25e4eca8b59c5edd7cf71bf4beab528": [
+      "2026.11",
+      "Science and Technology of Advanced Materials: Methods",
+      "[polybd\\-ee\\-caef](https://doi.org/10.1080/27660400.2026.2745582)",
+      "https://github.com/sl-633/polybd-ee-caef",
+      "15篇文档、2,784个句子、304个原子事件；文档级聚合物生物降解事件抽取。"
+    ],
+    "e6396145f9f44b0d3da349c81f4be85996d361c322af11689132a3d9c8b21731": [
+      "2026.11",
+      "Digital Discovery",
+      "[POINT²](https://doi.org/10.1039/D5DD00447K)",
+      "https://github.com/tengfeiluo/POINT2",
+      "10项性质预测任务、199,160种聚合物计算筛选；标准化聚合物信息学基准。"
+    ]
+  }
+}

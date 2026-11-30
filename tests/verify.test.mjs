@@ -1,0 +1,163 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import vm from 'node:vm';
+import { verifyReadme, verifyWebsiteData } from '../tools/verify.mjs';
+
+import { websitePayload } from '../tools/build_website.mjs';
+
+const cases = [];
+function test(name, run) { cases.push({ name, run }); }
+
+function row(date = '2026.11', name = 'Example', address = 'https://example.org/data') {
+  return `| ${date} | Journal | [${name}](https://example.org/${name}) | ${address} | 数据集说明 |`;
+}
+function catalog(categories = [{ slug: '01-example', name: '示例类别', rows: [row()] }]) {
+  const count = categories.reduce((sum, c) => sum + c.rows.length, 0);
+  return `# Intro\n\n共 **${categories.length}** 个类别、**${count}** 条资源记录。\n\n## 目录\n\n` +
+    categories.map(c => `- [${c.name}](#category-${c.slug})`).join('\n') + '\n\n' +
+    categories.map(c => `<a id="category-${c.slug}"></a>\n\n## ${c.name}\n\n类别简介。\n\n| 日期 | Journal / Venue | 标题[链接] | 数据集地址 | Notes |\n| --- | --- | --- | --- | --- |\n${c.rows.join('\n')}\n`).join('\n');
+}
+
+test('supports arbitrary category and entry counts, additions, removals and renames', () => {
+  const original = [{ slug: '01-example', name: '示例类别', rows: [row()] }];
+  assert.deepEqual(verifyReadme(catalog(original)), { categories: 1, datasets: 1 });
+  original[0].rows.push(row('2025.01', 'Older'));
+  const updated = [...original, { slug: 'new-category', name: '新增类别', rows: [row('2024.03', 'New')] }];
+  assert.deepEqual(verifyReadme(catalog(updated)), { categories: 2, datasets: 3 });
+  updated[1].name = '改名类别';
+  assert.deepEqual(verifyReadme(catalog(updated.slice(1))), { categories: 1, datasets: 1 });
+});
+
+test('supports introductory prose changes, CRLF and same-month entries', () => {
+  const text = catalog([{ slug: 'example', name: '示例', rows: [row(), row('2026.11', 'SameMonth')] }]);
+  assert.equal(verifyReadme(text.replace('# Intro', '# Different title\n\nNew introductory text.').replaceAll('\n', '\r\n')).datasets, 2);
+});
+
+test('rejects unsorted entries, invalid months and stale totals', () => {
+  assert.throws(() => verifyReadme(catalog([{ slug: 'example', name: '示例', rows: [row('2025.01'), row('2026.11', 'New')] }])), /排序/);
+  assert.throws(() => verifyReadme(catalog().replace('2026.11', '2026.13')), /日期/);
+  assert.throws(() => verifyReadme(catalog().replace('**1** 条资源', '**99** 条资源')), /条目统计/);
+  assert.throws(() => verifyReadme(catalog().replace('**1** 个类别', '**9** 个类别')), /类别统计/);
+});
+
+test('rejects missing fields, broken TOC, missing introduction and duplicate entries', () => {
+  assert.throws(() => verifyReadme(catalog().replace('数据集说明', '')), /五个非空/);
+  assert.throws(() => verifyReadme(catalog().replace('- [示例类别](#category-01-example)', '- wrong link')), /目录缺少/);
+  assert.throws(() => verifyReadme(catalog().replace('类别简介。', '')), /类别介绍/);
+  assert.throws(() => verifyReadme(catalog([{ slug: 'example', name: '示例', rows: [row(), row()] }])), /重复标题/);
+});
+
+test('supports missing dataset URLs with an explanation but rejects malformed links', () => {
+  assert.equal(verifyReadme(catalog([{ slug: 'example', name: '示例', rows: [row('2026.11', 'Example', '暂未提供：需申请访问')] }])).datasets, 1);
+  assert.throws(() => verifyReadme(catalog().replace('https://example.org/data', 'ftp://example.org/data')), /数据集地址/);
+  assert.throws(() => verifyReadme(catalog().replace('[Example](https://example.org/Example)', 'Example')), /标题缺少/);
+});
+
+test('website validates dynamic counts and missing resources but rejects orphan categories', () => {
+  const data = { categories: [{ id: 3, name: '示例类别' }], datasets: [{ id: 'new-id', category: 3, date: '2024.01', name: '示例资源', notes: '说明', resources: [] }] };
+  verifyWebsiteData(data);
+  data.datasets[0].category = 99;
+  assert.throws(() => verifyWebsiteData(data), /不存在的类别/);
+});
+
+
+test('website exports source columns, paper links, multiple data links and readable text', () => {
+  const text = catalog().replace('数据集说明', '**规模**：10 条，任务 A &#124; B').replace('https://example.org/data', '[Download](https://example.org/a)<br>https://example.org/b');
+  const payload = websitePayload(text);
+  assert.equal(payload.datasets[0].notes, '规模：10 条，任务 A | B');
+  assert.deepEqual(payload.datasets[0].resources.map(r => r.url), ['https://example.org/a', 'https://example.org/b']);
+  assert.equal(payload.datasets[0].publications[0].url, 'https://example.org/Example');
+  assert.equal(payload.datasets[0].record[4], '**规模**：10 条，任务 A &#124; B');
+});
+
+
+test('frontend renders generated categories, search and detail with publication links', async () => {
+  const data = websitePayload(catalog([
+    { slug: '01-example', name: '示例类别', rows: [row()] },
+    { slug: 'new-category', name: '新增类别', rows: [row('2025.01', 'Second')] },
+  ]));
+  const elements = new Map();
+  const element = selector => {
+    if (!elements.has(selector)) elements.set(selector, { innerHTML: '', textContent: '', value: '', hidden: false, events: {},
+      addEventListener(name, handler) { this.events[name] = handler; }, focus() {}, setAttribute() {},
+    });
+    return elements.get(selector);
+  };
+  const events = {};
+  const location = { hash: '#/', href: 'https://example.org/project/#/' };
+  const document = { querySelector: element, querySelectorAll: () => [], addEventListener() {} };
+  const sandbox = { document, location, URL, URLSearchParams, history: { replaceState() {} },
+    requestAnimationFrame(callback) { callback(); },
+    window: { POLYMER_DATA: data, scrollY: 0, scrollTo() {}, addEventListener(name, handler) { events[name] = handler; } },
+  };
+  vm.runInNewContext(await readFile(new URL('../dist/app.js', import.meta.url), 'utf8'), sandbox);
+  assert.match(element('#category-nav').innerHTML, /新增类别/);
+  assert.match(element('#dataset-list').innerHTML, /Second/);
+  element('#dataset-search').events.input({ target: { value: 'Second' } });
+  assert.match(element('#dataset-list').innerHTML, /Second/);
+  assert.doesNotMatch(element('#dataset-list').innerHTML, />Example</);
+  location.hash = '#/dataset/' + data.datasets[1].id;
+  events.hashchange();
+  assert.match(element('#detail-view').innerHTML, /新增类别/);
+  assert.match(element('#detail-view').innerHTML, /https:\/\/example.org\/Second/);
+});
+
+
+test('language toggle translates content, preserves filters and detail URLs, and remembers the choice', async () => {
+  const chinese = catalog().replaceAll('示例类别', '中文类别').replace('数据集说明', '独特中文说明');
+  const english = catalog().replaceAll('示例类别', 'English category').replace('数据集说明', 'An English dataset description.');
+  const data = websitePayload(english, chinese);
+  const elements = new Map();
+  const element = selector => {
+    if (!elements.has(selector)) elements.set(selector, { innerHTML: '', textContent: '', value: '', hidden: false, events: {},
+      addEventListener(name, handler) { this.events[name] = handler; }, focus() {}, setAttribute() {},
+    });
+    return elements.get(selector);
+  };
+  const label = { dataset: { i18n: '关于图谱' }, textContent: '' };
+  const attributes = {};
+  const storage = {};
+  const events = {};
+  const location = { hash: '#/', href: 'https://example.org/project/#/' };
+  const document = { querySelector: element, querySelectorAll: selector => selector === '[data-i18n]' ? [label] : [], addEventListener() {},
+    documentElement: { setAttribute(name, value) { attributes[name] = value; } },
+  };
+  const sandbox = { document, location, URL, URLSearchParams, history: { replaceState() {} }, requestAnimationFrame(callback) { callback(); },
+    window: { POLYMER_DATA: data, scrollY: 120, scrollTo() {}, addEventListener(name, handler) { events[name] = handler; },
+      localStorage: { getItem(key) { return storage[key]; }, setItem(key, value) { storage[key] = value; } },
+    },
+  };
+  vm.runInNewContext(await readFile(new URL('../dist/app.js', import.meta.url), 'utf8'), sandbox);
+  assert.equal(attributes.lang, 'en');
+  assert.equal(label.textContent, 'About');
+  assert.match(element('#dataset-list').innerHTML, /An English dataset description/);
+  element('#category-nav').events.click({ target: { closest() { return { dataset: { category: String(data.categories[0].id) } }; } } });
+  const input = element('#dataset-search');
+  input.value = '独特中文说明';
+  input.events.input({ target: input });
+  assert.match(element('#dataset-list').innerHTML, /Example/);
+  element('#language-toggle').events.click();
+  assert.equal(attributes.lang, 'zh-CN');
+  assert.equal(label.textContent, '关于图谱');
+  assert.equal(input.value, '独特中文说明');
+  assert.match(element('#catalog-title').innerHTML, /中文类别/);
+  assert.match(element('#dataset-list').innerHTML, /独特中文说明/);
+  assert.equal(storage['polymer-language'], 'zh-CN');
+  location.hash = '#/dataset/' + data.datasets[0].id;
+  events.hashchange();
+  assert.match(element('#detail-view').innerHTML, /独特中文说明/);
+  element('#language-toggle').events.click();
+  assert.equal(location.hash, '#/dataset/' + data.datasets[0].id);
+  assert.equal(attributes.lang, 'en');
+  assert.match(element('#detail-view').innerHTML, /An English dataset description/);
+  assert.doesNotMatch(element('#detail-view').innerHTML, /独特中文说明/);
+  assert.equal(storage['polymer-language'], 'en');
+  assert.match(element('#directory-link').href, /category=1/);
+});
+
+
+for (const { name, run } of cases) {
+  await run();
+  console.log(`PASS: ${name}`);
+}
+console.log(`PASS: all ${cases.length} verifier regression tests.`);

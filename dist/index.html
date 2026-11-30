@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f5f0">
+  <meta name="description" content="Polymer science and AI data resources: 78 entries across 9 research categories.">
+  <title data-i18n="Polymer Atlas · 聚合物数据集导航">Polymer Atlas · Polymer Dataset Directory</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main"><span data-i18n="跳至正文">Skip to content</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/" aria-label="Polymer Atlas home" data-i18n-aria-label="Polymer Atlas 首页">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="m10 8 16 9v10l-16-9V8Zm0 0L2 13v10l16 10 8-6M10 18l8-5 16 9v10l-8 5" transform="translate(0 -3)" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        <span>Polymer<span class="brand-light">Atlas</span><span class="brand-period">.</span></span>
+      </a>
+      <nav class="top-nav" aria-label="Main navigation" data-i18n-aria-label="主导航">
+        <a href="#/" id="directory-link"><span data-i18n="数据集目录">Dataset directory</span></a>
+        <button id="about-button" type="button"><span data-i18n="关于图谱">About</span></button>
+      <button id="language-toggle" class="language-toggle" type="button" aria-label="Switch to Chinese">中文</button>
+      </nav>
+      <button class="header-search" id="search-shortcut" type="button" aria-label="Search datasets" data-i18n-aria-label="搜索数据集">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.7"/><path d="m16 16 4.5 4.5"/></svg><span><span data-i18n="搜索资源">Search resources</span></span><kbd>/</kbd>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div id="home-view">
+      <section class="hero page-width" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="tiny-line"></span> A FIELD GUIDE TO POLYMER DATA</p>
+          <h1 id="hero-title"><span data-i18n="从数据出发，">Start with data.</span><br><span data-i18n="发现聚合物的">Discover polymer </span><span class="serif-accent"><span data-i18n="可能。">possibilities.</span></span></h1>
+          <p class="hero-description"><span data-i18n="连接聚合物科学与 AI 的数据资源图谱。">Connecting polymer science and AI through data.</span><br><span data-i18n="从结构与性质，到合成与应用，为下一个研究问题找到起点。">From structure and properties to synthesis and applications, find a starting point for your next research question.</span></p>
+          <a class="hero-link" href="#catalog"><span data-i18n="探索数据集">Explore datasets</span><span class="key-label" id="entry-count">78 research resources</span></a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-top"><span>STRUCTURE · PROPERTY · DISCOVERY</span><span class="visual-cross">＋</span></div>
+          <svg viewBox="0 0 440 235" class="molecule-art" fill="none">
+            <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#b3beb4"/></pattern></defs>
+            <rect x="0" y="0" width="440" height="235" fill="url(#grid)"/>
+            <path d="M18 127 82 90 146 127 210 90 274 127 338 90 402 127" stroke="#8aab9c" stroke-width="2"/>
+            <path d="M82 90V43l40-23m24 107v49l42 24m22-110V43l40-23m24 107v49l42 24m22-110V43l40-23" stroke="#bdcfc0" stroke-width="1.5"/>
+            <path d="M45 62H31v103h14m329-103h14v103h-14" stroke="#406957" stroke-width="1.5"/>
+            <circle cx="82" cy="90" r="11" fill="#27604c" stroke="#f4f5f0" stroke-width="4"/><circle cx="146" cy="127" r="9" fill="#739280" stroke="#f4f5f0" stroke-width="4"/>
+            <circle cx="210" cy="90" r="13" fill="#27604c" stroke="#f4f5f0" stroke-width="4"/><circle cx="274" cy="127" r="9" fill="#739280" stroke="#f4f5f0" stroke-width="4"/><circle cx="338" cy="90" r="11" fill="#27604c" stroke="#f4f5f0" stroke-width="4"/>
+            <circle cx="82" cy="43" r="4" fill="#a9bb8f"/><circle cx="146" cy="176" r="4" fill="#a9bb8f"/><circle cx="210" cy="43" r="4" fill="#a9bb8f"/><circle cx="274" cy="176" r="4" fill="#a9bb8f"/><circle cx="338" cy="43" r="4" fill="#a9bb8f"/>
+            <text x="399" y="170" fill="#406957" font-size="17" font-family="Georgia" font-style="italic">n</text>
+          </svg>
+          <div class="visual-bottom"><span><span data-i18n="示意 / 聚合物链">POLYMER CHAIN / SCHEMATIC</span></span><span class="mono">[— REPEAT. DISCOVER. —]ₙ</span></div>
+        </div>
+      </section>
+
+      <div class="collection-strip page-width">
+        <div><strong id="total-stat">78</strong><span><span data-i18n="数据资源">Data resources</span></span></div>
+        <div><strong id="category-stat">9</strong><span><span data-i18n="研究方向">Research areas</span></span></div>
+        <div><strong class="year-stat" id="year-stat">2011–2026</strong><span><span data-i18n="文献年份跨度">Publication years</span></span></div>
+        <p><span data-i18n="好的研究，从找到合适的数据开始。">Good research begins with the right data.</span></p>
+      </div>
+
+      <section class="catalog page-width" id="catalog" aria-label="Dataset directory" data-i18n-aria-label="数据集目录">
+        <aside class="category-sidebar">
+          <div class="sidebar-sticky">
+            <p class="eyebrow sidebar-label">BROWSE BY RESEARCH AREA</p>
+            <h2 class="sidebar-title"><span data-i18n="研究分类">Research categories</span></h2>
+            <nav id="category-nav" aria-label="Dataset categories" data-i18n-aria-label="数据集分类"></nav>
+            <div class="sidebar-note"><span class="note-symbol">✳</span><p><span data-i18n="以科研问题为线索，">Start with your research question.</span><br><span data-i18n="寻找适合你的数据资源。">Find the data you need.</span></p></div>
+          </div>
+        </aside>
+        <div class="catalog-main">
+          <div class="catalog-title-row"><div><p class="eyebrow" id="catalog-kicker">THE COLLECTION</p><h2 id="catalog-title"><span data-i18n="全部数据集">All datasets</span><span id="title-count">78</span></h2></div><span class="collection-label"><span data-i18n="聚合物科学 / AI4Chem">POLYMER SCIENCE / AI4Chem</span></span></div>
+          <p class="category-question" id="category-question"><span data-i18n="从基础性质到科研智能，探索聚合物研究的数据基础。">Explore the data behind polymer properties and AI-assisted research.</span></p>
+          <div class="catalog-controls">
+            <div class="search-field">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.7"/><path d="m16 16 4.5 4.5"/></svg>
+              <label class="sr-only" for="dataset-search"><span data-i18n="搜索数据集名称、简介或标签">Search dataset names, descriptions, or tags</span></label>
+              <input type="search" id="dataset-search" placeholder="Search names, properties, or keywords…" data-i18n-placeholder="搜索名称、性质或关键词…" autocomplete="off">
+              <button id="clear-search" type="button" aria-label="Clear search" data-i18n-aria-label="清空搜索" hidden>×</button>
+            </div>
+            <div class="sort-field"><label class="sr-only" for="sort-order"><span data-i18n="排序方式">Sort order</span></label><select id="sort-order"><option value="source" data-i18n="分类内时间：由新到旧">Newest within category</option><option value="newest" data-i18n="时间：由新到旧">Newest first</option><option value="oldest" data-i18n="时间：由旧到新">Oldest first</option></select><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></div>
+          </div>
+          <div class="results-line"><p id="results-count" role="status" aria-live="polite">Showing all 78 entries</p><span>DATASET DIRECTORY</span></div>
+          <div id="dataset-list"></div>
+          <div id="empty-state" class="empty-state" hidden><span class="empty-symbol">⌕</span><h3><span data-i18n="暂时没有匹配的数据集">No matching datasets</span></h3><p><span data-i18n="试试其他关键词，或查看全部研究分类。">Try other keywords or browse all categories.</span></p><button type="button" id="reset-filters" class="solid-button"><span data-i18n="重置搜索与分类">Reset search and categories</span></button></div>
+          <div class="list-end" id="list-end"><span></span><p><span data-i18n="每一份数据，都是一次探索的起点">Every dataset is a starting point for discovery</span></p><span></span></div>
+        </div>
+      </section>
+    </div>
+    <div id="detail-view" hidden></div>
+  </main>
+
+  <footer class="site-footer page-width"><a class="footer-brand" href="#/">Polymer Atlas<span>.</span></a><p><span data-i18n="聚合物数据资源图谱 · 基于《数据集收集与分类》整理">Polymer data resources · Curated from the repository catalog</span></p><button type="button" id="footer-about"><span data-i18n="内容与来源说明">Content and sources</span></button></footer>
+
+  <dialog id="about-dialog" aria-labelledby="about-title"><div class="dialog-top"><span class="eyebrow">ABOUT THE ATLAS</span><button type="button" id="close-about" aria-label="Close about dialog" data-i18n-aria-label="关闭说明">×</button></div><h2 id="about-title"><span data-i18n="为研究寻找数据，">Find data for research.</span><br><span data-i18n="让发现有迹可循。">Keep discovery traceable.</span></h2><p><span data-i18n="Polymer Atlas 将仓库维护的聚合物数据集资源整理为可浏览、可检索的聚合物科学数据资源目录，共收录">Polymer Atlas is a searchable directory of polymer data resources curated in this repository. It contains </span><span id="about-entry-count">78</span><span data-i18n="个条目、"> entries across </span><span id="about-category-count">9</span><span data-i18n="个研究分类。"> research categories.</span></p><p><span data-i18n="条目中的日期、期刊、规模和描述均来自仓库类别文件；分类标签由描述中的关键词整理。资源目录也包含数据库、模拟平台、模型配套数据与评估框架，条目数不等于独立数据集的去重数量。">Dates, venues, sizes, and descriptions come from the category files. The collection includes databases, simulation platforms, model-associated data, and evaluation frameworks; entry counts are not deduplicated dataset counts.</span></p><p><span data-i18n="同名资源、不同版本、实验与计算标签的区别保留在详情中。尚未提供的信息明确标记，外部资源以原资料中的地址为准。">Details retain distinctions between similarly named resources, versions, and experimental or computed labels. Missing information is marked explicitly, and external links follow the curated sources.</span></p><div class="dialog-resources"><a id="download-data" href="datasets.json" download="polymer-atlas-datasets.json"><span data-i18n="下载目录数据 JSON">Download catalog JSON</span></a><button type="button" id="close-about-bottom"><span data-i18n="继续浏览">Continue browsing</span></button></div></dialog>
+  <noscript><p class="noscript"><span data-i18n="请启用 JavaScript 以浏览数据集目录。也可以直接查看">Enable JavaScript to browse the directory, or view the </span><a href="datasets.json"><span data-i18n="完整数据 JSON">complete JSON catalog</span></a>。</p></noscript>
+</body>
+</html>
