@@ -3,7 +3,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-A curated collection of datasets for organic polymer materials and PolymerAI, covering polymer structures, synthesis and processing, experimental characterization, physical and chemical properties, computational simulations, and AI evaluation benchmarks.
+A curated collection of datasets for organic polymer materials and PolymerAI, covering polymer structures, synthesis and processing, experimental characterization, physical and chemical properties, computational simulations, and AI evaluation benchmarks. URL: https://125jx.github.io/Awesome-PolymerAI-Dataset/
 
 **Contribute by editing only the Markdown files in `data/categories/`.** After a PR is merged, GitHub Actions regenerates the README and website, verifies that their content matches, and deploys the site to GitHub Pages. Entries within each category are sorted by `YYYY.MM`, newest first. See [contribution.md](contribution.md) for contribution formats and examples.
 
