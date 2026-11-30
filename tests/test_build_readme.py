@@ -7,7 +7,7 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
-from build_readme import MARKER, parse_category, render
+from build_readme import MARKER, parse_category, render, format_dataset_links
 
 HEADER = '| 日期 | Journal / Venue | 标题[链接] | 数据集地址 | Notes |\n| --- | --- | --- | --- | --- |\n'
 
@@ -151,6 +151,27 @@ class CatalogTests(unittest.TestCase):
         invalid = subprocess.run(command, capture_output=True, text=True)
         self.assertNotEqual(invalid.returncode, 0)
         self.assertIn('日期', invalid.stderr)
+
+    def test_dataset_links_use_platform_badges_and_short_labels(self):
+        github = format_dataset_links('https://github.com/owner/dataset')
+        self.assertIn('[![GitHub]', github)
+        self.assertTrue(github.endswith('](https://github.com/owner/dataset)'))
+        huggingface = format_dataset_links('https://huggingface.co/datasets/owner/dataset')
+        self.assertIn('logo=huggingface', huggingface)
+        self.assertIn('[Zenodo](https://zenodo.org/records/123)', format_dataset_links('https://zenodo.org/records/123'))
+        self.assertEqual(format_dataset_links('Not available'), 'Not available')
+
+    def test_dataset_link_formatting_handles_multiple_links_without_losing_targets(self):
+        address = '[Code](https://github.com/owner/repo)<br>https://zenodo.org/records/123'
+        result = format_dataset_links(address)
+        self.assertIn('<br>', result)
+        self.assertIn('](https://github.com/owner/repo)', result)
+        self.assertIn('[Zenodo](https://zenodo.org/records/123)', result)
+        self.assertEqual(format_dataset_links(result), result)
+        path = self.category(rows=row(address='https://github.com/owner/repo'))
+        before = path.read_text(encoding='utf-8')
+        self.assertIn('[![GitHub]', render(self.root))
+        self.assertEqual(path.read_text(encoding='utf-8'), before)
 
     def test_invalid_template_marker_fails(self):
         self.category()

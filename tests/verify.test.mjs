@@ -4,6 +4,7 @@ import vm from 'node:vm';
 import { verifyReadme, verifyWebsiteData } from '../tools/verify.mjs';
 
 import { websitePayload } from '../tools/build_website.mjs';
+import { resourceURLs } from '../tools/readme_catalog.mjs';
 
 const cases = [];
 function test(name, run) { cases.push({ name, run }); }
@@ -153,6 +154,18 @@ test('language toggle translates content, preserves filters and detail URLs, and
   assert.doesNotMatch(element('#detail-view').innerHTML, /独特中文说明/);
   assert.equal(storage['polymer-language'], 'en');
   assert.match(element('#directory-link').href, /category=1/);
+});
+
+
+test('linked badges retain actual dataset targets and exclude all badge image URLs', () => {
+  const github = '[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github)](https://github.com/owner/data)';
+  const huggingface = '[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?logo=huggingface)](https://huggingface.co/datasets/owner/data)';
+  const address = github + '<br>' + huggingface + '<br>[Zenodo](https://zenodo.org/records/123)';
+  const expected = ['https://github.com/owner/data', 'https://huggingface.co/datasets/owner/data', 'https://zenodo.org/records/123'];
+  assert.deepEqual(resourceURLs(address), expected);
+  const text = catalog([{ slug: 'example', name: 'Example', rows: [row('2026.11', 'Example', address)] }]);
+  assert.deepEqual(websitePayload(text).datasets[0].resources.map(resource => resource.url), expected);
+  assert.equal(verifyReadme(text).datasets, 1);
 });
 
 

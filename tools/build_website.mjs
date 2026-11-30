@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
-import { readmeCatalog } from './readme_catalog.mjs';
+import { readmeCatalog, resourceURLs } from './readme_catalog.mjs';
 import { packageHTML } from './package.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -14,11 +14,8 @@ export function plainText(value) {
     .replace(/&#(x[0-9a-f]+|\d+);/gi, (_, n) => String.fromCodePoint(n[0].toLowerCase() === 'x' ? parseInt(n.slice(1), 16) : Number(n)))
     .replace(/&(amp|lt|gt|quot|apos);/g, (_, entity) => ({ amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" }[entity]));
 }
-function urls(value) {
-  const links = [...value.matchAll(linkPattern())].map(match => match[2]);
-  const remainder = value.replace(linkPattern(), '');
-  return [...new Set([...links, ...(remainder.match(/https?:\/\/[^\s<>()（）]+/g) ?? [])])];
-}
+const urls = resourceURLs;
+
 export function websitePayload(markdown, chineseMarkdown = null) {
   const catalog = readmeCatalog(markdown);
   const categories = catalog.map(c => ({

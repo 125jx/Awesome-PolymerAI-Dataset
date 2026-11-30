@@ -17,6 +17,17 @@ function validURL(value) {
   assert.ok(['https:', 'http:'].includes(url.protocol) && url.hostname, `无效链接：${value}`);
 }
 
+// Strip image markup before reading link destinations, so badge image URLs never
+// become dataset resources. Preserve support for raw URLs and ordinary links.
+export function resourceURLs(value) {
+  const image = /!\[[^\]\n]*\]\((https?:\/\/(?:\\.|[^()\s]|\([^()\s]*\))+)\)/g;
+  const link = () => /\[[^\]\n]+\]\((https?:\/\/(?:\\.|[^()\s]|\([^()\s]*\))+)\)/g;
+  const cleaned = value.replace(image, 'Resource');
+  const linked = [...cleaned.matchAll(link())].map(match => match[1]);
+  const bare = cleaned.replace(link(), '').match(/https?:\/\/[^\s<>()（）]+/g) ?? [];
+  return [...new Set([...linked, ...bare])];
+}
+
 // The generated category anchors identify dataset sections independently of introductory text.
 // All generated views share this validated catalog.
 export function readmeCatalog(markdown) {
@@ -58,7 +69,7 @@ export function readmeCatalog(markdown) {
       const key = title.replace(/\\([\W_])/g, '$1').toLowerCase();
       assert.ok(!seen.has(key), `${location}: 重复标题与链接`);
       seen.add(key);
-      const urls = address.match(/https?:\/\/[^\s<>()（）]+/g) ?? [];
+      const urls = resourceURLs(address);
       assert.ok(urls.length || ['暂无', '暂未提供', '-', 'Not available', 'N/A'].includes(address) || address.startsWith('暂未提供：') || address.startsWith('Not available:'), `${location}: 缺少数据集地址或原因`);
       urls.forEach(validURL);
     }

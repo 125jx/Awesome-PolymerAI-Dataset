@@ -56,4 +56,4 @@ PRs are checked automatically and provide a `catalog-preview` download. After me
 
 Existing Chinese translations are retained in `data/translations/zh-CN.json`. Translation records are tied to the exact English source; new or edited entries fall back to English with a translation-pending notice until a matching translation is available.
 
-See [.github/README.md](.github/README.md) for maintenance and deployment instructions.
+See [.github/MAINTENANCE.md](.github/MAINTENANCE.md) for maintenance and deployment instructions.

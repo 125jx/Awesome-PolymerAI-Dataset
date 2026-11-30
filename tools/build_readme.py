@@ -92,6 +92,35 @@ def parse_category(path):
         raise ValueError(f'{path.name}: {exc}') from exc
 
 
+def format_dataset_links(address):
+    """Render compact source links; category files retain their original URLs."""
+    image = r'!\[[^\]\n]*\]\((https?://(?:\\.|[^()\s]|\([^()\s]*\))+)\)'
+    link = r'\[[^\]\n]+\]\((https?://(?:\\.|[^()\s]|\([^()\s]*\))+)\)'
+    cleaned = re.sub(image, 'Resource', address)
+    urls = re.findall(link, cleaned)
+    urls += re.findall(r'https?://[^\s<>()（）]+', re.sub(link, '', cleaned))
+    urls = list(dict.fromkeys(urls))
+    if not urls:
+        return address
+    labels = {
+        'zenodo.org': 'Zenodo', 'figshare.com': 'Figshare',
+        'doi.org': 'DOI', 'dx.doi.org': 'DOI',
+        'borealisdata.ca': 'Borealis', 'materialscloud.org': 'Materials Cloud',
+        'pubs.acs.org': 'Supplement', 'datacat.liverpool.ac.uk': 'Dataset',
+    }
+    rendered = []
+    for url in urls:
+        host = (urlsplit(url).hostname or '').removeprefix('www.')
+        if host == 'github.com':
+            rendered.append(f'[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)]({url})')
+        elif host == 'huggingface.co':
+            rendered.append(f'[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?logo=huggingface&logoColor=black)]({url})')
+        else:
+            label = next((label for domain, label in labels.items() if host == domain or host.endswith('.' + domain)), 'Website')
+            rendered.append(f'[{label}]({url})')
+    return '<br>'.join(rendered)
+
+
 def render(root=ROOT, language="en"):
     if language not in ("en", "zh-CN"):
         raise ValueError("Unsupported language")
@@ -125,10 +154,13 @@ def render(root=ROOT, language="en"):
     sections.extend(f'- [{c.name}](#category-{c.slug})' for c in categories)
     for category in categories:
         sections.extend(['', f'<a id="category-{category.slug}"></a>', '', f'## {category.name}', '', category.description, '', '| ' + ' | '.join(LEGACY_HEADER if language == 'zh-CN' else HEADER) + ' |', '| --- | --- | --- | --- | --- |'])
-        sections.extend('| ' + ' | '.join(row) + ' |' for row in category.rows)
+        for row in category.rows:
+            displayed = list(row)
+            displayed[3] = format_dataset_links(displayed[3])
+            sections.append('| ' + ' | '.join(displayed) + ' |')
     template_path = root / 'docs/readme-template.md'
     if language == 'zh-CN':
-        template = '# Awesome-PolymerAI-Dataset\n\n[English](README.md) | **简体中文**\n\n有机高分子材料与 PolymerAI 数据集资源目录。贡献者只需修改 `data/categories/` 中的英文条目；README 和网页会同步生成。\n\n[贡献指南](contribution.md) · [维护与部署](.github/README.md)\n\n' + MARKER + '\n'
+        template = '# Awesome-PolymerAI-Dataset\n\n[English](README.md) | **简体中文**\n\n有机高分子材料与 PolymerAI 数据集资源目录。贡献者只需修改 `data/categories/` 中的英文条目；README 和网页会同步生成。\n\n[贡献指南](contribution.md) · [维护与部署](.github/MAINTENANCE.md)\n\n' + MARKER + '\n'
     elif template_path.exists():
         template = template_path.read_text(encoding='utf-8')
     else:
