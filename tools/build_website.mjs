@@ -76,8 +76,12 @@ export function websitePayload(markdown, chineseMarkdown = null, details = {}) {
         assert.ok(typeof content.paper[key] === 'string' && content.paper[key].trim(), `${entry.name}: 缺少论文 ${key}`);
       }
       for (const key of ['tasks', 'applications', 'limitations']) {
-        assert.ok(Array.isArray(content.dataset[key]) && content.dataset[key].every(x => typeof x === 'string'), `${entry.name}: ${key} 必须为文本数组`);
+        assert.ok(Array.isArray(content.dataset[key]) && content.dataset[key].length && content.dataset[key].every(x => typeof x === 'string' && x.trim()), `${entry.name}: ${key} 必须为非空文本数组`);
       }
+      for (const key of ['scale', 'unit', 'representation', 'format', 'labels', 'access', 'accessDescription']) {
+        assert.ok(typeof content.dataset[key] === 'string' && content.dataset[key].trim(), `${entry.name}: 缺少数据说明 ${key}`);
+      }
+      assert.ok(content.dataset.fields?.length && content.dataset.fields.every(field => field.name?.trim() && field.description?.trim()), `${entry.name}: 缺少数据内容说明`);
       assert.ok(content.sources?.length, `${entry.name}: 详情必须提供来源`);
       for (const source of content.sources) {
         assert.ok(['https:', 'http:'].includes(new URL(source.url).protocol), `${entry.name}: 来源链接无效`);

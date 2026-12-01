@@ -34,6 +34,14 @@ The authoritative English catalog lives in `data/categories/*.md`. The build gen
 
 Optional bilingual research briefs live in `data/details.json`, keyed by primary paper URL. They supplement the catalog without changing README rows. The build merges them into website data and verifies their source Notes, both languages, required paper sections and source URLs. Review a brief whenever its catalog Notes change. Entries without a brief use the compact detail layout and never receive invented paper results. See the root contribution guide for the schema example and content requirements.
 
+The current catalog has bilingual briefs for every entry. Briefs distinguish sample
+counts, source labels, experimental validation and suggested applications. Conceptual
+information tables explicitly avoid claiming to be literal column dictionaries.
+Unconfirmed download states remain marked in access descriptions; a completed brief
+does not certify that every external file was downloaded. Run the full build and
+frontend rendering tests after changes so both hosted and standalone pages receive
+the same expanded content.
+
 English is the default website language. The header button switches to Chinese and remembers the choice locally. Both languages share IDs and URLs; language changes preserve filters and the current detail page. Search covers English and Chinese content.
 
 Chinese translations in `data/translations/zh-CN.json` are keyed by the SHA-256 hash of the exact English row, serialized as compact UTF-8 JSON. Category translations include their source name and introduction. Changing the source invalidates its old translation: the Chinese view then displays the English text with an explicit notice. New contributions do not require a translation. Do not edit generated README files or website data to add translations.

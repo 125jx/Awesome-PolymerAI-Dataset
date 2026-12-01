@@ -59,6 +59,15 @@ Key each profile by the exact primary paper URL in the category row. Set
 property records from unique polymer counts. Do not infer a license or download
 status from an accessible home page.
 
+Each brief must explain the sample unit, representation, files, label origin,
+research tasks, suggested uses and practical limitations in both languages.
+Use `dataset.fieldType: "conceptual"` when the contents table describes groups of
+scientific information rather than verified literal file columns. Record
+`reviewedAt`; add an `evidence` note when only partial paper or release information
+could be checked. Dataset papers should describe resource validation rather than
+inventing a model accuracy score. Retain correction notices and distinctions
+between full-study data, public subsets, mirrors and predicted screening libraries.
+
 Entries without a profile remain valid and display a compact catalog brief with
 one notice identifying the missing paper interpretation. Unknown access conditions
 are explicitly marked unverified. A change to Notes requires reviewing its profile;

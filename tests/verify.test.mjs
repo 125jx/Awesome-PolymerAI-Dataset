@@ -170,6 +170,12 @@ test('research briefs require bilingual sourced content and invalidate changed c
   const missing = JSON.parse(JSON.stringify(details));
   delete missing['https://example.org/Example']['zh-CN'];
   assert.throws(() => websitePayload(catalog(), null, missing), /zh-CN/);
+  const noRepresentation = JSON.parse(JSON.stringify(details));
+  delete noRepresentation['https://example.org/Example'].en.dataset.representation;
+  assert.throws(() => websitePayload(catalog(), null, noRepresentation), /representation/);
+  const noUseCases = JSON.parse(JSON.stringify(details));
+  noUseCases['https://example.org/Example']['zh-CN'].dataset.applications = [];
+  assert.throws(() => websitePayload(catalog(), null, noUseCases), /applications/);
 });
 
 test('all detail pages render in both languages; briefs, fallback, escaping and navigation work', async () => {
@@ -203,6 +209,11 @@ test('all detail pages render in both languages; briefs, fallback, escaping and 
         assert.match(html, /class="paper-grid"/);
         assert.match(html, /id="section-applications"/);
         assert.match(html, /id="section-sources"/);
+        if (d.detail[locale].dataset.fieldType === 'conceptual') {
+          assert.ok(html.includes(locale === 'en' ? 'not literal column names' : '不等同于原始文件的逐字列名'));
+        }
+        assert.ok(html.includes(locale === 'en' ? 'suggested uses' : '使用建议'));
+        if (d.detail[locale].evidence) assert.match(html, /class="detail-evidence"/);
       } else assert.match(html, /class="detail-pending"/);
     }
   }

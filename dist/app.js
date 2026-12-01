@@ -239,7 +239,8 @@
         <h1 tabindex="-1" id="detail-heading">${esc(d.name)}</h1>
         <p class="detail-lead">${esc(profile?.summary || c.question)}</p>
         <div class="detail-subtitle"><time datetime="${d.date.replace('.', '-')}">${esc(d.date)}</time><span>${esc(d.journal)}</span><span class="detail-edition">${text(profile ? '专题解读' : '目录简版', profile ? 'Research brief' : 'Catalog brief')}</span></div>
-        <div class="detail-metrics${profile ? '' : ' catalog-metrics'}">${metrics.map(metric => `<div class="detail-metric${profile ? '' : ' compact'}"><strong>${esc(metric.value)}</strong><span>${esc(metric.label)}</span></div>`).join('')}</div>
+        <div class="detail-metrics${profile ? '' : ' catalog-metrics'}" style="--metric-columns:${Math.min(metrics.length, 3)}">${metrics.map(metric => `<div class="detail-metric${!profile || String(metric.value).length > 24 ? ' compact' : ''}"><strong>${esc(metric.value)}</strong><span>${esc(metric.label)}</span></div>`).join('')}</div>
+        ${profile?.evidence ? `<p class="detail-evidence">${esc(profile.evidence)}</p>` : ''}
         ${d.translationPending ? `<p class="translation-pending">${esc(t('中文翻译待补充，当前显示英文原文。'))}</p>` : ''}
       </header>
       <nav class="detail-jump" aria-label="${esc(t('本页目录'))}">${sections.map(([key, title]) => `<button type="button" data-scroll="section-${key}">${esc(title)}</button>`).join('')}</nav>
@@ -254,11 +255,11 @@
           <div class="section-heading"><div><p class="section-kicker">THE DATASET</p><h2>${text('数据集介绍', 'The dataset')}</h2></div></div>
           <dl class="dataset-facts">${facts.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl>
           ${info.properties?.length ? `<div class="property-tags">${info.properties.map(value => `<span>${esc(value)}</span>`).join('')}</div>` : ''}
-          ${info.fields?.length ? `<div class="data-dictionary"><h3>${text('数据字段速览', 'Data at a glance')}</h3><div class="dictionary-scroll"><table><thead><tr><th scope="col">${text('字段 / 标识', 'Field / identifier')}</th><th scope="col">${text('含义', 'Meaning')}</th></tr></thead><tbody>${info.fields.map(field => `<tr><th scope="row">${esc(field.name)}</th><td>${esc(field.description)}</td></tr>`).join('')}</tbody></table></div></div>` : ''}
+          ${info.fields?.length ? `<div class="data-dictionary"><h3>${text('数据内容速览', 'Data contents at a glance')}</h3>${info.fieldType === 'conceptual' ? `<p class="detail-annotation">${text('下表概括资源包含的研究信息，不等同于原始文件的逐字列名；实际读取请以数据字典为准。', 'These are conceptual information groups, not literal column names. Use the source data dictionary when loading files.')}</p>` : ''}<div class="dictionary-scroll"><table><thead><tr><th scope="col">${info.fieldType === 'conceptual' ? text('信息类别', 'Information group') : text('字段 / 标识', 'Field / identifier')}</th><th scope="col">${text('含义', 'Meaning')}</th></tr></thead><tbody>${info.fields.map(field => `<tr><th scope="row">${esc(field.name)}</th><td>${esc(field.description)}</td></tr>`).join('')}</tbody></table></div></div>` : ''}
           ${!profile ? `<p class="detail-annotation">${text('以上为目录原文摘要；未补写未经来源核实的样本单位、文件格式与字段。', 'Scope is excerpted from the catalog. Sample units, file formats and fields await source verification.')}</p>` : ''}
         </section>
         ${tasks.length ? `<section class="detail-section" id="section-tasks"><p class="section-kicker">RESEARCH TASKS</p><h2>${text('主要研究任务', 'Research tasks')}</h2>${list(tasks)}</section>` : ''}
-        ${info.applications?.length ? `<section class="detail-section" id="section-applications"><p class="section-kicker">PUT THE DATA TO WORK</p><h2>${text('适用研究场景', 'Research applications')}</h2><div class="application-grid">${info.applications.map(value => `<div>${esc(value)}</div>`).join('')}</div></section>` : ''}
+        ${info.applications?.length ? `<section class="detail-section" id="section-applications"><p class="section-kicker">PUT THE DATA TO WORK</p><h2>${text('适用研究场景', 'Research applications')}</h2><p class="detail-annotation">${text('以下为基于数据内容的使用建议，不代表原论文已逐项验证。', 'These are suggested uses inferred from the data, not claims that every application was validated in the paper.')}</p><div class="application-grid">${info.applications.map(value => `<div>${esc(value)}</div>`).join('')}</div></section>` : ''}
         ${!profile ? `<p class="detail-annotation">${text('适用场景与使用限制将在查阅论文及数据说明后补充。', 'Applications and limitations will be added after reviewing the paper and data documentation.')}</p>` : ''}
         <section class="detail-section access-section" id="section-access"><p class="section-kicker">ACCESS & USE</p><h2>${text('访问与使用', 'Access & use')}</h2>
           <p class="access-state">${esc(info.access || ui('访问条件尚未核验', 'Access conditions not yet verified'))}</p>
@@ -267,7 +268,7 @@
           <p class="license-note"><strong>${esc(t('许可证'))}</strong> ${esc(info.license || ui('目录未记录授权条款，请以数据发布方说明为准。', 'License terms are not recorded in the catalog; consult the data publisher.'))}</p>
           ${info.limitations?.length ? `<div class="usage-notes"><h3>${text('使用前需要了解', 'Before using the data')}</h3>${list(info.limitations)}</div>` : ''}
         </section>
-        ${profile?.sources?.length ? `<section class="detail-section" id="section-sources"><p class="section-kicker">SOURCES</p><h2>${text('参考来源', 'Sources')}</h2><div class="source-list">${profile.sources.map(resourceHTML).join('')}</div><p class="detail-annotation">${text('文章内容依据论文与作者文档整理；场景建议与数据使用注意供选型参考。', 'The brief follows the paper and author documentation; applications and usage notes support dataset selection.')}</p></section>` : ''}
+        ${profile?.sources?.length ? `<section class="detail-section" id="section-sources"><p class="section-kicker">SOURCES</p><h2>${text('参考来源', 'Sources')}</h2><div class="source-list">${profile.sources.map(resourceHTML).join('')}</div><p class="detail-annotation">${text('文章内容依据论文与作者文档整理；场景建议与数据使用注意供选型参考。', 'The brief follows the paper and author documentation; applications and usage notes support dataset selection.')}${profile.reviewedAt ? ` ${text('内容整理日期：', 'Content review date: ')}${esc(profile.reviewedAt)}` : ''}</p></section>` : ''}
         <details class="original-notes"><summary>${esc(t('查看资料原文'))}</summary><p>${esc(d.notes)}</p></details>
         <div class="detail-bottom"><a class="detail-back" href="${homeHash()}" data-back>${esc(t('返回数据集目录'))}</a><span>${esc(t('内容依据所提供资料整理'))}</span></div>
       </article><aside class="detail-aside"><div class="detail-aside-inner">
