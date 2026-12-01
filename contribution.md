@@ -1,6 +1,6 @@
 # Contributing
 
-Help expand this collection of datasets for organic polymer materials and PolymerAI. **Edit only the Markdown files in `data/categories/`; no README or website changes are required.** Write new descriptions in English. Chinese translations are optional.
+Help expand this collection of datasets for organic polymer materials and PolymerAI. **For catalog additions, edit only the Markdown files in `data/categories/`; no README or website changes are required.** Write new descriptions in English. Chinese translations are optional.
 
 ## Add a dataset to an existing category
 
@@ -44,6 +44,27 @@ Use lowercase English letters, numbers, and hyphens in filenames. Avoid duplicat
 
 Keep each resource on one line and fill all five columns. Use `<br>` for line breaks and `&#124;` for literal pipes. Update existing rows for new versions and explain the differences; justify listings across multiple categories.
 
+## Optional research briefs
+
+The detail page separates **The paper** (background, question, method, experiments)
+from **The dataset** (size, counting unit, representation, files, labels, tasks,
+applications, access and limitations). Add a sourced, bilingual profile to
+`data/details.json` to expand a resource beyond its catalog summary. Use the
+ADEPT-PolyGraphMT profile as a complete example.
+
+Key each profile by the exact primary paper URL in the category row. Set
+`sourceNotes` to the plain-text English Notes value, then provide both `en` and
+`zh-CN` content. Include official paper/repository/data-documentation links in
+`sources`. Distinguish reported experiments from suggested applications, and
+property records from unique polymer counts. Do not infer a license or download
+status from an accessible home page.
+
+Entries without a profile remain valid and display a compact catalog brief with
+one notice identifying the missing paper interpretation. Unknown access conditions
+are explicitly marked unverified. A change to Notes requires reviewing its profile;
+the build rejects a mismatched `sourceNotes` value. Build with
+`python tools/build.py`; do not edit generated JSON/JS or the offline HTML.
+
 ## Validation and automatic updates
 
 Optional local validation requires Python 3.10+ with no third-party dependencies:
@@ -52,7 +73,7 @@ Optional local validation requires Python 3.10+ with no third-party dependencies
 python tools/build_readme.py --validate
 ```
 
-PRs are checked automatically and provide a `catalog-preview` download. After merging, both README languages and the website are rebuilt, checked for consistency, and published to GitHub Pages. **Contributors only need to submit category files.**
+PRs are checked automatically and provide a `catalog-preview` download. After merging, both README languages and the website are rebuilt, checked for consistency, and published to GitHub Pages. **Catalog contributions only require category files; optional research briefs also update `data/details.json`.**
 
 Existing Chinese translations are retained in `data/translations/zh-CN.json`. Translation records are tied to the exact English source; new or edited entries fall back to English with a translation-pending notice until a matching translation is available.
 

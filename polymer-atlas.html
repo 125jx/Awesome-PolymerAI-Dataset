@@ -37,6 +37,13 @@ html[lang="en"] .hero-description{line-height:1.7}
 
 @media(max-width:600px){.header-search{display:none}}
 
+/* Research briefs: separate the paper narrative from the reusable data resource. */
+.detail-lead{max-width:850px;font-size:18px;line-height:1.9;color:var(--muted);margin-top:17px}.detail-edition{border:1px solid var(--line);border-radius:30px;padding:2px 11px;font-size:13px;color:var(--green)}.detail-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:30px;max-width:900px;background:var(--green-soft);border:1px solid #d8e2d4;border-radius:10px;overflow:hidden}.detail-metric{padding:22px 26px;display:flex;flex-direction:column;gap:5px;min-width:0}.detail-metric+.detail-metric{border-left:1px solid #cddac8}.detail-metric strong{font-size:32px;line-height:1.3;letter-spacing:-.7px;font-weight:600;color:var(--green-dark);overflow-wrap:anywhere}.detail-metric span{font-size:14px;color:#50674f}.detail-metrics.catalog-metrics{grid-template-columns:2fr 1fr}.detail-metric.compact strong{font-size:18px;letter-spacing:0;line-height:1.6}.detail-jump{display:flex;gap:24px;overflow:auto;border-bottom:1px solid var(--line);padding:0 2px;scrollbar-width:thin}.detail-jump button{padding:17px 0;white-space:nowrap;font-size:14px;color:var(--green)}.detail-jump button:hover{box-shadow:inset 0 -2px var(--green)}.detail-layout{grid-template-columns:minmax(0,1fr) 285px;gap:48px;padding-top:38px}.detail-article{max-width:none}.detail-section{margin-bottom:42px}.section-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}.section-heading h2{margin:0;font-size:25px}.section-heading>span{font-size:13px;color:var(--muted)}.section-kicker{font-size:12px;color:#586e5b}.paper-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.paper-card{background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:24px;min-width:0}.paper-card:nth-child(2){background:#eaf0e6;border-color:#cbdcc7}.paper-card h3,.data-dictionary h3,.usage-notes h3,.detail-pending h3{font-size:18px;font-weight:600;margin:0 0 10px;line-height:1.5}.detail-section .paper-card p:not(.section-kicker){font-size:16px;line-height:1.9;white-space:normal}.paper-card .section-kicker{font-size:12px;margin-bottom:12px}.method-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:8px;margin-top:18px;overflow:hidden}.method-flow span{padding:14px 12px;text-align:center;font-size:14px;color:var(--green);display:grid;place-items:center;background:#edf1e9}.method-flow span+span{border-left:1px solid var(--line)}.dataset-facts{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:4px 24px}.dataset-facts>div{display:grid;grid-template-columns:155px minmax(0,1fr);gap:20px;padding:16px 0}.dataset-facts>div+div{border-top:1px solid var(--line)}.dataset-facts dt{font-size:14px;color:var(--muted)}.dataset-facts dd{margin:0;font-size:16px;overflow-wrap:anywhere;line-height:1.85}.property-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.property-tags span{border:1px solid #ccd9c7;padding:4px 12px;border-radius:30px;font-size:14px;color:var(--green)}.data-dictionary{margin-top:26px}.dictionary-scroll{overflow-x:auto}.data-dictionary table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.8;text-align:left}.data-dictionary th,.data-dictionary td{padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top}.data-dictionary thead{background:var(--green-soft)}.data-dictionary tbody th{font-family:Consolas,monospace;font-weight:400;min-width:130px;overflow-wrap:anywhere}.detail-list{padding-left:22px;margin:0;font-size:16px;color:#536158;line-height:1.9}.detail-list li+li{margin-top:8px}.application-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.application-grid>div{padding:18px;border-top:3px solid #99b28e;background:var(--paper);font-size:16px;line-height:1.9;overflow-wrap:anywhere}.access-section{padding:25px;border:1px solid #ccd9c7;border-radius:10px;background:#edf2e9}.access-section .access-state{display:inline-block;font-size:14px;color:var(--green-dark);font-weight:600;border:1px solid #b9cfb1;border-radius:30px;padding:3px 12px;margin-bottom:12px}.inline-resources{margin-top:14px}.detail-section .license-note{font-size:14px;line-height:1.85;margin-top:15px}.license-note strong{font-weight:550}.usage-notes{margin-top:22px;border-top:1px solid #cedbc8;padding-top:20px}.usage-notes .detail-list{font-size:14px}.detail-section .detail-annotation,.detail-article>.detail-annotation{font-size:14px;line-height:1.9;color:var(--muted);margin-top:16px}.detail-article>.detail-annotation{margin-top:-22px;margin-bottom:35px}.detail-pending{padding:23px;border:1px dashed #bdcbbb;border-radius:9px;background:#eff2eb}.detail-section .detail-pending p{font-size:14px;line-height:1.9}.detail-pending .resource-link{margin-top:14px}.source-list .resource-link{font-size:15px}.detail-access-button{width:100%;padding:11px 14px;background:var(--green);color:white;border-radius:5px;font-size:14px;margin-bottom:15px;text-align:center}.detail-access-button:hover{background:var(--green-dark)}.detail-aside .resource-box .eyebrow{font-size:12px}.detail-aside .resource-link{font-size:14px}.detail-aside .resource-link small,.detail-aside .resource-footnote{font-size:12px}.contents-nav button{font-size:14px;padding:7px 0}.detail-top{padding-bottom:30px}
+@media(max-width:1180px){.detail-layout{gap:28px;grid-template-columns:minmax(0,1fr) 250px}.paper-card{padding:20px}.application-grid{grid-template-columns:1fr}.dataset-facts>div{grid-template-columns:125px minmax(0,1fr)}}
+@media(max-width:850px){.detail-layout{grid-template-columns:minmax(0,1fr) 215px;gap:22px}.paper-grid{grid-template-columns:1fr}.section-heading>span{display:none}.detail-metric{padding:18px}.detail-metric strong{font-size:28px}.detail-lead{font-size:16px}.dataset-facts{padding:4px 18px}.dataset-facts>div{grid-template-columns:1fr;gap:5px}.method-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.method-flow span:nth-child(3){border-left:0}.method-flow span:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:600px){.detail-top h1{font-size:30px}.detail-metrics{margin-top:24px}.detail-metric{padding:15px 10px}.detail-metric strong{font-size:24px;letter-spacing:-.4px}.detail-metric span{font-size:13px}.detail-metric.compact strong{font-size:15px;line-height:1.75}.detail-subtitle{font-size:14px}.detail-jump{gap:22px}.detail-jump button{font-size:14px;padding:14px 0}.detail-layout{display:flex;flex-direction:column;gap:28px}.detail-aside{order:0}.detail-aside-inner{position:static}.detail-aside .detail-meta{display:block}.detail-article{width:100%}.detail-section{margin-bottom:32px}.section-heading h2{font-size:23px}.detail-section .paper-card p:not(.section-kicker){font-size:16px}.paper-card{padding:21px}.detail-section p{font-size:16px}.access-section{padding:20px}.dataset-facts dd{font-size:16px}.resource-link small{display:block;margin-left:0}.application-grid{grid-template-columns:1fr}.detail-lead{font-size:16px;line-height:1.85}.detail-aside .resource-box{padding:23px}.method-flow span{font-size:14px}.detail-metrics .compact{min-width:0}}
+@media print{.detail-jump,.detail-access-button{display:none}.paper-card{break-inside:avoid}.detail-metrics{max-width:none}.detail-aside{margin-top:20px}.detail-layout{display:block}.detail-aside-inner{position:static}}
+
 </style>
 </head>
 <body>
@@ -288,6 +295,190 @@ window.POLYMER_DATA = {
             "综合性聚合物性质数据库"
           ],
           "translationPending": false
+        }
+      },
+      "detail": {
+        "en": {
+          "summary": "An integrated resource for generating polymer properties with simulation and learning across properties and data fidelities.",
+          "metrics": [
+            {
+              "value": "≈61,730",
+              "label": "property records"
+            },
+            {
+              "value": "28",
+              "label": "target properties"
+            },
+            {
+              "value": "4",
+              "label": "data fidelity types"
+            }
+          ],
+          "paper": {
+            "background": "Polymer discovery needs consistent property data across a vast chemical space.",
+            "problem": "How can sparse experimental measurements and heterogeneous calculations jointly support multi-property prediction?",
+            "method": "ADEPT generates MD and DFT data. PolyGraphMT combines these with experiments and group-contribution estimates in a shared graph encoder with task-specific heads.",
+            "experiments": "The study compares single-task and multi-task learning as training data decrease, evaluates fidelity-aware prediction, and screens PoLyInfo and PI1M. Benefits depend on task relatedness and data availability."
+          },
+          "workflow": [
+            "SMILES",
+            "MD / DFT / EXP / GC",
+            "Molecular graphs",
+            "Multi-task prediction"
+          ],
+          "dataset": {
+            "scale": "Approximately 61,730 property records across 28 targets; records are not unique polymers.",
+            "unit": "Polymer–property observations",
+            "format": "CSV; model checkpoints and reproduction scripts",
+            "representation": "Polymer repeat-unit SMILES",
+            "labels": "Experimental measurements, DFT, MD and group-contribution estimates",
+            "provenance": "Automated simulation combined with curated experimental and estimated properties.",
+            "access": "Public repository",
+            "accessDescription": "Data are included in data/raw/. Consult data/README.md for units and conditions.",
+            "license": "Check the upstream repository and individual data sources before reuse.",
+            "fields": [
+              {
+                "name": "smiles",
+                "description": "Structure input"
+              },
+              {
+                "name": "property value",
+                "description": "Target value with its documented units"
+              },
+              {
+                "name": "fidelity",
+                "description": "EXP / DFT / MD / GC, identified by the source file"
+              }
+            ],
+            "properties": [
+              "Thermal",
+              "Mechanical",
+              "Transport",
+              "Electronic",
+              "Optical",
+              "Structural"
+            ],
+            "tasks": [
+              "Multi-property regression",
+              "Multi-fidelity prediction",
+              "Low-data learning"
+            ],
+            "applications": [
+              "Compare joint and single-task learning.",
+              "Screen virtual polymers against several property targets.",
+              "Study transfer between computed and experimental labels."
+            ],
+            "limitations": [
+              "Split by unique SMILES to prevent leakage across fidelities.",
+              "Check units and simulation conditions; DFT monomer gaps are not bulk polymer band gaps.",
+              "Dataset size comes from the catalog; published totals are rounded to approximately 62,000."
+            ]
+          },
+          "sources": [
+            {
+              "label": "Paper: method and experiments",
+              "url": "https://doi.org/10.1039/d6dd00206d"
+            },
+            {
+              "label": "Repository: data and reproduction",
+              "url": "https://github.com/sobinalosious/PolyGraphMT"
+            },
+            {
+              "label": "Data dictionary: units and conditions",
+              "url": "https://github.com/sobinalosious/PolyGraphMT/blob/main/data/README.md"
+            }
+          ]
+        },
+        "zh-CN": {
+          "summary": "将自动化分子模拟与多任务、多保真度学习衔接起来，支持聚合物性质生成、联合预测与候选材料筛选。",
+          "metrics": [
+            {
+              "value": "≈61,730",
+              "label": "性质记录"
+            },
+            {
+              "value": "28",
+              "label": "目标性质"
+            },
+            {
+              "value": "4",
+              "label": "数据保真度类型"
+            }
+          ],
+          "paper": {
+            "background": "聚合物化学空间庞大，材料发现需要覆盖多种性质且条件一致的数据。",
+            "problem": "如何联合利用稀缺的实验测量和来源异质的计算结果，实现多种聚合物性质的协同预测？",
+            "method": "ADEPT 自动生成 MD 与 DFT 数据；PolyGraphMT 将其与实验、基团贡献估算结果整合，用共享图编码器和任务专属预测头学习结构与性质的关系。",
+            "experiments": "论文比较不同训练数据量下的单任务与多任务学习，评估保真度感知预测，并在 PoLyInfo 和 PI1M 上开展筛选。收益与任务相关性和可用数据量有关。"
+          },
+          "workflow": [
+            "SMILES 结构",
+            "MD / DFT / 实验 / 估算",
+            "分子图表示",
+            "多性质联合预测"
+          ],
+          "dataset": {
+            "scale": "约 61,730 条性质记录，覆盖 28 项目标；记录数不等于独立聚合物数量。",
+            "unit": "聚合物—性质观测记录",
+            "format": "CSV；配套模型权重与复现脚本",
+            "representation": "聚合物重复单元 SMILES",
+            "labels": "实验测量、DFT、分子动力学与基团贡献估算",
+            "provenance": "自动化模拟结果与整理的实验、估算性质共同构建。",
+            "access": "公开仓库",
+            "accessDescription": "数据位于 data/raw/；单位、条件与字段解释见 data/README.md。",
+            "license": "复用前请核对上游仓库及各来源数据的授权条款。",
+            "fields": [
+              {
+                "name": "smiles",
+                "description": "结构输入"
+              },
+              {
+                "name": "property value",
+                "description": "带有文档单位说明的目标性质值"
+              },
+              {
+                "name": "fidelity",
+                "description": "EXP / DFT / MD / GC，由来源文件标识"
+              }
+            ],
+            "properties": [
+              "热学",
+              "力学",
+              "输运",
+              "电子",
+              "光学",
+              "结构"
+            ],
+            "tasks": [
+              "多性质回归",
+              "多保真度预测",
+              "小样本学习"
+            ],
+            "applications": [
+              "比较联合学习与单任务模型的数据效率。",
+              "在虚拟聚合物空间中筛选满足多项性质目标的候选。",
+              "研究计算标签到实验标签的迁移。"
+            ],
+            "limitations": [
+              "按唯一 SMILES 划分训练与测试集，避免不同保真度之间的数据泄漏。",
+              "核对单位及模拟条件；DFT 单体能隙不等于体相聚合物带隙。",
+              "规模沿用目录记录；论文将总量概述为约 62,000 条。"
+            ]
+          },
+          "sources": [
+            {
+              "label": "论文：研究方法与实验",
+              "url": "https://doi.org/10.1039/d6dd00206d"
+            },
+            {
+              "label": "作者仓库：数据与复现",
+              "url": "https://github.com/sobinalosious/PolyGraphMT"
+            },
+            {
+              "label": "数据字典：单位与模拟条件",
+              "url": "https://github.com/sobinalosious/PolyGraphMT/blob/main/data/README.md"
+            }
+          ]
         }
       }
     },
@@ -651,7 +842,7 @@ window.POLYMER_DATA = {
       ],
       "resources": [
         {
-          "url": "https://figshare.com/authors/Material_Characterization/16866117",
+          "url": "https://github.com/Duke-MatSci/nanomine-schema",
           "label": "数据集 / 仓库"
         }
       ],
@@ -667,7 +858,7 @@ window.POLYMER_DATA = {
         "2018.11",
         "APL Materials",
         "[NanoMine schema](https://doi.org/10.1063/1.5046839)",
-        "[Figshare](https://figshare.com/authors/Material_Characterization/16866117)",
+        "[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/Duke-MatSci/nanomine-schema)",
         "Size not specified; standardized composition, processing, microstructure, and property data for polymer nanocomposites."
       ],
       "i18n": {
@@ -1128,7 +1319,7 @@ window.POLYMER_DATA = {
       ],
       "resources": [
         {
-          "url": "https://polydatabase.com/",
+          "url": "https://github.com/apaudelx/PolyMD",
           "label": "数据集 / 仓库"
         }
       ],
@@ -1144,7 +1335,7 @@ window.POLYMER_DATA = {
         "2026.08",
         "Scientific Data",
         "[Polymer MD](https://www.nature.com/articles/s41597-026-08045-x)",
-        "[Website](https://polydatabase.com/)",
+        "[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/apaudelx/PolyMD)",
         "1,095 records from 198 papers across six properties; literature-derived polymer MD property data."
       ],
       "i18n": {
@@ -1343,7 +1534,7 @@ window.POLYMER_DATA = {
       ],
       "resources": [
         {
-          "url": "https://github.com/FanmengWang/PolyConf",
+          "url": "https://huggingface.co/datasets/liuganghuggingface/polyconf",
           "label": "数据集 / 仓库"
         }
       ],
@@ -1359,7 +1550,7 @@ window.POLYMER_DATA = {
         "2025.04",
         "ICML2025",
         "[PolyConf](https://arxiv.org/abs/2504.08859)",
-        "[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/FanmengWang/PolyConf)",
+        "[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/liuganghuggingface/polyconf)",
         "Over 50,000 conformations, averaging approximately 2,000 atoms each; 3D polymer structure generation."
       ],
       "i18n": {
@@ -3745,7 +3936,7 @@ window.POLYMER_DATA = {
   const icon = n => `<svg class="category-icon" viewBox="0 0 22 22" aria-hidden="true">${icons[n] || icons[0]}</svg>`;
   const externalIcon = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5M17 3l-8 8M9 4H4v12h12v-5"/></svg>';
   const chevron = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 6 6-6 6"/></svg>';
-  const searchIndex = new Map(datasets.map(d => [d.id, normalize([d.name, d.notes, d.journal, d.date, ...d.tags, categories.find(c => c.id === d.category).name, d.i18n?.['zh-CN']?.notes, categories.find(c => c.id === d.category).i18n?.['zh-CN']?.name].join(' '))]));
+  const searchIndex = new Map(datasets.map(d => [d.id, normalize([d.name, d.notes, d.journal, d.date, ...d.tags, categories.find(c => c.id === d.category).name, d.i18n?.['zh-CN']?.notes, categories.find(c => c.id === d.category).i18n?.['zh-CN']?.name, JSON.stringify(d.detail || {})].join(' '))]));
   let state = { category: 0, query: '', sort: 'source' };
   let homeScroll = 0;
   let cameFromHome = false;
@@ -3799,34 +3990,7 @@ window.POLYMER_DATA = {
     </article>`).join('');
   }
 
-  function excerptSections(d) {
-    const sentences = d.notes.split(/(?<=[。；])|(?<=[.!?;])\s+(?=[A-Z])/).map(x => x.trim()).filter(Boolean);
-    const cautions = sentences.filter(s => /应区分|不能|不宜|不是|不将|应标|应核对|需核对|版本|重合|隐藏测试|不同资源|受.*影响|混合材料|标签来源|version|overlap|must not|should not|hidden test|mixed.material/i.test(s));
-    const regular = sentences.filter(s => !cautions.includes(s));
-    const opening = regular[0] || sentences[0] || t('暂未提供');
-    const intro = opening.split('，')[0];
-    const overview = intro.length >= 20 && /面向|是一个|数据库|数据集|平台|建立了/.test(intro) ? intro.replace(/[。；]$/, '') + '。' : opening;
-    const clauses = regular.flatMap(s => s.split(/(?<=[，])/)).map(s => s.trim()).filter(Boolean);
-    const tidy = s => s.replace(/[，；。]$/, '');
-    const uniqueLines = values => [...new Set(values.map(tidy))].join('\n');
-    const content = clauses.filter(s => /(?:\d|万|亿).*(?:种|条|组|项|张|篇|类|个|数据点|记录|结构|record|polymer|structure|spectr|material|image|propert)/i.test(s));
-    const methods = clauses.filter(s => /基于|通过|采用|整合|利用|从.*文献|人工整理|人工核验|筛选.*文献|以.*为基础|由.*整理|based on|generated|curated|collected|integrates|simulation|DFT/i.test(s));
-    const tasks = clauses.filter(s => /涵盖|包括|提供.*(?:性质|标签|结构|构象|光谱|信息)|额外记录|记录.*(?:结构|比例|条件)|优化目标|评估任务|下游任务|核心数据|计算\d*项性质|propert|prediction|task|label|spectr|benchmark/i.test(s));
-    const applications = [];
-    for (const s of regular) {
-      const found = s.match(/(?:可用于|可研究|用于|支持|supports|applications include|can be used)[^。；]+[。；]?/gi);
-      if (found) applications.push(...found);
-    }
-    // These are direct excerpts, not additional scientific claims.
-    return [
-      { id: 'overview', title: t('数据集概述'), kicker: 'OVERVIEW', content: overview },
-      { id: 'content', title: t('数据内容与规模'), kicker: 'DATA & SCOPE', content: uniqueLines(content) || t('暂未提供') },
-      { id: 'tasks', title: t('主要性质与研究任务'), kicker: 'PROPERTIES & TASKS', content: uniqueLines(tasks) || t('暂未提供') },
-      { id: 'methods', title: t('数据来源与构建方式'), kicker: 'PROVENANCE & METHODS', content: uniqueLines(methods) || t('暂未提供') },
-      { id: 'applications', title: t('适用研究场景'), kicker: 'RESEARCH APPLICATIONS', content: [...new Set(applications)].join('') || t('暂未提供') },
-      { id: 'cautions', title: t('使用注意与版本说明'), kicker: 'NOTES & VERSIONS', content: cautions.join('') || t('暂未提供'), caution: cautions.length > 0 },
-    ];
-  }
+  const ui = (zh, en) => language === 'zh-CN' ? zh : en;
   function resourceHTML(resource) {
     const url = new URL(resource.url);
     return `<a class="resource-link" href="${esc(resource.url)}" target="_blank" rel="noopener noreferrer">${externalIcon}<span>${esc(t(resource.label === 'Dataset / repository' ? '数据集 / 仓库' : resource.label === 'Paper / resource description' ? '论文 / 资源说明' : resource.label))}<small>${esc(url.hostname.replace(/^www\./, ''))}</small></span></a>`;
@@ -3839,22 +4003,84 @@ window.POLYMER_DATA = {
     $('#directory-link').href = homeHash();
     if (!d) {
       document.title = t('未找到数据集 · Polymer Atlas');
-      $('#detail-view').innerHTML = `<div class="detail-not-found page-width"><h1>${esc(t("未找到这个数据集"))}</h1><p>${esc(t("链接可能不完整，请返回目录继续浏览。"))}</p><a class="solid-button" href="${homeHash()}">${esc(t("返回数据集目录"))}</a></div>`;
+      $('#detail-view').innerHTML = `<div class="detail-not-found page-width"><h1>${esc(t('未找到这个数据集'))}</h1><p>${esc(t('链接可能不完整，请返回目录继续浏览。'))}</p><a class="solid-button" href="${homeHash()}">${esc(t('返回数据集目录'))}</a></div>`;
       return;
     }
     const c = localCategory(categories.find(x => x.id === d.category));
-    const sections = excerptSections(d);
+    const profile = d.detail?.[language];
+    const info = profile?.dataset || {};
+    const text = (zh, en) => esc(ui(zh, en));
+    const list = values => `<ul class="detail-list">${values.map(value => `<li>${esc(value)}</li>`).join('')}</ul>`;
+    const paperParts = [
+      ['background', ui('研究背景', 'Background'), 'BACKGROUND'],
+      ['problem', ui('核心问题', 'Research question'), 'QUESTION'],
+      ['method', ui('研究方法', 'Method'), 'METHOD'],
+      ['experiments', ui('实验与发现', 'Experiments & findings'), 'EVALUATION'],
+    ];
+    const availableParts = paperParts.filter(([key]) => profile?.paper?.[key]);
+    const missingParts = paperParts.filter(([key]) => !profile?.paper?.[key]);
+    const clauses = d.notes.split(/[；;]\s*/).map(value => value.trim()).filter(Boolean);
+    const scope = info.scale || (clauses.length > 1 ? clauses[0] : d.notes);
+    const tasks = info.tasks || (clauses.length > 1 ? clauses.slice(1) : []);
+    const metrics = profile?.metrics || [{ value: scope, label: ui('目录记录的规模与范围', 'Scope reported in the catalog') }, { value: d.date, label: ui('文献 / 资源日期', 'Publication / resource date') }];
+    const facts = [
+      [ui('数据量与统计口径', 'Size & counting unit'), scope],
+      [ui('样本单位', 'Sample unit'), info.unit],
+      [ui('结构与输入表示', 'Representation'), info.representation],
+      [ui('文件与配套资源', 'Files & artifacts'), info.format],
+      [ui('标签类型', 'Label sources'), info.labels],
+      [ui('数据来源与构建', 'Data provenance'), info.provenance],
+    ].filter(([, value]) => value);
+    const sections = [
+      ['paper', ui('文章介绍', 'The paper')], ['dataset', ui('数据集介绍', 'The dataset')],
+      ...(tasks.length ? [['tasks', ui('主要研究任务', 'Research tasks')]] : []),
+      ...(info.applications?.length ? [['applications', ui('适用研究场景', 'Research applications')]] : []),
+      ['access', ui('访问与使用', 'Access & use')],
+      ...(profile?.sources?.length ? [['sources', ui('参考来源', 'Sources')]] : []),
+    ];
     document.title = `${d.name} · Polymer Atlas`;
     $('#detail-view').innerHTML = `<div class="detail-page page-width">
-      <nav class="breadcrumb" aria-label="${esc(t('当前位置'))}"><a href="${homeHash()}" data-back>${esc(t("数据集目录"))}</a><span class="separator">/</span><a href="#/?category=${c.id}">${esc(c.name)}</a><span class="separator">/</span><span>${esc(t("数据集详情"))}</span></nav>
-      <header class="detail-top"><p class="detail-eyebrow">${esc(c.english.toUpperCase())} <span>·</span> ${esc(c.name)}</p><h1 tabindex="-1" id="detail-heading">${esc(d.name)}</h1><div class="detail-subtitle"><time datetime="${d.date.replace('.', '-')}">${esc(d.date)}</time><span>${esc(d.journal)}</span></div><div class="row-tags">${tagsHTML(d.tags)}</div>${d.translationPending ? `<p class="translation-pending">${esc(t('中文翻译待补充，当前显示英文原文。'))}</p>` : ''}</header>
+      <nav class="breadcrumb" aria-label="${esc(t('当前位置'))}"><a href="${homeHash()}" data-back>${esc(t('数据集目录'))}</a><span class="separator">/</span><a href="#/?category=${c.id}">${esc(c.name)}</a><span class="separator">/</span><span>${esc(d.name)}</span></nav>
+      <header class="detail-top">
+        <p class="detail-eyebrow">${esc(c.english.toUpperCase())}<span>·</span>${esc(c.name)}</p>
+        <h1 tabindex="-1" id="detail-heading">${esc(d.name)}</h1>
+        <p class="detail-lead">${esc(profile?.summary || c.question)}</p>
+        <div class="detail-subtitle"><time datetime="${d.date.replace('.', '-')}">${esc(d.date)}</time><span>${esc(d.journal)}</span><span class="detail-edition">${text(profile ? '专题解读' : '目录简版', profile ? 'Research brief' : 'Catalog brief')}</span></div>
+        <div class="detail-metrics${profile ? '' : ' catalog-metrics'}">${metrics.map(metric => `<div class="detail-metric${profile ? '' : ' compact'}"><strong>${esc(metric.value)}</strong><span>${esc(metric.label)}</span></div>`).join('')}</div>
+        ${d.translationPending ? `<p class="translation-pending">${esc(t('中文翻译待补充，当前显示英文原文。'))}</p>` : ''}
+      </header>
+      <nav class="detail-jump" aria-label="${esc(t('本页目录'))}">${sections.map(([key, title]) => `<button type="button" data-scroll="section-${key}">${esc(title)}</button>`).join('')}</nav>
       <div class="detail-layout"><article class="detail-article" aria-label="${esc(t('数据集介绍'))}">
-      ${sections.map(s => `<section class="detail-section${s.caution ? ' caution' : ''}" id="section-${s.id}"><p class="section-kicker">${s.kicker}</p><h2>${s.title}</h2><p${s.content === t('暂未提供') ? ' class="unprovided"' : ''}>${esc(s.content)}</p></section>`).join('')}
-      <details class="original-notes"><summary>${esc(t("查看资料原文"))}</summary><p>${esc(d.notes)}</p></details>
-      <div class="detail-bottom"><a class="detail-back" href="${homeHash()}" data-back>${esc(t("返回数据集目录"))}</a><span>${esc(t("内容依据所提供资料整理"))}</span></div>
-      </article><aside class="detail-aside"><div class="detail-aside-inner"><div class="resource-box"><p class="eyebrow">EXPLORE THE RESOURCE</p><h2>${esc(t("获取数据与资料"))}</h2>${[...d.resources, ...d.publications].map(resourceHTML).join('')}${d.resources.length ? '' : `<p class="unprovided">${esc(t("数据集地址暂未提供"))}</p>`}${d.resourceNote ? `<p class="resource-footnote">${esc(t('原始资料中的地址字段：'))}${esc(d.resourceNote)}</p>` : ''}<p class="resource-footnote">${esc(t("外部链接来自原始资料，将在新窗口打开。"))}</p></div>
-      <dl class="detail-meta"><dt>${esc(t("研究分类"))}</dt><dd>${esc(c.name)}</dd><dt>${esc(t("这一分类回答的问题"))}</dt><dd>${esc(c.question)}</dd><dt>${esc(t("许可证"))}</dt><dd>${esc(t("暂未提供"))}</dd></dl>
-      <nav class="contents-nav" aria-label="${esc(t('本页目录'))}"><p>${esc(t("本页内容"))}</p>${sections.map(s => `<button type="button" data-scroll="section-${s.id}">${s.title}</button>`).join('')}</nav>
+        <section class="detail-section paper-section" id="section-paper">
+          <div class="section-heading"><div><p class="section-kicker">THE PAPER</p><h2>${text('文章介绍', 'The paper')}</h2></div><span>${text('背景 · 问题 · 方法 · 实验', 'Context · Question · Method · Evaluation')}</span></div>
+          ${availableParts.length ? `<div class="paper-grid">${availableParts.map(([key, title, kicker]) => `<section class="paper-card"><p class="section-kicker">${kicker}</p><h3>${esc(title)}</h3><p>${esc(profile.paper[key])}</p></section>`).join('')}</div>` : ''}
+          ${missingParts.length ? `<div class="detail-pending"><h3>${text('论文解读待补充', 'Paper brief pending')}</h3><p>${text('当前目录仅含资源摘要，尚未核实以下论文内容：', 'The catalog contains a resource summary; these paper details have not yet been verified: ')}${esc(missingParts.map(([, title]) => title).join(' / '))}${text('。', '.')}</p>${d.publications.map(resourceHTML).join('')}</div>` : ''}
+          ${profile?.workflow?.length ? `<div class="method-flow" aria-label="${text('研究流程', 'Research workflow')}">${profile.workflow.map(step => `<span>${esc(step)}</span>`).join('')}</div>` : ''}
+        </section>
+        <section class="detail-section" id="section-dataset">
+          <div class="section-heading"><div><p class="section-kicker">THE DATASET</p><h2>${text('数据集介绍', 'The dataset')}</h2></div></div>
+          <dl class="dataset-facts">${facts.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl>
+          ${info.properties?.length ? `<div class="property-tags">${info.properties.map(value => `<span>${esc(value)}</span>`).join('')}</div>` : ''}
+          ${info.fields?.length ? `<div class="data-dictionary"><h3>${text('数据字段速览', 'Data at a glance')}</h3><div class="dictionary-scroll"><table><thead><tr><th scope="col">${text('字段 / 标识', 'Field / identifier')}</th><th scope="col">${text('含义', 'Meaning')}</th></tr></thead><tbody>${info.fields.map(field => `<tr><th scope="row">${esc(field.name)}</th><td>${esc(field.description)}</td></tr>`).join('')}</tbody></table></div></div>` : ''}
+          ${!profile ? `<p class="detail-annotation">${text('以上为目录原文摘要；未补写未经来源核实的样本单位、文件格式与字段。', 'Scope is excerpted from the catalog. Sample units, file formats and fields await source verification.')}</p>` : ''}
+        </section>
+        ${tasks.length ? `<section class="detail-section" id="section-tasks"><p class="section-kicker">RESEARCH TASKS</p><h2>${text('主要研究任务', 'Research tasks')}</h2>${list(tasks)}</section>` : ''}
+        ${info.applications?.length ? `<section class="detail-section" id="section-applications"><p class="section-kicker">PUT THE DATA TO WORK</p><h2>${text('适用研究场景', 'Research applications')}</h2><div class="application-grid">${info.applications.map(value => `<div>${esc(value)}</div>`).join('')}</div></section>` : ''}
+        ${!profile ? `<p class="detail-annotation">${text('适用场景与使用限制将在查阅论文及数据说明后补充。', 'Applications and limitations will be added after reviewing the paper and data documentation.')}</p>` : ''}
+        <section class="detail-section access-section" id="section-access"><p class="section-kicker">ACCESS & USE</p><h2>${text('访问与使用', 'Access & use')}</h2>
+          <p class="access-state">${esc(info.access || ui('访问条件尚未核验', 'Access conditions not yet verified'))}</p>
+          ${info.accessDescription ? `<p>${esc(info.accessDescription)}</p>` : ''}
+          <div class="inline-resources">${d.resources.map(resourceHTML).join('') || `<p>${esc(d.resourceNote || t('数据集地址暂未提供'))}</p>`}</div>
+          <p class="license-note"><strong>${esc(t('许可证'))}</strong> ${esc(info.license || ui('目录未记录授权条款，请以数据发布方说明为准。', 'License terms are not recorded in the catalog; consult the data publisher.'))}</p>
+          ${info.limitations?.length ? `<div class="usage-notes"><h3>${text('使用前需要了解', 'Before using the data')}</h3>${list(info.limitations)}</div>` : ''}
+        </section>
+        ${profile?.sources?.length ? `<section class="detail-section" id="section-sources"><p class="section-kicker">SOURCES</p><h2>${text('参考来源', 'Sources')}</h2><div class="source-list">${profile.sources.map(resourceHTML).join('')}</div><p class="detail-annotation">${text('文章内容依据论文与作者文档整理；场景建议与数据使用注意供选型参考。', 'The brief follows the paper and author documentation; applications and usage notes support dataset selection.')}</p></section>` : ''}
+        <details class="original-notes"><summary>${esc(t('查看资料原文'))}</summary><p>${esc(d.notes)}</p></details>
+        <div class="detail-bottom"><a class="detail-back" href="${homeHash()}" data-back>${esc(t('返回数据集目录'))}</a><span>${esc(t('内容依据所提供资料整理'))}</span></div>
+      </article><aside class="detail-aside"><div class="detail-aside-inner">
+        <div class="resource-box"><p class="eyebrow">EXPLORE THE RESOURCE</p><h2>${esc(t('获取数据与资料'))}</h2><button class="detail-access-button" type="button" data-scroll="section-access">${text('查看数据与访问说明', 'Data & access information')}</button>${[...d.resources, ...d.publications].map(resourceHTML).join('')}<p class="resource-footnote">${esc(t('外部链接来自原始资料，将在新窗口打开。'))}</p></div>
+        <dl class="detail-meta"><dt>${esc(t('研究分类'))}</dt><dd>${esc(c.name)}</dd><dt>${esc(t('这一分类回答的问题'))}</dt><dd>${esc(c.question)}</dd></dl>
+        <nav class="contents-nav" aria-label="${esc(t('本页目录'))}"><p>${esc(t('本页内容'))}</p>${sections.map(([key, title]) => `<button type="button" data-scroll="section-${key}">${esc(title)}</button>`).join('')}</nav>
       </div></aside></div></div>`;
     $('#detail-heading').focus({ preventScroll: true });
   }

@@ -37,7 +37,7 @@
 | 2024.08 | \- | [polyVERSE](https://zenodo.org/records/13352644) | [Zenodo](https://zenodo.org/records/13352644) | 规模因子数据集而异；虚拟聚合物结构及实验、模拟与预测性质。 |
 | 2024.07 | Sci\. technol\. adv\. material, Meth\. | [PoLyInfo](https://doi.org/10.1080/27660400.2024.2354649) | [Website](https://polymer.nims.go.jp/en/) | 超过50万条记录；聚合物结构、加工与物理性质。 |
 | 2023.10 | Macromolecules | [PolyID](https://doi.org/10.1021/acs.macromol.3c00994) | [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/NatLabRockies/polyID) | 1,791种实验聚合物及约140万种候选结构；8项性质与可持续材料设计。 |
-| 2018.11 | APL Materials | [NanoMine schema](https://doi.org/10.1063/1.5046839) | [Figshare](https://figshare.com/authors/Material_Characterization/16866117) | 规模未注明；聚合物纳米复合材料的组成、加工、微观结构与性质数据标准。 |
+| 2018.11 | APL Materials | [NanoMine schema](https://doi.org/10.1063/1.5046839) | [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/Duke-MatSci/nanomine-schema) | 规模未注明；聚合物纳米复合材料的组成、加工、微观结构与性质数据标准。 |
 | 2018.07 | J\. Phys\. Chem\. C | [Polymer Genome](https://doi.org/10.1021/acs.jpcc.8b02913) | [Website](https://www.polymergenome.org/) | 规模未注明；聚合物性质预测与材料筛选。 |
 | 2011.09 | IEEE EIDWT | [PolyInfo](https://ieeexplore.ieee.org/document/6076416) | [Website](https://polymer.nims.go.jp/) | 约100种性质；聚合物热学、电学、力学与光学实验数据。 |
 
@@ -66,12 +66,12 @@
 | 日期 | Journal / Venue | 标题[链接] | 数据集地址 | Notes |
 | --- | --- | --- | --- | --- |
 | 2026.11 | NC | [SimPoly](https://doi.org/10.1038/s41467-026-78736-x) | [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/microsoft/simpoly) | 130种聚合物实验基准及配套量子计算；聚合物原子间势与物理性质。 |
-| 2026.08 | Scientific Data | [Polymer MD](https://www.nature.com/articles/s41597-026-08045-x) | [Website](https://polydatabase.com/) | 来自198篇论文的1,095条记录、6项性质；文献整理的聚合物分子动力学性质。 |
+| 2026.08 | Scientific Data | [Polymer MD](https://www.nature.com/articles/s41597-026-08045-x) | [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/apaudelx/PolyMD) | 来自198篇论文的1,095条记录、6项性质；文献整理的聚合物分子动力学性质。 |
 | 2026.04 | arXiv | [OPoly26](https://arxiv.org/abs/2512.23117) | [![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/facebook/OMol25) | 超过657万种结构、12亿个原子；聚合物原子间势的DFT能量与原子力数据。 |
 | 2025.10 | Soft Matter | [Effect of shear flow and precursor](https://doi.org/10.1039/d5sm00729a) | [Zenodo](https://zenodo.org/records/17203738) | 10,800次分子动力学模拟、216,000个快照；剪切条件下的单链纳米粒子形貌。 |
 | 2025.09 | Chemistry of Materials | [polyChainStructures](https://doi.org/10.1021/acs.chemmater.5c01644) | [Website](https://khazana.gatech.edu/dataset/) | 3,855种DFT优化的周期聚合物链，每种最多208个原子；原子结构与带隙。 |
 | 2025.05 | Macromolecules | [ToPoRg\-18k](https://pubs.acs.org/mamobx/article-abstract/58/10/4971/3748053/Physics-Guided-Neural-Networks-for-Transferable?redirectedFrom=fulltext) | [Zenodo](https://zenodo.org/records/13619701) | 18,450种聚合物结构；拓扑相关构象与回转半径分布。 |
-| 2025.04 | ICML2025 | [PolyConf](https://arxiv.org/abs/2504.08859) | [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/FanmengWang/PolyConf) | 超过5万种构象，平均每种约2,000个原子；聚合物三维结构生成。 |
+| 2025.04 | ICML2025 | [PolyConf](https://arxiv.org/abs/2504.08859) | [![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/liuganghuggingface/polyconf) | 超过5万种构象，平均每种约2,000个原子；聚合物三维结构生成。 |
 | 2024.06 | computational materials | [ToPoRg\-1342](https://www.nature.com/articles/s41524-024-01328-0) | [Zenodo](https://zenodo.org/records/10672434) | 1,342条聚合物链、6类拓扑；粗粒化构象与回转半径。 |
 | 2023.11 | APL Machine Learning | [A cloud platform for sharing ](https://doi.org/10.1063/5.0160937) | [Website](https://data.matr.io/htp/) | 5,962种聚合物–锂盐体系；聚合物电解质的分子动力学轨迹与离子传输性质。 |
 | 2023.06 | ACS Polymers Au | [Sequence Patterning, Morphology](https://doi.org/10.1021/acspolymersau.3c00007) | [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/webbtheosim/scnp_public) | 7,680个单链纳米粒子；粗粒化模拟的聚合物序列、拓扑与形貌。 |

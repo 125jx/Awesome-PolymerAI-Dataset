@@ -70,13 +70,6 @@
       "https://www.polymergenome.org/",
       "规模未注明；聚合物性质预测与材料筛选。"
     ],
-    "0398b5759515befb37e4c178fecef1f4b790831976428e08a9db5eb7b5cf1364": [
-      "2018.11",
-      "APL Materials",
-      "[NanoMine schema](https://doi.org/10.1063/1.5046839)",
-      "https://figshare.com/authors/Material_Characterization/16866117",
-      "规模未注明；聚合物纳米复合材料的组成、加工、微观结构与性质数据标准。"
-    ],
     "26a71529c3a6750e49576fa67d1c5c97ea690d0f1b1729fa081af00395f41c37": [
       "2023.10",
       "Macromolecules",
@@ -224,13 +217,6 @@
       "https://zenodo.org/records/10672434",
       "1,342条聚合物链、6类拓扑；粗粒化构象与回转半径。"
     ],
-    "a1d0059d2e70a13f00e1f2eade8d7a4ee8552a20985b4d7a044883a24d60ef6c": [
-      "2025.04",
-      "ICML2025",
-      "[PolyConf](https://arxiv.org/abs/2504.08859)",
-      "https://github.com/FanmengWang/PolyConf",
-      "超过5万种构象，平均每种约2,000个原子；聚合物三维结构生成。"
-    ],
     "e5472a59a5a26d008b1ce3089fd947dc2af03bee8f305f83e5340d89f023051e": [
       "2025.05",
       "Macromolecules",
@@ -258,13 +244,6 @@
       "[OPoly26](https://arxiv.org/abs/2512.23117)",
       "https://huggingface.co/facebook/OMol25",
       "超过657万种结构、12亿个原子；聚合物原子间势的DFT能量与原子力数据。"
-    ],
-    "01049467a9540bfd2e702d062b758333537d65e149d078716125895540387341": [
-      "2026.08",
-      "Scientific Data",
-      "[Polymer MD](https://www.nature.com/articles/s41597-026-08045-x)",
-      "https://polydatabase.com/",
-      "来自198篇论文的1,095条记录、6项性质；文献整理的聚合物分子动力学性质。"
     ],
     "571629bad364ec616bb4d5d3bac7bf5e837f158011c3b8c09d4ac19a26d5e43d": [
       "2026.11",
@@ -601,6 +580,27 @@
       "[POINT²](https://doi.org/10.1039/D5DD00447K)",
       "https://github.com/tengfeiluo/POINT2",
       "10项性质预测任务、199,160种聚合物计算筛选；标准化聚合物信息学基准。"
+    ],
+    "6d53834e4c71a64b73d7882a31d9d3127d5fe35f6c8a3a8efdebe4fdfb7e5668": [
+      "2026.08",
+      "Scientific Data",
+      "[Polymer MD](https://www.nature.com/articles/s41597-026-08045-x)",
+      "https://github.com/apaudelx/PolyMD",
+      "来自198篇论文的1,095条记录、6项性质；文献整理的聚合物分子动力学性质。"
+    ],
+    "1c7ca635122a45b836b04686b63ed775dae17fec2e248800e4804216cd36f507": [
+      "2018.11",
+      "APL Materials",
+      "[NanoMine schema](https://doi.org/10.1063/1.5046839)",
+      "https://github.com/Duke-MatSci/nanomine-schema",
+      "规模未注明；聚合物纳米复合材料的组成、加工、微观结构与性质数据标准。"
+    ],
+    "2e2dc8c5063a5174cba264b1f6f7b3dc91cae0be3754e5e2bbbd6f37dc847c0c": [
+      "2025.04",
+      "ICML2025",
+      "[PolyConf](https://arxiv.org/abs/2504.08859)",
+      "https://huggingface.co/datasets/liuganghuggingface/polyconf",
+      "超过5万种构象，平均每种约2,000个原子；聚合物三维结构生成。"
     ]
   }
 }

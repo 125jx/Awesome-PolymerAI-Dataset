@@ -160,6 +160,190 @@ window.POLYMER_DATA = {
           ],
           "translationPending": false
         }
+      },
+      "detail": {
+        "en": {
+          "summary": "An integrated resource for generating polymer properties with simulation and learning across properties and data fidelities.",
+          "metrics": [
+            {
+              "value": "≈61,730",
+              "label": "property records"
+            },
+            {
+              "value": "28",
+              "label": "target properties"
+            },
+            {
+              "value": "4",
+              "label": "data fidelity types"
+            }
+          ],
+          "paper": {
+            "background": "Polymer discovery needs consistent property data across a vast chemical space.",
+            "problem": "How can sparse experimental measurements and heterogeneous calculations jointly support multi-property prediction?",
+            "method": "ADEPT generates MD and DFT data. PolyGraphMT combines these with experiments and group-contribution estimates in a shared graph encoder with task-specific heads.",
+            "experiments": "The study compares single-task and multi-task learning as training data decrease, evaluates fidelity-aware prediction, and screens PoLyInfo and PI1M. Benefits depend on task relatedness and data availability."
+          },
+          "workflow": [
+            "SMILES",
+            "MD / DFT / EXP / GC",
+            "Molecular graphs",
+            "Multi-task prediction"
+          ],
+          "dataset": {
+            "scale": "Approximately 61,730 property records across 28 targets; records are not unique polymers.",
+            "unit": "Polymer–property observations",
+            "format": "CSV; model checkpoints and reproduction scripts",
+            "representation": "Polymer repeat-unit SMILES",
+            "labels": "Experimental measurements, DFT, MD and group-contribution estimates",
+            "provenance": "Automated simulation combined with curated experimental and estimated properties.",
+            "access": "Public repository",
+            "accessDescription": "Data are included in data/raw/. Consult data/README.md for units and conditions.",
+            "license": "Check the upstream repository and individual data sources before reuse.",
+            "fields": [
+              {
+                "name": "smiles",
+                "description": "Structure input"
+              },
+              {
+                "name": "property value",
+                "description": "Target value with its documented units"
+              },
+              {
+                "name": "fidelity",
+                "description": "EXP / DFT / MD / GC, identified by the source file"
+              }
+            ],
+            "properties": [
+              "Thermal",
+              "Mechanical",
+              "Transport",
+              "Electronic",
+              "Optical",
+              "Structural"
+            ],
+            "tasks": [
+              "Multi-property regression",
+              "Multi-fidelity prediction",
+              "Low-data learning"
+            ],
+            "applications": [
+              "Compare joint and single-task learning.",
+              "Screen virtual polymers against several property targets.",
+              "Study transfer between computed and experimental labels."
+            ],
+            "limitations": [
+              "Split by unique SMILES to prevent leakage across fidelities.",
+              "Check units and simulation conditions; DFT monomer gaps are not bulk polymer band gaps.",
+              "Dataset size comes from the catalog; published totals are rounded to approximately 62,000."
+            ]
+          },
+          "sources": [
+            {
+              "label": "Paper: method and experiments",
+              "url": "https://doi.org/10.1039/d6dd00206d"
+            },
+            {
+              "label": "Repository: data and reproduction",
+              "url": "https://github.com/sobinalosious/PolyGraphMT"
+            },
+            {
+              "label": "Data dictionary: units and conditions",
+              "url": "https://github.com/sobinalosious/PolyGraphMT/blob/main/data/README.md"
+            }
+          ]
+        },
+        "zh-CN": {
+          "summary": "将自动化分子模拟与多任务、多保真度学习衔接起来，支持聚合物性质生成、联合预测与候选材料筛选。",
+          "metrics": [
+            {
+              "value": "≈61,730",
+              "label": "性质记录"
+            },
+            {
+              "value": "28",
+              "label": "目标性质"
+            },
+            {
+              "value": "4",
+              "label": "数据保真度类型"
+            }
+          ],
+          "paper": {
+            "background": "聚合物化学空间庞大，材料发现需要覆盖多种性质且条件一致的数据。",
+            "problem": "如何联合利用稀缺的实验测量和来源异质的计算结果，实现多种聚合物性质的协同预测？",
+            "method": "ADEPT 自动生成 MD 与 DFT 数据；PolyGraphMT 将其与实验、基团贡献估算结果整合，用共享图编码器和任务专属预测头学习结构与性质的关系。",
+            "experiments": "论文比较不同训练数据量下的单任务与多任务学习，评估保真度感知预测，并在 PoLyInfo 和 PI1M 上开展筛选。收益与任务相关性和可用数据量有关。"
+          },
+          "workflow": [
+            "SMILES 结构",
+            "MD / DFT / 实验 / 估算",
+            "分子图表示",
+            "多性质联合预测"
+          ],
+          "dataset": {
+            "scale": "约 61,730 条性质记录，覆盖 28 项目标；记录数不等于独立聚合物数量。",
+            "unit": "聚合物—性质观测记录",
+            "format": "CSV；配套模型权重与复现脚本",
+            "representation": "聚合物重复单元 SMILES",
+            "labels": "实验测量、DFT、分子动力学与基团贡献估算",
+            "provenance": "自动化模拟结果与整理的实验、估算性质共同构建。",
+            "access": "公开仓库",
+            "accessDescription": "数据位于 data/raw/；单位、条件与字段解释见 data/README.md。",
+            "license": "复用前请核对上游仓库及各来源数据的授权条款。",
+            "fields": [
+              {
+                "name": "smiles",
+                "description": "结构输入"
+              },
+              {
+                "name": "property value",
+                "description": "带有文档单位说明的目标性质值"
+              },
+              {
+                "name": "fidelity",
+                "description": "EXP / DFT / MD / GC，由来源文件标识"
+              }
+            ],
+            "properties": [
+              "热学",
+              "力学",
+              "输运",
+              "电子",
+              "光学",
+              "结构"
+            ],
+            "tasks": [
+              "多性质回归",
+              "多保真度预测",
+              "小样本学习"
+            ],
+            "applications": [
+              "比较联合学习与单任务模型的数据效率。",
+              "在虚拟聚合物空间中筛选满足多项性质目标的候选。",
+              "研究计算标签到实验标签的迁移。"
+            ],
+            "limitations": [
+              "按唯一 SMILES 划分训练与测试集，避免不同保真度之间的数据泄漏。",
+              "核对单位及模拟条件；DFT 单体能隙不等于体相聚合物带隙。",
+              "规模沿用目录记录；论文将总量概述为约 62,000 条。"
+            ]
+          },
+          "sources": [
+            {
+              "label": "论文：研究方法与实验",
+              "url": "https://doi.org/10.1039/d6dd00206d"
+            },
+            {
+              "label": "作者仓库：数据与复现",
+              "url": "https://github.com/sobinalosious/PolyGraphMT"
+            },
+            {
+              "label": "数据字典：单位与模拟条件",
+              "url": "https://github.com/sobinalosious/PolyGraphMT/blob/main/data/README.md"
+            }
+          ]
+        }
       }
     },
     {
@@ -522,7 +706,7 @@ window.POLYMER_DATA = {
       ],
       "resources": [
         {
-          "url": "https://figshare.com/authors/Material_Characterization/16866117",
+          "url": "https://github.com/Duke-MatSci/nanomine-schema",
           "label": "数据集 / 仓库"
         }
       ],
@@ -538,7 +722,7 @@ window.POLYMER_DATA = {
         "2018.11",
         "APL Materials",
         "[NanoMine schema](https://doi.org/10.1063/1.5046839)",
-        "[Figshare](https://figshare.com/authors/Material_Characterization/16866117)",
+        "[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/Duke-MatSci/nanomine-schema)",
         "Size not specified; standardized composition, processing, microstructure, and property data for polymer nanocomposites."
       ],
       "i18n": {
@@ -999,7 +1183,7 @@ window.POLYMER_DATA = {
       ],
       "resources": [
         {
-          "url": "https://polydatabase.com/",
+          "url": "https://github.com/apaudelx/PolyMD",
           "label": "数据集 / 仓库"
         }
       ],
@@ -1015,7 +1199,7 @@ window.POLYMER_DATA = {
         "2026.08",
         "Scientific Data",
         "[Polymer MD](https://www.nature.com/articles/s41597-026-08045-x)",
-        "[Website](https://polydatabase.com/)",
+        "[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/apaudelx/PolyMD)",
         "1,095 records from 198 papers across six properties; literature-derived polymer MD property data."
       ],
       "i18n": {
@@ -1214,7 +1398,7 @@ window.POLYMER_DATA = {
       ],
       "resources": [
         {
-          "url": "https://github.com/FanmengWang/PolyConf",
+          "url": "https://huggingface.co/datasets/liuganghuggingface/polyconf",
           "label": "数据集 / 仓库"
         }
       ],
@@ -1230,7 +1414,7 @@ window.POLYMER_DATA = {
         "2025.04",
         "ICML2025",
         "[PolyConf](https://arxiv.org/abs/2504.08859)",
-        "[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/FanmengWang/PolyConf)",
+        "[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/liuganghuggingface/polyconf)",
         "Over 50,000 conformations, averaging approximately 2,000 atoms each; 3D polymer structure generation."
       ],
       "i18n": {

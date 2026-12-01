@@ -5,7 +5,7 @@ import vm from 'node:vm';
 
 const root = new URL('../', import.meta.url);
 import { verifyReadme, validURL, datePattern } from './readme_catalog.mjs';
-import { websitePayload, renderIndex } from './build_website.mjs';
+import { websitePayload, renderIndex, readDetails } from './build_website.mjs';
 import { packageHTML } from './package.mjs';
 export { verifyReadme } from './readme_catalog.mjs';
 
@@ -39,7 +39,7 @@ async function main() {
   const data = JSON.parse(JSON.stringify(context.window.POLYMER_DATA));
   assert.deepEqual(data, JSON.parse(await readFile(new URL('dist/datasets.json', root), 'utf8')), '网页 JS 和 JSON 数据不一致');
   verifyWebsiteData(data);
-  assert.deepEqual(data, websitePayload(readme, await readFile(new URL('README.zh-CN.md', root), 'utf8')), '网页数据与 README 不一致，请运行 python tools/build.py');
+  assert.deepEqual(data, websitePayload(readme, await readFile(new URL('README.zh-CN.md', root), 'utf8'), await readDetails()), '网页数据与 README 不一致，请运行 python tools/build.py');
   const html = await readFile(new URL('dist/index.html', root), 'utf8');
   for (const file of ['styles.css', 'app.js', 'data.js', 'favicon.svg']) {
     assert.ok(html.includes(file));

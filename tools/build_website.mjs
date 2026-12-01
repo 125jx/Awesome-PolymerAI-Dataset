@@ -16,7 +16,12 @@ export function plainText(value) {
 }
 const urls = resourceURLs;
 
-export function websitePayload(markdown, chineseMarkdown = null) {
+export async function readDetails(base = root) {
+  try { return JSON.parse(await readFile(new URL('data/details.json', base), 'utf8')); }
+  catch (error) { if (error.code === 'ENOENT') return {}; throw error; }
+}
+
+export function websitePayload(markdown, chineseMarkdown = null, details = {}) {
   const catalog = readmeCatalog(markdown);
   const categories = catalog.map(c => ({
     id: /^\d+-/.test(c.slug) ? Number(c.slug.split('-')[0]) : parseInt(hash(c.slug), 16),
@@ -60,6 +65,26 @@ export function websitePayload(markdown, chineseMarkdown = null) {
       }
     }
   }
+  for (const entry of datasets) {
+    const profile = details[entry.publications[0].url];
+    if (!profile) continue;
+    assert.equal(profile.sourceNotes, entry.notes, `${entry.name}: 目录描述已变更，请复核 data/details.json`);
+    for (const locale of ['en', 'zh-CN']) {
+      const content = profile[locale];
+      assert.ok(content?.summary && content.paper && content.dataset, `${entry.name}: 缺少 ${locale} 详情`);
+      for (const key of ['background', 'problem', 'method', 'experiments']) {
+        assert.ok(typeof content.paper[key] === 'string' && content.paper[key].trim(), `${entry.name}: 缺少论文 ${key}`);
+      }
+      for (const key of ['tasks', 'applications', 'limitations']) {
+        assert.ok(Array.isArray(content.dataset[key]) && content.dataset[key].every(x => typeof x === 'string'), `${entry.name}: ${key} 必须为文本数组`);
+      }
+      assert.ok(content.sources?.length, `${entry.name}: 详情必须提供来源`);
+      for (const source of content.sources) {
+        assert.ok(['https:', 'http:'].includes(new URL(source.url).protocol), `${entry.name}: 来源链接无效`);
+      }
+    }
+    entry.detail = { en: profile.en, 'zh-CN': profile['zh-CN'] };
+  }
   return { categories, datasets };
 }
 export function renderIndex(html, data) {
@@ -80,7 +105,7 @@ export function renderIndex(html, data) {
 async function main() {
   const check = process.argv.includes('--check');
   assert.ok(process.argv.slice(2).every(arg => arg === '--check'), '用法：node tools/build_website.mjs [--check]');
-  const data = websitePayload(await readFile(new URL('README.md', root), 'utf8'), await readFile(new URL('README.zh-CN.md', root), 'utf8'));
+  const data = websitePayload(await readFile(new URL('README.md', root), 'utf8'), await readFile(new URL('README.zh-CN.md', root), 'utf8'), await readDetails());
   const json = JSON.stringify(data, null, 2);
   const outputs = {
     'dist/datasets.json': json + '\n',

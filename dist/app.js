@@ -129,7 +129,7 @@
   const icon = n => `<svg class="category-icon" viewBox="0 0 22 22" aria-hidden="true">${icons[n] || icons[0]}</svg>`;
   const externalIcon = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5M17 3l-8 8M9 4H4v12h12v-5"/></svg>';
   const chevron = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 6 6-6 6"/></svg>';
-  const searchIndex = new Map(datasets.map(d => [d.id, normalize([d.name, d.notes, d.journal, d.date, ...d.tags, categories.find(c => c.id === d.category).name, d.i18n?.['zh-CN']?.notes, categories.find(c => c.id === d.category).i18n?.['zh-CN']?.name].join(' '))]));
+  const searchIndex = new Map(datasets.map(d => [d.id, normalize([d.name, d.notes, d.journal, d.date, ...d.tags, categories.find(c => c.id === d.category).name, d.i18n?.['zh-CN']?.notes, categories.find(c => c.id === d.category).i18n?.['zh-CN']?.name, JSON.stringify(d.detail || {})].join(' '))]));
   let state = { category: 0, query: '', sort: 'source' };
   let homeScroll = 0;
   let cameFromHome = false;
@@ -183,34 +183,7 @@
     </article>`).join('');
   }
 
-  function excerptSections(d) {
-    const sentences = d.notes.split(/(?<=[。；])|(?<=[.!?;])\s+(?=[A-Z])/).map(x => x.trim()).filter(Boolean);
-    const cautions = sentences.filter(s => /应区分|不能|不宜|不是|不将|应标|应核对|需核对|版本|重合|隐藏测试|不同资源|受.*影响|混合材料|标签来源|version|overlap|must not|should not|hidden test|mixed.material/i.test(s));
-    const regular = sentences.filter(s => !cautions.includes(s));
-    const opening = regular[0] || sentences[0] || t('暂未提供');
-    const intro = opening.split('，')[0];
-    const overview = intro.length >= 20 && /面向|是一个|数据库|数据集|平台|建立了/.test(intro) ? intro.replace(/[。；]$/, '') + '。' : opening;
-    const clauses = regular.flatMap(s => s.split(/(?<=[，])/)).map(s => s.trim()).filter(Boolean);
-    const tidy = s => s.replace(/[，；。]$/, '');
-    const uniqueLines = values => [...new Set(values.map(tidy))].join('\n');
-    const content = clauses.filter(s => /(?:\d|万|亿).*(?:种|条|组|项|张|篇|类|个|数据点|记录|结构|record|polymer|structure|spectr|material|image|propert)/i.test(s));
-    const methods = clauses.filter(s => /基于|通过|采用|整合|利用|从.*文献|人工整理|人工核验|筛选.*文献|以.*为基础|由.*整理|based on|generated|curated|collected|integrates|simulation|DFT/i.test(s));
-    const tasks = clauses.filter(s => /涵盖|包括|提供.*(?:性质|标签|结构|构象|光谱|信息)|额外记录|记录.*(?:结构|比例|条件)|优化目标|评估任务|下游任务|核心数据|计算\d*项性质|propert|prediction|task|label|spectr|benchmark/i.test(s));
-    const applications = [];
-    for (const s of regular) {
-      const found = s.match(/(?:可用于|可研究|用于|支持|supports|applications include|can be used)[^。；]+[。；]?/gi);
-      if (found) applications.push(...found);
-    }
-    // These are direct excerpts, not additional scientific claims.
-    return [
-      { id: 'overview', title: t('数据集概述'), kicker: 'OVERVIEW', content: overview },
-      { id: 'content', title: t('数据内容与规模'), kicker: 'DATA & SCOPE', content: uniqueLines(content) || t('暂未提供') },
-      { id: 'tasks', title: t('主要性质与研究任务'), kicker: 'PROPERTIES & TASKS', content: uniqueLines(tasks) || t('暂未提供') },
-      { id: 'methods', title: t('数据来源与构建方式'), kicker: 'PROVENANCE & METHODS', content: uniqueLines(methods) || t('暂未提供') },
-      { id: 'applications', title: t('适用研究场景'), kicker: 'RESEARCH APPLICATIONS', content: [...new Set(applications)].join('') || t('暂未提供') },
-      { id: 'cautions', title: t('使用注意与版本说明'), kicker: 'NOTES & VERSIONS', content: cautions.join('') || t('暂未提供'), caution: cautions.length > 0 },
-    ];
-  }
+  const ui = (zh, en) => language === 'zh-CN' ? zh : en;
   function resourceHTML(resource) {
     const url = new URL(resource.url);
     return `<a class="resource-link" href="${esc(resource.url)}" target="_blank" rel="noopener noreferrer">${externalIcon}<span>${esc(t(resource.label === 'Dataset / repository' ? '数据集 / 仓库' : resource.label === 'Paper / resource description' ? '论文 / 资源说明' : resource.label))}<small>${esc(url.hostname.replace(/^www\./, ''))}</small></span></a>`;
@@ -223,22 +196,84 @@
     $('#directory-link').href = homeHash();
     if (!d) {
       document.title = t('未找到数据集 · Polymer Atlas');
-      $('#detail-view').innerHTML = `<div class="detail-not-found page-width"><h1>${esc(t("未找到这个数据集"))}</h1><p>${esc(t("链接可能不完整，请返回目录继续浏览。"))}</p><a class="solid-button" href="${homeHash()}">${esc(t("返回数据集目录"))}</a></div>`;
+      $('#detail-view').innerHTML = `<div class="detail-not-found page-width"><h1>${esc(t('未找到这个数据集'))}</h1><p>${esc(t('链接可能不完整，请返回目录继续浏览。'))}</p><a class="solid-button" href="${homeHash()}">${esc(t('返回数据集目录'))}</a></div>`;
       return;
     }
     const c = localCategory(categories.find(x => x.id === d.category));
-    const sections = excerptSections(d);
+    const profile = d.detail?.[language];
+    const info = profile?.dataset || {};
+    const text = (zh, en) => esc(ui(zh, en));
+    const list = values => `<ul class="detail-list">${values.map(value => `<li>${esc(value)}</li>`).join('')}</ul>`;
+    const paperParts = [
+      ['background', ui('研究背景', 'Background'), 'BACKGROUND'],
+      ['problem', ui('核心问题', 'Research question'), 'QUESTION'],
+      ['method', ui('研究方法', 'Method'), 'METHOD'],
+      ['experiments', ui('实验与发现', 'Experiments & findings'), 'EVALUATION'],
+    ];
+    const availableParts = paperParts.filter(([key]) => profile?.paper?.[key]);
+    const missingParts = paperParts.filter(([key]) => !profile?.paper?.[key]);
+    const clauses = d.notes.split(/[；;]\s*/).map(value => value.trim()).filter(Boolean);
+    const scope = info.scale || (clauses.length > 1 ? clauses[0] : d.notes);
+    const tasks = info.tasks || (clauses.length > 1 ? clauses.slice(1) : []);
+    const metrics = profile?.metrics || [{ value: scope, label: ui('目录记录的规模与范围', 'Scope reported in the catalog') }, { value: d.date, label: ui('文献 / 资源日期', 'Publication / resource date') }];
+    const facts = [
+      [ui('数据量与统计口径', 'Size & counting unit'), scope],
+      [ui('样本单位', 'Sample unit'), info.unit],
+      [ui('结构与输入表示', 'Representation'), info.representation],
+      [ui('文件与配套资源', 'Files & artifacts'), info.format],
+      [ui('标签类型', 'Label sources'), info.labels],
+      [ui('数据来源与构建', 'Data provenance'), info.provenance],
+    ].filter(([, value]) => value);
+    const sections = [
+      ['paper', ui('文章介绍', 'The paper')], ['dataset', ui('数据集介绍', 'The dataset')],
+      ...(tasks.length ? [['tasks', ui('主要研究任务', 'Research tasks')]] : []),
+      ...(info.applications?.length ? [['applications', ui('适用研究场景', 'Research applications')]] : []),
+      ['access', ui('访问与使用', 'Access & use')],
+      ...(profile?.sources?.length ? [['sources', ui('参考来源', 'Sources')]] : []),
+    ];
     document.title = `${d.name} · Polymer Atlas`;
     $('#detail-view').innerHTML = `<div class="detail-page page-width">
-      <nav class="breadcrumb" aria-label="${esc(t('当前位置'))}"><a href="${homeHash()}" data-back>${esc(t("数据集目录"))}</a><span class="separator">/</span><a href="#/?category=${c.id}">${esc(c.name)}</a><span class="separator">/</span><span>${esc(t("数据集详情"))}</span></nav>
-      <header class="detail-top"><p class="detail-eyebrow">${esc(c.english.toUpperCase())} <span>·</span> ${esc(c.name)}</p><h1 tabindex="-1" id="detail-heading">${esc(d.name)}</h1><div class="detail-subtitle"><time datetime="${d.date.replace('.', '-')}">${esc(d.date)}</time><span>${esc(d.journal)}</span></div><div class="row-tags">${tagsHTML(d.tags)}</div>${d.translationPending ? `<p class="translation-pending">${esc(t('中文翻译待补充，当前显示英文原文。'))}</p>` : ''}</header>
+      <nav class="breadcrumb" aria-label="${esc(t('当前位置'))}"><a href="${homeHash()}" data-back>${esc(t('数据集目录'))}</a><span class="separator">/</span><a href="#/?category=${c.id}">${esc(c.name)}</a><span class="separator">/</span><span>${esc(d.name)}</span></nav>
+      <header class="detail-top">
+        <p class="detail-eyebrow">${esc(c.english.toUpperCase())}<span>·</span>${esc(c.name)}</p>
+        <h1 tabindex="-1" id="detail-heading">${esc(d.name)}</h1>
+        <p class="detail-lead">${esc(profile?.summary || c.question)}</p>
+        <div class="detail-subtitle"><time datetime="${d.date.replace('.', '-')}">${esc(d.date)}</time><span>${esc(d.journal)}</span><span class="detail-edition">${text(profile ? '专题解读' : '目录简版', profile ? 'Research brief' : 'Catalog brief')}</span></div>
+        <div class="detail-metrics${profile ? '' : ' catalog-metrics'}">${metrics.map(metric => `<div class="detail-metric${profile ? '' : ' compact'}"><strong>${esc(metric.value)}</strong><span>${esc(metric.label)}</span></div>`).join('')}</div>
+        ${d.translationPending ? `<p class="translation-pending">${esc(t('中文翻译待补充，当前显示英文原文。'))}</p>` : ''}
+      </header>
+      <nav class="detail-jump" aria-label="${esc(t('本页目录'))}">${sections.map(([key, title]) => `<button type="button" data-scroll="section-${key}">${esc(title)}</button>`).join('')}</nav>
       <div class="detail-layout"><article class="detail-article" aria-label="${esc(t('数据集介绍'))}">
-      ${sections.map(s => `<section class="detail-section${s.caution ? ' caution' : ''}" id="section-${s.id}"><p class="section-kicker">${s.kicker}</p><h2>${s.title}</h2><p${s.content === t('暂未提供') ? ' class="unprovided"' : ''}>${esc(s.content)}</p></section>`).join('')}
-      <details class="original-notes"><summary>${esc(t("查看资料原文"))}</summary><p>${esc(d.notes)}</p></details>
-      <div class="detail-bottom"><a class="detail-back" href="${homeHash()}" data-back>${esc(t("返回数据集目录"))}</a><span>${esc(t("内容依据所提供资料整理"))}</span></div>
-      </article><aside class="detail-aside"><div class="detail-aside-inner"><div class="resource-box"><p class="eyebrow">EXPLORE THE RESOURCE</p><h2>${esc(t("获取数据与资料"))}</h2>${[...d.resources, ...d.publications].map(resourceHTML).join('')}${d.resources.length ? '' : `<p class="unprovided">${esc(t("数据集地址暂未提供"))}</p>`}${d.resourceNote ? `<p class="resource-footnote">${esc(t('原始资料中的地址字段：'))}${esc(d.resourceNote)}</p>` : ''}<p class="resource-footnote">${esc(t("外部链接来自原始资料，将在新窗口打开。"))}</p></div>
-      <dl class="detail-meta"><dt>${esc(t("研究分类"))}</dt><dd>${esc(c.name)}</dd><dt>${esc(t("这一分类回答的问题"))}</dt><dd>${esc(c.question)}</dd><dt>${esc(t("许可证"))}</dt><dd>${esc(t("暂未提供"))}</dd></dl>
-      <nav class="contents-nav" aria-label="${esc(t('本页目录'))}"><p>${esc(t("本页内容"))}</p>${sections.map(s => `<button type="button" data-scroll="section-${s.id}">${s.title}</button>`).join('')}</nav>
+        <section class="detail-section paper-section" id="section-paper">
+          <div class="section-heading"><div><p class="section-kicker">THE PAPER</p><h2>${text('文章介绍', 'The paper')}</h2></div><span>${text('背景 · 问题 · 方法 · 实验', 'Context · Question · Method · Evaluation')}</span></div>
+          ${availableParts.length ? `<div class="paper-grid">${availableParts.map(([key, title, kicker]) => `<section class="paper-card"><p class="section-kicker">${kicker}</p><h3>${esc(title)}</h3><p>${esc(profile.paper[key])}</p></section>`).join('')}</div>` : ''}
+          ${missingParts.length ? `<div class="detail-pending"><h3>${text('论文解读待补充', 'Paper brief pending')}</h3><p>${text('当前目录仅含资源摘要，尚未核实以下论文内容：', 'The catalog contains a resource summary; these paper details have not yet been verified: ')}${esc(missingParts.map(([, title]) => title).join(' / '))}${text('。', '.')}</p>${d.publications.map(resourceHTML).join('')}</div>` : ''}
+          ${profile?.workflow?.length ? `<div class="method-flow" aria-label="${text('研究流程', 'Research workflow')}">${profile.workflow.map(step => `<span>${esc(step)}</span>`).join('')}</div>` : ''}
+        </section>
+        <section class="detail-section" id="section-dataset">
+          <div class="section-heading"><div><p class="section-kicker">THE DATASET</p><h2>${text('数据集介绍', 'The dataset')}</h2></div></div>
+          <dl class="dataset-facts">${facts.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl>
+          ${info.properties?.length ? `<div class="property-tags">${info.properties.map(value => `<span>${esc(value)}</span>`).join('')}</div>` : ''}
+          ${info.fields?.length ? `<div class="data-dictionary"><h3>${text('数据字段速览', 'Data at a glance')}</h3><div class="dictionary-scroll"><table><thead><tr><th scope="col">${text('字段 / 标识', 'Field / identifier')}</th><th scope="col">${text('含义', 'Meaning')}</th></tr></thead><tbody>${info.fields.map(field => `<tr><th scope="row">${esc(field.name)}</th><td>${esc(field.description)}</td></tr>`).join('')}</tbody></table></div></div>` : ''}
+          ${!profile ? `<p class="detail-annotation">${text('以上为目录原文摘要；未补写未经来源核实的样本单位、文件格式与字段。', 'Scope is excerpted from the catalog. Sample units, file formats and fields await source verification.')}</p>` : ''}
+        </section>
+        ${tasks.length ? `<section class="detail-section" id="section-tasks"><p class="section-kicker">RESEARCH TASKS</p><h2>${text('主要研究任务', 'Research tasks')}</h2>${list(tasks)}</section>` : ''}
+        ${info.applications?.length ? `<section class="detail-section" id="section-applications"><p class="section-kicker">PUT THE DATA TO WORK</p><h2>${text('适用研究场景', 'Research applications')}</h2><div class="application-grid">${info.applications.map(value => `<div>${esc(value)}</div>`).join('')}</div></section>` : ''}
+        ${!profile ? `<p class="detail-annotation">${text('适用场景与使用限制将在查阅论文及数据说明后补充。', 'Applications and limitations will be added after reviewing the paper and data documentation.')}</p>` : ''}
+        <section class="detail-section access-section" id="section-access"><p class="section-kicker">ACCESS & USE</p><h2>${text('访问与使用', 'Access & use')}</h2>
+          <p class="access-state">${esc(info.access || ui('访问条件尚未核验', 'Access conditions not yet verified'))}</p>
+          ${info.accessDescription ? `<p>${esc(info.accessDescription)}</p>` : ''}
+          <div class="inline-resources">${d.resources.map(resourceHTML).join('') || `<p>${esc(d.resourceNote || t('数据集地址暂未提供'))}</p>`}</div>
+          <p class="license-note"><strong>${esc(t('许可证'))}</strong> ${esc(info.license || ui('目录未记录授权条款，请以数据发布方说明为准。', 'License terms are not recorded in the catalog; consult the data publisher.'))}</p>
+          ${info.limitations?.length ? `<div class="usage-notes"><h3>${text('使用前需要了解', 'Before using the data')}</h3>${list(info.limitations)}</div>` : ''}
+        </section>
+        ${profile?.sources?.length ? `<section class="detail-section" id="section-sources"><p class="section-kicker">SOURCES</p><h2>${text('参考来源', 'Sources')}</h2><div class="source-list">${profile.sources.map(resourceHTML).join('')}</div><p class="detail-annotation">${text('文章内容依据论文与作者文档整理；场景建议与数据使用注意供选型参考。', 'The brief follows the paper and author documentation; applications and usage notes support dataset selection.')}</p></section>` : ''}
+        <details class="original-notes"><summary>${esc(t('查看资料原文'))}</summary><p>${esc(d.notes)}</p></details>
+        <div class="detail-bottom"><a class="detail-back" href="${homeHash()}" data-back>${esc(t('返回数据集目录'))}</a><span>${esc(t('内容依据所提供资料整理'))}</span></div>
+      </article><aside class="detail-aside"><div class="detail-aside-inner">
+        <div class="resource-box"><p class="eyebrow">EXPLORE THE RESOURCE</p><h2>${esc(t('获取数据与资料'))}</h2><button class="detail-access-button" type="button" data-scroll="section-access">${text('查看数据与访问说明', 'Data & access information')}</button>${[...d.resources, ...d.publications].map(resourceHTML).join('')}<p class="resource-footnote">${esc(t('外部链接来自原始资料，将在新窗口打开。'))}</p></div>
+        <dl class="detail-meta"><dt>${esc(t('研究分类'))}</dt><dd>${esc(c.name)}</dd><dt>${esc(t('这一分类回答的问题'))}</dt><dd>${esc(c.question)}</dd></dl>
+        <nav class="contents-nav" aria-label="${esc(t('本页目录'))}"><p>${esc(t('本页内容'))}</p>${sections.map(([key, title]) => `<button type="button" data-scroll="section-${key}">${esc(title)}</button>`).join('')}</nav>
       </div></aside></div></div>`;
     $('#detail-heading').focus({ preventScroll: true });
   }

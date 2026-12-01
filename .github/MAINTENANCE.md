@@ -32,6 +32,8 @@ node tests/verify.test.mjs
 
 The authoritative English catalog lives in `data/categories/*.md`. The build generates `README.md`, `README.zh-CN.md`, website JSON/JS, HTML statistics, and the standalone website. Categories and entries are updated together, with dates sorted newest first. Detail IDs depend on the category filename and primary paper URL, so inserting or sorting entries does not change IDs; changing either identifier does.
 
+Optional bilingual research briefs live in `data/details.json`, keyed by primary paper URL. They supplement the catalog without changing README rows. The build merges them into website data and verifies their source Notes, both languages, required paper sections and source URLs. Review a brief whenever its catalog Notes change. Entries without a brief use the compact detail layout and never receive invented paper results. See the root contribution guide for the schema example and content requirements.
+
 English is the default website language. The header button switches to Chinese and remembers the choice locally. Both languages share IDs and URLs; language changes preserve filters and the current detail page. Search covers English and Chinese content.
 
 Chinese translations in `data/translations/zh-CN.json` are keyed by the SHA-256 hash of the exact English row, serialized as compact UTF-8 JSON. Category translations include their source name and introduction. Changing the source invalidates its old translation: the Chinese view then displays the English text with an explicit notice. New contributions do not require a translation. Do not edit generated README files or website data to add translations.

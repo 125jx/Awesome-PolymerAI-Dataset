@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import vm from 'node:vm';
 import { verifyReadme, verifyWebsiteData } from '../tools/verify.mjs';
 
-import { websitePayload } from '../tools/build_website.mjs';
+import { websitePayload, readDetails } from '../tools/build_website.mjs';
 import { resourceURLs } from '../tools/readme_catalog.mjs';
 
 const cases = [];
@@ -156,6 +156,65 @@ test('language toggle translates content, preserves filters and detail URLs, and
   assert.match(element('#directory-link').href, /category=1/);
 });
 
+
+test('research briefs require bilingual sourced content and invalidate changed catalog notes', async () => {
+  const example = Object.values(await readDetails())[0];
+  const details = { 'https://example.org/Example': { ...example, sourceNotes: '数据集说明' } };
+  const data = websitePayload(catalog(), null, details);
+  assert.equal(data.datasets[0].detail.en.paper.method, example.en.paper.method);
+  assert.equal(data.datasets[0].detail['zh-CN'].paper.method, example['zh-CN'].paper.method);
+  assert.throws(() => websitePayload(catalog().replace('数据集说明', 'Changed'), null, details), /复核/);
+  const unsafe = JSON.parse(JSON.stringify(details));
+  unsafe['https://example.org/Example'].en.sources[0].url = 'javascript:alert(1)';
+  assert.throws(() => websitePayload(catalog(), null, unsafe), /来源链接无效/);
+  const missing = JSON.parse(JSON.stringify(details));
+  delete missing['https://example.org/Example']['zh-CN'];
+  assert.throws(() => websitePayload(catalog(), null, missing), /zh-CN/);
+});
+
+test('all detail pages render in both languages; briefs, fallback, escaping and navigation work', async () => {
+  const data = JSON.parse(await readFile(new URL('../dist/datasets.json', import.meta.url), 'utf8'));
+  const elements = new Map();
+  const element = selector => {
+    if (!elements.has(selector)) elements.set(selector, { innerHTML: '', value: '', events: {},
+      addEventListener(name, handler) { this.events[name] = handler; }, focus() {}, setAttribute() {},
+    });
+    return elements.get(selector);
+  };
+  const events = {};
+  let scrolled = false;
+  const location = { hash: '#/', href: 'https://example.org/#/' };
+  const document = { querySelector: element, getElementById: id => element('#' + id), querySelectorAll: () => [], addEventListener(name, handler) { events[name] = handler; } };
+  const sandbox = { document, location, URL, URLSearchParams, matchMedia: () => ({ matches: true }), history: { replaceState() {} }, requestAnimationFrame(callback) { callback(); },
+    window: { POLYMER_DATA: data, scrollY: 0, scrollTo() {}, addEventListener(name, handler) { events[name] = handler; } } };
+  vm.runInNewContext(await readFile(new URL('../dist/app.js', import.meta.url), 'utf8'), sandbox);
+  const detailed = data.datasets.find(d => d.detail);
+  for (const locale of ['en', 'zh-CN']) {
+    if (locale === 'zh-CN') element('#language-toggle').events.click();
+    for (const d of data.datasets) {
+      location.hash = '#/dataset/' + d.id;
+      events.hashchange();
+      const html = element('#detail-view').innerHTML;
+      for (const anchor of ['paper', 'dataset', 'access']) assert.ok(html.includes(`id="section-${anchor}"`), `${d.name}: missing ${anchor}`);
+      assert.doesNotMatch(html, /class="unprovided"/);
+      for (const resource of d.resources) assert.ok(html.includes(resource.url.replaceAll('&', '&amp;')));
+      if (d.detail) {
+        assert.ok(html.includes(d.detail[locale].paper.experiments));
+        assert.match(html, /class="paper-grid"/);
+        assert.match(html, /id="section-applications"/);
+        assert.match(html, /id="section-sources"/);
+      } else assert.match(html, /class="detail-pending"/);
+    }
+  }
+  detailed.detail['zh-CN'].paper.background = '<script>alert(1)</script>';
+  location.hash = '#/dataset/' + detailed.id;
+  events.hashchange();
+  assert.match(element('#detail-view').innerHTML, /&lt;script&gt;/);
+  assert.doesNotMatch(element('#detail-view').innerHTML, /<script>/);
+  element('#section-access').scrollIntoView = () => { scrolled = true; };
+  events.click({ target: { closest(selector) { return selector === '.skip-link' ? null : { matches: value => value === '[data-scroll]', dataset: { scroll: 'section-access' } }; } } });
+  assert.equal(scrolled, true);
+});
 
 test('linked badges retain actual dataset targets and exclude all badge image URLs', () => {
   const github = '[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github)](https://github.com/owner/data)';

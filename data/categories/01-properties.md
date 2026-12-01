@@ -6,7 +6,7 @@ What physical, chemical, and functional properties does a given polymer have?
 | --- | --- | --- | --- | --- |
 | 2011.09 | IEEE EIDWT | [PolyInfo](https://ieeexplore.ieee.org/document/6076416) | https://polymer.nims.go.jp/ | Approximately 100 property types; experimental thermal, electrical, mechanical, and optical polymer data. |
 | 2018.07 | J\. Phys\. Chem\. C | [Polymer Genome](https://doi.org/10.1021/acs.jpcc.8b02913) | https://www.polymergenome.org/ | Size not specified; polymer property prediction and materials screening. |
-| 2018.11 | APL Materials | [NanoMine schema](https://doi.org/10.1063/1.5046839) | https://figshare.com/authors/Material_Characterization/16866117 | Size not specified; standardized composition, processing, microstructure, and property data for polymer nanocomposites. |
+| 2018.11 | APL Materials | [NanoMine schema](https://doi.org/10.1063/1.5046839) | https://github.com/Duke-MatSci/nanomine-schema | Size not specified; standardized composition, processing, microstructure, and property data for polymer nanocomposites. |
 | 2023.10 | Macromolecules | [PolyID](https://doi.org/10.1021/acs.macromol.3c00994) | https://github.com/NatLabRockies/polyID<br> | 1,791 experimental polymers and approximately 1.4 million candidates; eight polymer properties and sustainable materials design. |
 | 2024.07 | Sci\. technol\. adv\. material, Meth\. | [PoLyInfo](https://doi.org/10.1080/27660400.2024.2354649) | https://polymer.nims.go.jp/en/ | Over 500,000 records; polymer structures, processing, and physical properties. |
 | 2024.08 | \- | [polyVERSE](https://zenodo.org/records/13352644) | https://zenodo.org/records/13352644 | Size varies by subdataset; virtual structures and experimental, simulated, and predicted polymer properties. |
